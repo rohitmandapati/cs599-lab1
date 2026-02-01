@@ -1,0 +1,13 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+make[1]: Entering directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/csim/build'
+   Compiling ../../../../cordic_test.cpp in debug mode
+   Compiling ../../../../cordic.cpp in debug mode
+   Generating csim.exe
+make[1]: Leaving directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/csim/build'
+#------------------------------------------------
+Overall_Error_Sin = 16.1984
+Overall_Error_Cos = 16.1989
+#------------------------------------------------
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

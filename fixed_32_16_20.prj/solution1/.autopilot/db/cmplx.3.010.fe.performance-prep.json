@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 3,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 5,
+    "file": "cordic.cpp",
+    "fileloc": 17,
+    "instructions": 58,
+    "loads": {
+      "G": 1
+    },
+    "memory_accesses": 1,
+    "name": "cordic",
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 58
+  }
+}

@@ -1,0 +1,4 @@
+cordic_cordic_ctab_ROM_AUTO_1R
+cordic_control_s_axi
+cordic_flow_control_loop_pipe
+cordic
