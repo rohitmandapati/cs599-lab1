@@ -3,12 +3,22 @@
         "name": "cordic",
         "file": "cordic.cpp",
         "fileloc": "17",
-        "instructions": "13",
-        "total_instructions": "13",
+        "instructions": "110",
+        "total_instructions": "110",
         "calls": "",
-        "basicblocks": "1",
-        "memory_accesses": "0",
+        "basicblocks": "3",
+        "memory_accesses": "9",
         "control_depth": "0",
-        "def_use_depth": "0"
+        "def_use_depth": "1",
+        "loads": {
+            "G": "1",
+            "L": "4"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
     }
 }

@@ -23,7 +23,7 @@
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="5" bw="3" op_0_bw="32">
+<Node id="5" bw="6" op_0_bw="32">
 <![CDATA[
 entry:0 %i1 = alloca i32 1
 
@@ -323,9 +323,9 @@ entry:19 %store_ln17 = store i32 %theta_read, i32 %theta_12
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="25" bw="0" op_0_bw="3" op_1_bw="3">
+<Node id="25" bw="0" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-entry:20 %store_ln0 = store i3 0, i3 %i1
+entry:20 %store_ln0 = store i6 0, i6 %i1
 
 ]]></Node>
 <StgValue><ssdm name="store_ln0"/></StgValue>
@@ -353,9 +353,9 @@ entry:21 %br_ln31 = br void %for.body.split
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="28" bw="3" op_0_bw="3" op_1_bw="0">
+<Node id="28" bw="6" op_0_bw="6" op_1_bw="0">
 <![CDATA[
-for.body.split:0 %i1_load = load i3 %i1
+for.body.split:0 %i1_load = load i6 %i1
 
 ]]></Node>
 <StgValue><ssdm name="i1_load"/></StgValue>
@@ -368,9 +368,9 @@ for.body.split:0 %i1_load = load i3 %i1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="32" bw="64" op_0_bw="3">
+<Node id="32" bw="64" op_0_bw="6">
 <![CDATA[
-for.body.split:4 %zext_ln31 = zext i3 %i1_load
+for.body.split:4 %zext_ln31 = zext i6 %i1_load
 
 ]]></Node>
 <StgValue><ssdm name="zext_ln31"/></StgValue>
@@ -413,9 +413,9 @@ for.body.split:25 %cordic_ctab_load = load i6 %cordic_ctab_addr
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="62" bw="3" op_0_bw="3" op_1_bw="3">
+<Node id="62" bw="6" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-for.body.split:34 %i = add i3 %i1_load, i3 1
+for.body.split:34 %i = add i6 %i1_load, i6 1
 
 ]]></Node>
 <StgValue><ssdm name="i"/></StgValue>
@@ -428,9 +428,9 @@ for.body.split:34 %i = add i3 %i1_load, i3 1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="63" bw="1" op_0_bw="3" op_1_bw="3">
+<Node id="63" bw="1" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-for.body.split:35 %icmp_ln31 = icmp_eq  i3 %i1_load, i3 4
+for.body.split:35 %icmp_ln31 = icmp_eq  i6 %i1_load, i6 39
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln31"/></StgValue>
@@ -443,9 +443,9 @@ for.body.split:35 %icmp_ln31 = icmp_eq  i3 %i1_load, i3 4
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="67" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0" op_3_bw="0">
+<Node id="67" bw="0" op_0_bw="6" op_1_bw="6" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body.split:39 %store_ln31 = store i3 %i, i3 %i1
+for.body.split:39 %store_ln31 = store i6 %i, i6 %i1
 
 ]]></Node>
 <StgValue><ssdm name="store_ln31"/></StgValue>
@@ -523,10 +523,10 @@ for.body.split:3 %y4_load = load i32 %y4
 
 <Node id="33" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="0">
 <![CDATA[
-for.body.split:5 %specpipeline_ln28 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
+for.body.split:5 %specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0
 
 ]]></Node>
-<StgValue><ssdm name="specpipeline_ln28"/></StgValue>
+<StgValue><ssdm name="specpipeline_ln30"/></StgValue>
 </operation>
 
 <operation id="39" st_id="2" stage="1" lat="1">
@@ -538,10 +538,10 @@ for.body.split:5 %specpipeline_ln28 = specpipeline void @_ssdm_op_SpecPipeline, 
 
 <Node id="34" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-for.body.split:6 %speclooptripcount_ln28 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 5, i64 5, i64 5
+for.body.split:6 %speclooptripcount_ln30 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 40, i64 40, i64 40
 
 ]]></Node>
-<StgValue><ssdm name="speclooptripcount_ln28"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln30"/></StgValue>
 </operation>
 
 <operation id="40" st_id="2" stage="1" lat="1">
@@ -581,12 +581,12 @@ for.body.split:8 %tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %theta_
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="37" bw="32" op_0_bw="3">
+<Node id="37" bw="32" op_0_bw="6">
 <![CDATA[
-for.body.split:9 %zext_ln36 = zext i3 %i1_load
+for.body.split:9 %zext_ln35 = zext i6 %i1_load
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln36"/></StgValue>
+<StgValue><ssdm name="zext_ln35"/></StgValue>
 </operation>
 
 <operation id="43" st_id="2" stage="1" lat="1">
@@ -598,10 +598,10 @@ for.body.split:9 %zext_ln36 = zext i3 %i1_load
 
 <Node id="38" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:10 %ashr_ln36 = ashr i32 %y4_load, i32 %zext_ln36
+for.body.split:10 %ashr_ln35 = ashr i32 %y4_load, i32 %zext_ln35
 
 ]]></Node>
-<StgValue><ssdm name="ashr_ln36"/></StgValue>
+<StgValue><ssdm name="ashr_ln35"/></StgValue>
 </operation>
 
 <operation id="44" st_id="2" stage="1" lat="1">
@@ -613,7 +613,7 @@ for.body.split:10 %ashr_ln36 = ashr i32 %y4_load, i32 %zext_ln36
 
 <Node id="39" bw="48" op_0_bw="48" op_1_bw="32" op_2_bw="16">
 <![CDATA[
-for.body.split:11 %p_shl9 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln36, i16 0
+for.body.split:11 %p_shl9 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln35, i16 0
 
 ]]></Node>
 <StgValue><ssdm name="p_shl9"/></StgValue>
@@ -628,10 +628,10 @@ for.body.split:11 %p_shl9 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.
 
 <Node id="40" bw="48" op_0_bw="48" op_1_bw="48">
 <![CDATA[
-for.body.split:12 %sub_ln36_1 = sub i48 0, i48 %p_shl9
+for.body.split:12 %sub_ln35_1 = sub i48 0, i48 %p_shl9
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln36_1"/></StgValue>
+<StgValue><ssdm name="sub_ln35_1"/></StgValue>
 </operation>
 
 <operation id="46" st_id="2" stage="1" lat="1">
@@ -643,10 +643,10 @@ for.body.split:12 %sub_ln36_1 = sub i48 0, i48 %p_shl9
 
 <Node id="41" bw="48" op_0_bw="1" op_1_bw="48" op_2_bw="48">
 <![CDATA[
-for.body.split:13 %select_ln36 = select i1 %tmp, i48 %sub_ln36_1, i48 %p_shl9
+for.body.split:13 %select_ln35 = select i1 %tmp, i48 %sub_ln35_1, i48 %p_shl9
 
 ]]></Node>
-<StgValue><ssdm name="select_ln36"/></StgValue>
+<StgValue><ssdm name="select_ln35"/></StgValue>
 </operation>
 
 <operation id="47" st_id="2" stage="1" lat="1">
@@ -673,10 +673,10 @@ for.body.split:14 %shl_ln = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.
 
 <Node id="43" bw="48" op_0_bw="48" op_1_bw="48">
 <![CDATA[
-for.body.split:15 %sub_ln36 = sub i48 %shl_ln, i48 %select_ln36
+for.body.split:15 %sub_ln35 = sub i48 %shl_ln, i48 %select_ln35
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln36"/></StgValue>
+<StgValue><ssdm name="sub_ln35"/></StgValue>
 </operation>
 
 <operation id="49" st_id="2" stage="1" lat="1">
@@ -688,7 +688,7 @@ for.body.split:15 %sub_ln36 = sub i48 %shl_ln, i48 %select_ln36
 
 <Node id="44" bw="32" op_0_bw="32" op_1_bw="48" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:16 %x = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln36, i32 16, i32 47
+for.body.split:16 %x = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln35, i32 16, i32 47
 
 ]]></Node>
 <StgValue><ssdm name="x"/></StgValue>
@@ -703,10 +703,10 @@ for.body.split:16 %x = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 
 
 <Node id="45" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-for.body.split:17 %ashr_ln37 = ashr i32 %x3_load, i32 %zext_ln36
+for.body.split:17 %ashr_ln36 = ashr i32 %x3_load, i32 %zext_ln35
 
 ]]></Node>
-<StgValue><ssdm name="ashr_ln37"/></StgValue>
+<StgValue><ssdm name="ashr_ln36"/></StgValue>
 </operation>
 
 <operation id="51" st_id="2" stage="1" lat="1">
@@ -718,7 +718,7 @@ for.body.split:17 %ashr_ln37 = ashr i32 %x3_load, i32 %zext_ln36
 
 <Node id="46" bw="48" op_0_bw="48" op_1_bw="32" op_2_bw="16">
 <![CDATA[
-for.body.split:18 %p_shl8 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln37, i16 0
+for.body.split:18 %p_shl8 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln36, i16 0
 
 ]]></Node>
 <StgValue><ssdm name="p_shl8"/></StgValue>
@@ -733,10 +733,10 @@ for.body.split:18 %p_shl8 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.
 
 <Node id="47" bw="48" op_0_bw="48" op_1_bw="48">
 <![CDATA[
-for.body.split:19 %sub_ln37 = sub i48 0, i48 %p_shl8
+for.body.split:19 %sub_ln36 = sub i48 0, i48 %p_shl8
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln37"/></StgValue>
+<StgValue><ssdm name="sub_ln36"/></StgValue>
 </operation>
 
 <operation id="53" st_id="2" stage="1" lat="1">
@@ -748,10 +748,10 @@ for.body.split:19 %sub_ln37 = sub i48 0, i48 %p_shl8
 
 <Node id="48" bw="48" op_0_bw="1" op_1_bw="48" op_2_bw="48">
 <![CDATA[
-for.body.split:20 %select_ln37 = select i1 %tmp, i48 %sub_ln37, i48 %p_shl8
+for.body.split:20 %select_ln36 = select i1 %tmp, i48 %sub_ln36, i48 %p_shl8
 
 ]]></Node>
-<StgValue><ssdm name="select_ln37"/></StgValue>
+<StgValue><ssdm name="select_ln36"/></StgValue>
 </operation>
 
 <operation id="54" st_id="2" stage="1" lat="1">
@@ -763,10 +763,10 @@ for.body.split:20 %select_ln37 = select i1 %tmp, i48 %sub_ln37, i48 %p_shl8
 
 <Node id="49" bw="48" op_0_bw="48" op_1_bw="32" op_2_bw="16">
 <![CDATA[
-for.body.split:21 %shl_ln37_1 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %y4_load, i16 0
+for.body.split:21 %shl_ln36_1 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %y4_load, i16 0
 
 ]]></Node>
-<StgValue><ssdm name="shl_ln37_1"/></StgValue>
+<StgValue><ssdm name="shl_ln36_1"/></StgValue>
 </operation>
 
 <operation id="55" st_id="2" stage="1" lat="1">
@@ -778,10 +778,10 @@ for.body.split:21 %shl_ln37_1 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.
 
 <Node id="50" bw="48" op_0_bw="48" op_1_bw="48">
 <![CDATA[
-for.body.split:22 %add_ln37 = add i48 %shl_ln37_1, i48 %select_ln37
+for.body.split:22 %add_ln36 = add i48 %shl_ln36_1, i48 %select_ln36
 
 ]]></Node>
-<StgValue><ssdm name="add_ln37"/></StgValue>
+<StgValue><ssdm name="add_ln36"/></StgValue>
 </operation>
 
 <operation id="56" st_id="2" stage="1" lat="1">
@@ -793,7 +793,7 @@ for.body.split:22 %add_ln37 = add i48 %shl_ln37_1, i48 %select_ln37
 
 <Node id="51" bw="32" op_0_bw="32" op_1_bw="48" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:23 %y = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %add_ln37, i32 16, i32 47
+for.body.split:23 %y = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %add_ln36, i32 16, i32 47
 
 ]]></Node>
 <StgValue><ssdm name="y"/></StgValue>
@@ -838,10 +838,10 @@ for.body.split:26 %tmp_1 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i16.i
 
 <Node id="55" bw="33" op_0_bw="32">
 <![CDATA[
-for.body.split:27 %zext_ln38 = zext i32 %tmp_1
+for.body.split:27 %zext_ln37 = zext i32 %tmp_1
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln38"/></StgValue>
+<StgValue><ssdm name="zext_ln37"/></StgValue>
 </operation>
 
 <operation id="60" st_id="2" stage="1" lat="1">
@@ -853,10 +853,10 @@ for.body.split:27 %zext_ln38 = zext i32 %tmp_1
 
 <Node id="56" bw="33" op_0_bw="33" op_1_bw="33">
 <![CDATA[
-for.body.split:28 %sub_ln38_1 = sub i33 0, i33 %zext_ln38
+for.body.split:28 %sub_ln37_1 = sub i33 0, i33 %zext_ln37
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln38_1"/></StgValue>
+<StgValue><ssdm name="sub_ln37_1"/></StgValue>
 </operation>
 
 <operation id="61" st_id="2" stage="1" lat="1">
@@ -868,10 +868,10 @@ for.body.split:28 %sub_ln38_1 = sub i33 0, i33 %zext_ln38
 
 <Node id="57" bw="33" op_0_bw="1" op_1_bw="33" op_2_bw="33">
 <![CDATA[
-for.body.split:29 %select_ln38 = select i1 %tmp, i33 %sub_ln38_1, i33 %zext_ln38
+for.body.split:29 %select_ln37 = select i1 %tmp, i33 %sub_ln37_1, i33 %zext_ln37
 
 ]]></Node>
-<StgValue><ssdm name="select_ln38"/></StgValue>
+<StgValue><ssdm name="select_ln37"/></StgValue>
 </operation>
 
 <operation id="62" st_id="2" stage="1" lat="1">
@@ -898,10 +898,10 @@ for.body.split:30 %shl_ln2 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32
 
 <Node id="59" bw="48" op_0_bw="33">
 <![CDATA[
-for.body.split:31 %sext_ln38 = sext i33 %select_ln38
+for.body.split:31 %sext_ln37 = sext i33 %select_ln37
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln38"/></StgValue>
+<StgValue><ssdm name="sext_ln37"/></StgValue>
 </operation>
 
 <operation id="64" st_id="2" stage="1" lat="1">
@@ -913,10 +913,10 @@ for.body.split:31 %sext_ln38 = sext i33 %select_ln38
 
 <Node id="60" bw="48" op_0_bw="48" op_1_bw="48">
 <![CDATA[
-for.body.split:32 %sub_ln38 = sub i48 %shl_ln2, i48 %sext_ln38
+for.body.split:32 %sub_ln37 = sub i48 %shl_ln2, i48 %sext_ln37
 
 ]]></Node>
-<StgValue><ssdm name="sub_ln38"/></StgValue>
+<StgValue><ssdm name="sub_ln37"/></StgValue>
 </operation>
 
 <operation id="65" st_id="2" stage="1" lat="1">
@@ -928,7 +928,7 @@ for.body.split:32 %sub_ln38 = sub i48 %shl_ln2, i48 %sext_ln38
 
 <Node id="61" bw="32" op_0_bw="32" op_1_bw="48" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-for.body.split:33 %theta_2 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln38, i32 16, i32 47
+for.body.split:33 %theta_2 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln37, i32 16, i32 47
 
 ]]></Node>
 <StgValue><ssdm name="theta_2"/></StgValue>
@@ -943,10 +943,10 @@ for.body.split:33 %theta_2 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32
 
 <Node id="64" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body.split:36 %store_ln37 = store i32 %y, i32 %y4
+for.body.split:36 %store_ln36 = store i32 %y, i32 %y4
 
 ]]></Node>
-<StgValue><ssdm name="store_ln37"/></StgValue>
+<StgValue><ssdm name="store_ln36"/></StgValue>
 </operation>
 
 <operation id="67" st_id="2" stage="1" lat="1">
@@ -958,10 +958,10 @@ for.body.split:36 %store_ln37 = store i32 %y, i32 %y4
 
 <Node id="65" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body.split:37 %store_ln36 = store i32 %x, i32 %x3
+for.body.split:37 %store_ln35 = store i32 %x, i32 %x3
 
 ]]></Node>
-<StgValue><ssdm name="store_ln36"/></StgValue>
+<StgValue><ssdm name="store_ln35"/></StgValue>
 </operation>
 
 <operation id="68" st_id="2" stage="1" lat="1">
@@ -973,10 +973,10 @@ for.body.split:37 %store_ln36 = store i32 %x, i32 %x3
 
 <Node id="66" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body.split:38 %store_ln38 = store i32 %theta_2, i32 %theta_12
+for.body.split:38 %store_ln37 = store i32 %theta_2, i32 %theta_12
 
 ]]></Node>
-<StgValue><ssdm name="store_ln38"/></StgValue>
+<StgValue><ssdm name="store_ln37"/></StgValue>
 </operation>
 
 <operation id="69" st_id="2" stage="1" lat="1">
@@ -989,10 +989,10 @@ for.body.split:38 %store_ln38 = store i32 %theta_2, i32 %theta_12
 
 <Node id="70" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-for.cond.cleanup:0 %write_ln45 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %c, i32 %x
+for.cond.cleanup:0 %write_ln43 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %c, i32 %x
 
 ]]></Node>
-<StgValue><ssdm name="write_ln45"/></StgValue>
+<StgValue><ssdm name="write_ln43"/></StgValue>
 </operation>
 
 <operation id="70" st_id="2" stage="1" lat="1">
@@ -1005,10 +1005,10 @@ for.cond.cleanup:0 %write_ln45 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 
 
 <Node id="71" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-for.cond.cleanup:1 %write_ln46 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %s, i32 %y
+for.cond.cleanup:1 %write_ln44 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %s, i32 %y
 
 ]]></Node>
-<StgValue><ssdm name="write_ln46"/></StgValue>
+<StgValue><ssdm name="write_ln44"/></StgValue>
 </operation>
 
 <operation id="71" st_id="2" stage="1" lat="1">
@@ -1021,10 +1021,10 @@ for.cond.cleanup:1 %write_ln46 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 
 
 <Node id="72" bw="0">
 <![CDATA[
-for.cond.cleanup:2 %ret_ln56 = ret
+for.cond.cleanup:2 %ret_ln69 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln56"/></StgValue>
+<StgValue><ssdm name="ret_ln69"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -1444,25 +1444,25 @@ for.cond.cleanup:2 %ret_ln56 = ret
 </dataflow>
 <dataflow id="302" from="y4" to="y4_load" fromId="8" toId="37">
 </dataflow>
-<dataflow id="304" from="_ssdm_op_SpecPipeline" to="specpipeline_ln28" fromId="303" toId="38">
+<dataflow id="304" from="_ssdm_op_SpecPipeline" to="specpipeline_ln30" fromId="303" toId="38">
 </dataflow>
-<dataflow id="305" from="StgValue_114" to="specpipeline_ln28" fromId="114" toId="38">
+<dataflow id="305" from="StgValue_114" to="specpipeline_ln30" fromId="114" toId="38">
 </dataflow>
-<dataflow id="306" from="StgValue_95" to="specpipeline_ln28" fromId="95" toId="38">
+<dataflow id="306" from="StgValue_95" to="specpipeline_ln30" fromId="95" toId="38">
 </dataflow>
-<dataflow id="307" from="StgValue_95" to="specpipeline_ln28" fromId="95" toId="38">
+<dataflow id="307" from="StgValue_95" to="specpipeline_ln30" fromId="95" toId="38">
 </dataflow>
-<dataflow id="308" from="StgValue_95" to="specpipeline_ln28" fromId="95" toId="38">
+<dataflow id="308" from="StgValue_95" to="specpipeline_ln30" fromId="95" toId="38">
 </dataflow>
-<dataflow id="309" from="empty_0" to="specpipeline_ln28" fromId="101" toId="38">
+<dataflow id="309" from="empty_0" to="specpipeline_ln30" fromId="101" toId="38">
 </dataflow>
-<dataflow id="311" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln28" fromId="310" toId="39">
+<dataflow id="311" from="_ssdm_op_SpecLoopTripCount" to="speclooptripcount_ln30" fromId="310" toId="39">
 </dataflow>
-<dataflow id="313" from="StgValue_312" to="speclooptripcount_ln28" fromId="312" toId="39">
+<dataflow id="313" from="StgValue_312" to="speclooptripcount_ln30" fromId="312" toId="39">
 </dataflow>
-<dataflow id="314" from="StgValue_312" to="speclooptripcount_ln28" fromId="312" toId="39">
+<dataflow id="314" from="StgValue_312" to="speclooptripcount_ln30" fromId="312" toId="39">
 </dataflow>
-<dataflow id="315" from="StgValue_312" to="speclooptripcount_ln28" fromId="312" toId="39">
+<dataflow id="315" from="StgValue_312" to="speclooptripcount_ln30" fromId="312" toId="39">
 </dataflow>
 <dataflow id="317" from="_ssdm_op_SpecLoopName" to="specloopname_ln31" fromId="316" toId="40">
 </dataflow>
@@ -1474,27 +1474,27 @@ for.cond.cleanup:2 %ret_ln56 = ret
 </dataflow>
 <dataflow id="324" from="StgValue_323" to="tmp" fromId="323" toId="41">
 </dataflow>
-<dataflow id="325" from="i1_load" to="zext_ln36" fromId="27" toId="42">
+<dataflow id="325" from="i1_load" to="zext_ln35" fromId="27" toId="42">
 </dataflow>
-<dataflow id="326" from="y4_load" to="ashr_ln36" fromId="37" toId="43">
+<dataflow id="326" from="y4_load" to="ashr_ln35" fromId="37" toId="43">
 </dataflow>
-<dataflow id="327" from="zext_ln36" to="ashr_ln36" fromId="42" toId="43">
+<dataflow id="327" from="zext_ln35" to="ashr_ln35" fromId="42" toId="43">
 </dataflow>
 <dataflow id="329" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="p_shl9" fromId="328" toId="44">
 </dataflow>
-<dataflow id="330" from="ashr_ln36" to="p_shl9" fromId="43" toId="44">
+<dataflow id="330" from="ashr_ln35" to="p_shl9" fromId="43" toId="44">
 </dataflow>
 <dataflow id="332" from="StgValue_331" to="p_shl9" fromId="331" toId="44">
 </dataflow>
-<dataflow id="334" from="StgValue_333" to="sub_ln36_1" fromId="333" toId="45">
+<dataflow id="334" from="StgValue_333" to="sub_ln35_1" fromId="333" toId="45">
 </dataflow>
-<dataflow id="335" from="p_shl9" to="sub_ln36_1" fromId="44" toId="45">
+<dataflow id="335" from="p_shl9" to="sub_ln35_1" fromId="44" toId="45">
 </dataflow>
-<dataflow id="336" from="tmp" to="select_ln36" fromId="41" toId="46">
+<dataflow id="336" from="tmp" to="select_ln35" fromId="41" toId="46">
 </dataflow>
-<dataflow id="337" from="sub_ln36_1" to="select_ln36" fromId="45" toId="46">
+<dataflow id="337" from="sub_ln35_1" to="select_ln35" fromId="45" toId="46">
 </dataflow>
-<dataflow id="338" from="p_shl9" to="select_ln36" fromId="44" toId="46">
+<dataflow id="338" from="p_shl9" to="select_ln35" fromId="44" toId="46">
 </dataflow>
 <dataflow id="339" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="shl_ln" fromId="328" toId="47">
 </dataflow>
@@ -1502,51 +1502,51 @@ for.cond.cleanup:2 %ret_ln56 = ret
 </dataflow>
 <dataflow id="341" from="StgValue_331" to="shl_ln" fromId="331" toId="47">
 </dataflow>
-<dataflow id="342" from="shl_ln" to="sub_ln36" fromId="47" toId="48">
+<dataflow id="342" from="shl_ln" to="sub_ln35" fromId="47" toId="48">
 </dataflow>
-<dataflow id="343" from="select_ln36" to="sub_ln36" fromId="46" toId="48">
+<dataflow id="343" from="select_ln35" to="sub_ln35" fromId="46" toId="48">
 </dataflow>
 <dataflow id="345" from="_ssdm_op_PartSelect.i32.i48.i32.i32" to="x" fromId="344" toId="49">
 </dataflow>
-<dataflow id="346" from="sub_ln36" to="x" fromId="48" toId="49">
+<dataflow id="346" from="sub_ln35" to="x" fromId="48" toId="49">
 </dataflow>
 <dataflow id="348" from="StgValue_347" to="x" fromId="347" toId="49">
 </dataflow>
 <dataflow id="350" from="StgValue_349" to="x" fromId="349" toId="49">
 </dataflow>
-<dataflow id="351" from="x3_load" to="ashr_ln37" fromId="36" toId="50">
+<dataflow id="351" from="x3_load" to="ashr_ln36" fromId="36" toId="50">
 </dataflow>
-<dataflow id="352" from="zext_ln36" to="ashr_ln37" fromId="42" toId="50">
+<dataflow id="352" from="zext_ln35" to="ashr_ln36" fromId="42" toId="50">
 </dataflow>
 <dataflow id="353" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="p_shl8" fromId="328" toId="51">
 </dataflow>
-<dataflow id="354" from="ashr_ln37" to="p_shl8" fromId="50" toId="51">
+<dataflow id="354" from="ashr_ln36" to="p_shl8" fromId="50" toId="51">
 </dataflow>
 <dataflow id="355" from="StgValue_331" to="p_shl8" fromId="331" toId="51">
 </dataflow>
-<dataflow id="356" from="StgValue_333" to="sub_ln37" fromId="333" toId="52">
+<dataflow id="356" from="StgValue_333" to="sub_ln36" fromId="333" toId="52">
 </dataflow>
-<dataflow id="357" from="p_shl8" to="sub_ln37" fromId="51" toId="52">
+<dataflow id="357" from="p_shl8" to="sub_ln36" fromId="51" toId="52">
 </dataflow>
-<dataflow id="358" from="tmp" to="select_ln37" fromId="41" toId="53">
+<dataflow id="358" from="tmp" to="select_ln36" fromId="41" toId="53">
 </dataflow>
-<dataflow id="359" from="sub_ln37" to="select_ln37" fromId="52" toId="53">
+<dataflow id="359" from="sub_ln36" to="select_ln36" fromId="52" toId="53">
 </dataflow>
-<dataflow id="360" from="p_shl8" to="select_ln37" fromId="51" toId="53">
+<dataflow id="360" from="p_shl8" to="select_ln36" fromId="51" toId="53">
 </dataflow>
-<dataflow id="361" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="shl_ln37_1" fromId="328" toId="54">
+<dataflow id="361" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="shl_ln36_1" fromId="328" toId="54">
 </dataflow>
-<dataflow id="362" from="y4_load" to="shl_ln37_1" fromId="37" toId="54">
+<dataflow id="362" from="y4_load" to="shl_ln36_1" fromId="37" toId="54">
 </dataflow>
-<dataflow id="363" from="StgValue_331" to="shl_ln37_1" fromId="331" toId="54">
+<dataflow id="363" from="StgValue_331" to="shl_ln36_1" fromId="331" toId="54">
 </dataflow>
-<dataflow id="364" from="shl_ln37_1" to="add_ln37" fromId="54" toId="55">
+<dataflow id="364" from="shl_ln36_1" to="add_ln36" fromId="54" toId="55">
 </dataflow>
-<dataflow id="365" from="select_ln37" to="add_ln37" fromId="53" toId="55">
+<dataflow id="365" from="select_ln36" to="add_ln36" fromId="53" toId="55">
 </dataflow>
 <dataflow id="366" from="_ssdm_op_PartSelect.i32.i48.i32.i32" to="y" fromId="344" toId="56">
 </dataflow>
-<dataflow id="367" from="add_ln37" to="y" fromId="55" toId="56">
+<dataflow id="367" from="add_ln36" to="y" fromId="55" toId="56">
 </dataflow>
 <dataflow id="368" from="StgValue_347" to="y" fromId="347" toId="56">
 </dataflow>
@@ -1560,17 +1560,17 @@ for.cond.cleanup:2 %ret_ln56 = ret
 </dataflow>
 <dataflow id="374" from="StgValue_331" to="tmp_1" fromId="331" toId="58">
 </dataflow>
-<dataflow id="375" from="tmp_1" to="zext_ln38" fromId="58" toId="59">
+<dataflow id="375" from="tmp_1" to="zext_ln37" fromId="58" toId="59">
 </dataflow>
-<dataflow id="377" from="StgValue_376" to="sub_ln38_1" fromId="376" toId="60">
+<dataflow id="377" from="StgValue_376" to="sub_ln37_1" fromId="376" toId="60">
 </dataflow>
-<dataflow id="378" from="zext_ln38" to="sub_ln38_1" fromId="59" toId="60">
+<dataflow id="378" from="zext_ln37" to="sub_ln37_1" fromId="59" toId="60">
 </dataflow>
-<dataflow id="379" from="tmp" to="select_ln38" fromId="41" toId="61">
+<dataflow id="379" from="tmp" to="select_ln37" fromId="41" toId="61">
 </dataflow>
-<dataflow id="380" from="sub_ln38_1" to="select_ln38" fromId="60" toId="61">
+<dataflow id="380" from="sub_ln37_1" to="select_ln37" fromId="60" toId="61">
 </dataflow>
-<dataflow id="381" from="zext_ln38" to="select_ln38" fromId="59" toId="61">
+<dataflow id="381" from="zext_ln37" to="select_ln37" fromId="59" toId="61">
 </dataflow>
 <dataflow id="382" from="_ssdm_op_BitConcatenate.i48.i32.i16" to="shl_ln2" fromId="328" toId="62">
 </dataflow>
@@ -1578,43 +1578,43 @@ for.cond.cleanup:2 %ret_ln56 = ret
 </dataflow>
 <dataflow id="384" from="StgValue_331" to="shl_ln2" fromId="331" toId="62">
 </dataflow>
-<dataflow id="385" from="select_ln38" to="sext_ln38" fromId="61" toId="63">
+<dataflow id="385" from="select_ln37" to="sext_ln37" fromId="61" toId="63">
 </dataflow>
-<dataflow id="386" from="shl_ln2" to="sub_ln38" fromId="62" toId="64">
+<dataflow id="386" from="shl_ln2" to="sub_ln37" fromId="62" toId="64">
 </dataflow>
-<dataflow id="387" from="sext_ln38" to="sub_ln38" fromId="63" toId="64">
+<dataflow id="387" from="sext_ln37" to="sub_ln37" fromId="63" toId="64">
 </dataflow>
 <dataflow id="388" from="_ssdm_op_PartSelect.i32.i48.i32.i32" to="theta_2" fromId="344" toId="65">
 </dataflow>
-<dataflow id="389" from="sub_ln38" to="theta_2" fromId="64" toId="65">
+<dataflow id="389" from="sub_ln37" to="theta_2" fromId="64" toId="65">
 </dataflow>
 <dataflow id="390" from="StgValue_347" to="theta_2" fromId="347" toId="65">
 </dataflow>
 <dataflow id="391" from="StgValue_349" to="theta_2" fromId="349" toId="65">
 </dataflow>
-<dataflow id="392" from="y" to="store_ln37" fromId="56" toId="66">
+<dataflow id="392" from="y" to="store_ln36" fromId="56" toId="66">
 </dataflow>
-<dataflow id="393" from="y4" to="store_ln37" fromId="8" toId="66">
+<dataflow id="393" from="y4" to="store_ln36" fromId="8" toId="66">
 </dataflow>
-<dataflow id="394" from="x" to="store_ln36" fromId="49" toId="67">
+<dataflow id="394" from="x" to="store_ln35" fromId="49" toId="67">
 </dataflow>
-<dataflow id="395" from="x3" to="store_ln36" fromId="7" toId="67">
+<dataflow id="395" from="x3" to="store_ln35" fromId="7" toId="67">
 </dataflow>
-<dataflow id="396" from="theta_2" to="store_ln38" fromId="65" toId="68">
+<dataflow id="396" from="theta_2" to="store_ln37" fromId="65" toId="68">
 </dataflow>
-<dataflow id="397" from="theta_12" to="store_ln38" fromId="6" toId="68">
+<dataflow id="397" from="theta_12" to="store_ln37" fromId="6" toId="68">
 </dataflow>
-<dataflow id="399" from="_ssdm_op_Write.ap_none.i32P0A" to="write_ln45" fromId="398" toId="69">
+<dataflow id="399" from="_ssdm_op_Write.ap_none.i32P0A" to="write_ln43" fromId="398" toId="69">
 </dataflow>
-<dataflow id="400" from="c" to="write_ln45" fromId="82" toId="69">
+<dataflow id="400" from="c" to="write_ln43" fromId="82" toId="69">
 </dataflow>
-<dataflow id="401" from="x" to="write_ln45" fromId="49" toId="69">
+<dataflow id="401" from="x" to="write_ln43" fromId="49" toId="69">
 </dataflow>
-<dataflow id="402" from="_ssdm_op_Write.ap_none.i32P0A" to="write_ln46" fromId="398" toId="70">
+<dataflow id="402" from="_ssdm_op_Write.ap_none.i32P0A" to="write_ln44" fromId="398" toId="70">
 </dataflow>
-<dataflow id="403" from="s" to="write_ln46" fromId="81" toId="70">
+<dataflow id="403" from="s" to="write_ln44" fromId="81" toId="70">
 </dataflow>
-<dataflow id="404" from="y" to="write_ln46" fromId="56" toId="70">
+<dataflow id="404" from="y" to="write_ln44" fromId="56" toId="70">
 </dataflow>
 <dataflow id="405" from="icmp_ln31" to="StgValue_3" fromId="32" toId="3">
 </dataflow>

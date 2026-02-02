@@ -11,7 +11,7 @@ theta {
 	offset_end 27
 }
 s { 
-	dir I
+	dir O
 	width 64
 	depth 1
 	mode ap_none
@@ -19,12 +19,12 @@ s {
 	offset_end 39
 }
 c { 
-	dir I
+	dir O
 	width 64
 	depth 1
 	mode ap_none
-	offset 40
-	offset_end 51
+	offset 52
+	offset_end 63
 }
 ap_start { }
 ap_done { }

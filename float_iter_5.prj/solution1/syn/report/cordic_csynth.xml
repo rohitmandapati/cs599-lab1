@@ -15,37 +15,60 @@
 </UserAssignments>
 
 <PerformanceEstimates>
-<PipelineType>no</PipelineType>
+<PipelineType>loop auto-rewind stp (delay=0 cycles)</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>0.000</EstimatedClockPeriod>
+<EstimatedClockPeriod>7.042</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>0</Best-caseLatency>
-<Average-caseLatency>0</Average-caseLatency>
-<Worst-caseLatency>0</Worst-caseLatency>
-<Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
-<Interval-min>1</Interval-min>
-<Interval-max>1</Interval-max>
+<Best-caseLatency>61</Best-caseLatency>
+<Average-caseLatency>61</Average-caseLatency>
+<Worst-caseLatency>61</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.610 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.610 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.610 us</Worst-caseRealTimeLatency>
+<Interval-min>60</Interval-min>
+<Interval-max>60</Interval-max>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
+<SummaryOfLoopLatency>
+<VITIS_LOOP_54_1>
+<Slack>7.30</Slack>
+<TripCount>5</TripCount>
+<isPerfectNested>0</isPerfectNested>
+<Latency>59</Latency>
+<AbsoluteTimeLatency>590</AbsoluteTimeLatency>
+<PipelineII>12</PipelineII>
+<PipelineDepth>12</PipelineDepth>
+<PerformancePragma>-</PerformancePragma>
+<InstanceList>
+</InstanceList>
+</VITIS_LOOP_54_1>
+</SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>cordic.cpp:17</SourceLocation>
+<SummaryOfLoopViolations>
+<VITIS_LOOP_54_1>
+<Name>VITIS_LOOP_54_1</Name>
+<IssueType>II Violation</IssueType>
+<ViolationType>Memory Dependency</ViolationType>
+<IterationDistance>1</IterationDistance>
+<SourceLocation>cordic.cpp:54</SourceLocation>
+</VITIS_LOOP_54_1>
+</SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
-<BRAM_18K>0</BRAM_18K>
-<FF>251</FF>
-<LUT>435</LUT>
+<BRAM_18K>2</BRAM_18K>
+<DSP>42</DSP>
+<FF>3398</FF>
+<LUT>4156</LUT>
 <URAM>0</URAM>
-<DSP>0</DSP>
 </Resources>
 <AvailableResources>
 <BRAM_18K>288</BRAM_18K>

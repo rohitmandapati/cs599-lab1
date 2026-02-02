@@ -19,41 +19,41 @@
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>11</Best-caseLatency>
-            <Average-caseLatency>11</Average-caseLatency>
-            <Worst-caseLatency>11</Worst-caseLatency>
-            <Best-caseRealTimeLatency>0.110 us</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>0.110 us</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>0.110 us</Worst-caseRealTimeLatency>
-            <Interval-min>10</Interval-min>
-            <Interval-max>10</Interval-max>
+            <Best-caseLatency>81</Best-caseLatency>
+            <Average-caseLatency>81</Average-caseLatency>
+            <Worst-caseLatency>81</Worst-caseLatency>
+            <Best-caseRealTimeLatency>0.810 us</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>0.810 us</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>0.810 us</Worst-caseRealTimeLatency>
+            <Interval-min>80</Interval-min>
+            <Interval-max>80</Interval-max>
             <PerformancePragma>-</PerformancePragma>
         </SummaryOfOverallLatency>
         <SummaryOfLoopLatency>
-            <FIXED_STEP_LOOP>
+            <VITIS_LOOP_31_1>
                 <Slack>7.30</Slack>
-                <TripCount>5</TripCount>
+                <TripCount>40</TripCount>
                 <isPerfectNested>0</isPerfectNested>
-                <Latency>9</Latency>
-                <AbsoluteTimeLatency>90</AbsoluteTimeLatency>
+                <Latency>79</Latency>
+                <AbsoluteTimeLatency>790</AbsoluteTimeLatency>
                 <PipelineII>2</PipelineII>
                 <PipelineDepth>2</PipelineDepth>
                 <PerformancePragma>-</PerformancePragma>
                 <InstanceList/>
-            </FIXED_STEP_LOOP>
+            </VITIS_LOOP_31_1>
         </SummaryOfLoopLatency>
         <SummaryOfViolations>
             <IssueType>-</IssueType>
             <ViolationType>-</ViolationType>
             <SourceLocation>cordic.cpp:17</SourceLocation>
             <SummaryOfLoopViolations>
-                <FIXED_STEP_LOOP>
-                    <Name>FIXED_STEP_LOOP</Name>
+                <VITIS_LOOP_31_1>
+                    <Name>VITIS_LOOP_31_1</Name>
                     <IssueType>II Violation</IssueType>
                     <ViolationType>Memory Dependency</ViolationType>
                     <IterationDistance>1</IterationDistance>
                     <SourceLocation>cordic.cpp:31</SourceLocation>
-                </FIXED_STEP_LOOP>
+                </VITIS_LOOP_31_1>
             </SummaryOfLoopViolations>
         </SummaryOfViolations>
     </PerformanceEstimates>
@@ -61,8 +61,8 @@
         <Resources>
             <BRAM_18K>1</BRAM_18K>
             <DSP>20</DSP>
-            <FF>1089</FF>
-            <LUT>1587</LUT>
+            <FF>1092</FF>
+            <LUT>1591</LUT>
             <URAM>0</URAM>
         </Resources>
         <AvailableResources>
@@ -298,14 +298,14 @@
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="2">
             <ModuleName>cordic</ModuleName>
-            <BindInstances>ashr_ln36_fu_189_p2 mul_64s_33s_96_1_1_U2 select_ln36_fu_235_p3 sub_ln36_fu_248_p2 ashr_ln37_fu_200_p2 mul_64s_33s_96_1_1_U3 select_ln37_fu_272_p3 add_ln37_fu_285_p2 mul_32ns_33s_65_1_1_U1 select_ln38_fu_319_p3 sub_ln38_fu_337_p2 i_fu_211_p2 icmp_ln31_fu_217_p2 cordic_ctab_U control_s_axi_U</BindInstances>
+            <BindInstances>ashr_ln35_fu_189_p2 mul_64s_33s_96_1_1_U2 select_ln35_fu_235_p3 sub_ln35_fu_248_p2 ashr_ln36_fu_200_p2 mul_64s_33s_96_1_1_U3 select_ln36_fu_272_p3 add_ln36_fu_285_p2 mul_32ns_33s_65_1_1_U1 select_ln37_fu_319_p3 sub_ln37_fu_337_p2 i_fu_211_p2 icmp_ln31_fu_217_p2 cordic_ctab_U control_s_axi_U</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
             <Name>cordic</Name>
             <Loops>
-                <FIXED_STEP_LOOP/>
+                <VITIS_LOOP_31_1/>
             </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
@@ -314,43 +314,43 @@
                     <EstimatedClockPeriod>6.493</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>11</Best-caseLatency>
-                    <Average-caseLatency>11</Average-caseLatency>
-                    <Worst-caseLatency>11</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0.110 us</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0.110 us</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0.110 us</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>10</PipelineInitiationInterval>
+                    <Best-caseLatency>81</Best-caseLatency>
+                    <Average-caseLatency>81</Average-caseLatency>
+                    <Worst-caseLatency>81</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.810 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.810 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.810 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>80</PipelineInitiationInterval>
                     <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
                     <PerformancePragma>-</PerformancePragma>
                 </SummaryOfOverallLatency>
                 <SummaryOfLoopLatency>
-                    <FIXED_STEP_LOOP>
-                        <Name>FIXED_STEP_LOOP</Name>
+                    <VITIS_LOOP_31_1>
+                        <Name>VITIS_LOOP_31_1</Name>
                         <Slack>7.30</Slack>
-                        <TripCount>5</TripCount>
+                        <TripCount>40</TripCount>
                         <isPerfectNested>0</isPerfectNested>
-                        <Latency>9</Latency>
-                        <AbsoluteTimeLatency>90.000 ns</AbsoluteTimeLatency>
+                        <Latency>79</Latency>
+                        <AbsoluteTimeLatency>0.790 us</AbsoluteTimeLatency>
                         <PipelineII>2</PipelineII>
                         <PipelineDepth>2</PipelineDepth>
                         <PipelineType>yes</PipelineType>
                         <PerformancePragma>-</PerformancePragma>
                         <InstanceList/>
-                    </FIXED_STEP_LOOP>
+                    </VITIS_LOOP_31_1>
                 </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
                     <SourceLocation>cordic.cpp:17</SourceLocation>
                     <SummaryOfLoopViolations>
-                        <FIXED_STEP_LOOP>
-                            <Name>FIXED_STEP_LOOP</Name>
+                        <VITIS_LOOP_31_1>
+                            <Name>VITIS_LOOP_31_1</Name>
                             <IssueType>II Violation</IssueType>
                             <ViolationType>Memory Dependency</ViolationType>
                             <IterationDistance>1</IterationDistance>
                             <SourceLocation>cordic.cpp:31</SourceLocation>
-                        </FIXED_STEP_LOOP>
+                        </VITIS_LOOP_31_1>
                     </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
@@ -362,10 +362,10 @@
                     <DSP>20</DSP>
                     <AVAIL_DSP>1248</AVAIL_DSP>
                     <UTIL_DSP>1</UTIL_DSP>
-                    <FF>1089</FF>
+                    <FF>1092</FF>
                     <AVAIL_FF>234240</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>1587</LUT>
+                    <LUT>1591</LUT>
                     <AVAIL_LUT>117120</AVAIL_LUT>
                     <UTIL_LUT>1</UTIL_LUT>
                     <URAM>0</URAM>
@@ -374,19 +374,19 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op ashr" DSP="0" ID="" IMPL="auto_pipe" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="ashr" PRAGMA="" RTLNAME="ashr_ln36_fu_189_p2" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="ashr_ln36" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="8" ID="" IMPL="auto" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_64s_33s_96_1_1_U2" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln36" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln36_fu_235_p3" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln36" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln36_fu_248_p2" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln36" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op ashr" DSP="0" ID="" IMPL="auto_pipe" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="ashr" PRAGMA="" RTLNAME="ashr_ln37_fu_200_p2" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="ashr_ln37" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="8" ID="" IMPL="auto" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_64s_33s_96_1_1_U3" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln37" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln37_fu_272_p3" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln37" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="add_ln37_fu_285_p2" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln37" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32ns_33s_65_1_1_U1" SOURCE="cordic.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln38" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="select" PRAGMA="" RTLNAME="select_ln38_fu_319_p3" SOURCE="cordic.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln38" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln38_fu_337_p2" SOURCE="cordic.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln38" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="add" PRAGMA="" RTLNAME="i_fu_211_p2" SOURCE="cordic.cpp:31" STORAGESUBTYPE="" URAM="0" VARIABLE="i" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="FIXED_STEP_LOOP" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln31_fu_217_p2" SOURCE="cordic.cpp:31" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln31" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op ashr" DSP="0" ID="" IMPL="auto_pipe" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="ashr" PRAGMA="" RTLNAME="ashr_ln35_fu_189_p2" SOURCE="cordic.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="ashr_ln35" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="8" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="mul" PRAGMA="" RTLNAME="mul_64s_33s_96_1_1_U2" SOURCE="cordic.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln35" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln35_fu_235_p3" SOURCE="cordic.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln35" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln35_fu_248_p2" SOURCE="cordic.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln35" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op ashr" DSP="0" ID="" IMPL="auto_pipe" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="ashr" PRAGMA="" RTLNAME="ashr_ln36_fu_200_p2" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="ashr_ln36" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="8" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="mul" PRAGMA="" RTLNAME="mul_64s_33s_96_1_1_U3" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln36" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln36_fu_272_p3" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln36" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="add" PRAGMA="" RTLNAME="add_ln36_fu_285_p2" SOURCE="cordic.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln36" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32ns_33s_65_1_1_U1" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln37" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln37_fu_319_p3" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln37" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln37_fu_337_p2" SOURCE="cordic.cpp:37" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln37" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="add" PRAGMA="" RTLNAME="i_fu_211_p2" SOURCE="cordic.cpp:31" STORAGESUBTYPE="" URAM="0" VARIABLE="i" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_31_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln31_fu_217_p2" SOURCE="cordic.cpp:31" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln31" VISIBLE="false"/>
                 <BindNode BINDTYPE="storage" BRAM="1" BUNDLEDNAME="" DISPNAME="bind_storage rom_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="rom_1p" PRAGMA="" RTLNAME="cordic_ctab_U" SOURCE="" STORAGESIZE="32 64 1" STORAGESUBTYPE="" STORAGEUSAGE="rom_1p" URAM="0" VARIABLE="cordic_ctab" VISIBLE="true"/>
                 <BindNode BINDTYPE="adapter" BRAM="0" BUNDLEDNAME="control" DISPNAME="bind_adapter " DSP="0" ID="" IMPL="" LATENCY="" LOOP="" OPTYPE="" PRAGMA="" RTLNAME="control_s_axi_U" SOURCE="" STORAGESIZE="" STORAGESUBTYPE="s_axilite" STORAGEUSAGE="interface" URAM="0" VARIABLE=""/>
             </BindNodes>

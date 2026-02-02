@@ -10,7 +10,7 @@
 <Module>
 <Name>cordic</Name>
 <Loops>
-<FIXED_STEP_LOOP></FIXED_STEP_LOOP>
+<VITIS_LOOP_31_1></VITIS_LOOP_31_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -19,43 +19,43 @@
 <EstimatedClockPeriod>3.995</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>7</Best-caseLatency>
-<Average-caseLatency>7</Average-caseLatency>
-<Worst-caseLatency>7</Worst-caseLatency>
-<Best-caseRealTimeLatency>70.000 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>70.000 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>70.000 ns</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>5</PipelineInitiationInterval>
+<Best-caseLatency>42</Best-caseLatency>
+<Average-caseLatency>42</Average-caseLatency>
+<Worst-caseLatency>42</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.420 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.420 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.420 us</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>40</PipelineInitiationInterval>
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<FIXED_STEP_LOOP>
-<Name>FIXED_STEP_LOOP</Name>
+<VITIS_LOOP_31_1>
+<Name>VITIS_LOOP_31_1</Name>
 <Slack>7.30</Slack>
-<TripCount>5</TripCount>
+<TripCount>40</TripCount>
 <isPerfectNested>0</isPerfectNested>
-<Latency>5</Latency>
-<AbsoluteTimeLatency>50.000 ns</AbsoluteTimeLatency>
+<Latency>40</Latency>
+<AbsoluteTimeLatency>0.400 us</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <PipelineType>yes</PipelineType>
 <PerformancePragma>-</PerformancePragma>
 <InstanceList>
 </InstanceList>
-</FIXED_STEP_LOOP>
+</VITIS_LOOP_31_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>cordic.cpp:17</SourceLocation>
 <SummaryOfLoopViolations>
-<FIXED_STEP_LOOP>
-<Name>FIXED_STEP_LOOP</Name>
+<VITIS_LOOP_31_1>
+<Name>VITIS_LOOP_31_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>cordic.cpp:31</SourceLocation>
-</FIXED_STEP_LOOP>
+</VITIS_LOOP_31_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -64,10 +64,10 @@
 <BRAM_18K>1</BRAM_18K>
 <AVAIL_BRAM>288</AVAIL_BRAM>
 <UTIL_BRAM>~0</UTIL_BRAM>
-<FF>324</FF>
+<FF>330</FF>
 <AVAIL_FF>234240</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>970</LUT>
+<LUT>974</LUT>
 <AVAIL_LUT>117120</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <URAM>0</URAM>

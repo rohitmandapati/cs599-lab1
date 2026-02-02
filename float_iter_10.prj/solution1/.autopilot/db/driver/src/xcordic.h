@@ -102,9 +102,7 @@ void XCordic_DisableAutoRestart(XCordic *InstancePtr);
 
 void XCordic_Set_theta(XCordic *InstancePtr, u64 Data);
 u64 XCordic_Get_theta(XCordic *InstancePtr);
-void XCordic_Set_s(XCordic *InstancePtr, u64 Data);
 u64 XCordic_Get_s(XCordic *InstancePtr);
-void XCordic_Set_c(XCordic *InstancePtr, u64 Data);
 u64 XCordic_Get_c(XCordic *InstancePtr);
 
 void XCordic_InterruptGlobalEnable(XCordic *InstancePtr);

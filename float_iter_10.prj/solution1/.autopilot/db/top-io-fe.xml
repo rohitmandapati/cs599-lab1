@@ -6,14 +6,14 @@
           <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="16"/>
         </hw>
       </arg>
-      <arg id="1" access_type="" src_name="s" src_type="double&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+      <arg id="1" access_type="w" src_name="s" src_type="double&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
         <hw hw_usage="data" hw_interface="S_AXILite" hw_name="control" hw_bitwidth="64" hw_size_or_depth="1" hw_kernel_support="true">
           <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="28"/>
         </hw>
       </arg>
-      <arg id="2" access_type="" src_name="c" src_type="double&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+      <arg id="2" access_type="w" src_name="c" src_type="double&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
         <hw hw_usage="data" hw_interface="S_AXILite" hw_name="control" hw_bitwidth="64" hw_size_or_depth="1" hw_kernel_support="true">
-          <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="40"/>
+          <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="52"/>
         </hw>
       </arg>
     </args>

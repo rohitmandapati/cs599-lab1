@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'cordic'
 ================================================================
 + General Information: 
-    * Date:           Sun Feb  1 17:27:40 2026
+    * Date:           Sun Feb  1 22:05:42 2026
     * Version:        2025.1 (Build 6135595 on May 21 2025)
     * Project:        fixed_32_16_20.prj
     * Solution:       solution1 (Vitis Kernel Flow Target)
@@ -15,13 +15,13 @@
 + Performance & Resource Estimates: 
     
     PS: '+' for module; 'o' for loop; '*' for dataflow
-    +--------------------+------+------+---------+--------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
-    |       Modules      | Issue|      |      Latency     | Iteration|         | Trip |          |         |    |           |           |     |
-    |       & Loops      | Type | Slack| (cycles)|  (ns)  |  Latency | Interval| Count| Pipelined|  BRAM   | DSP|     FF    |    LUT    | URAM|
-    +--------------------+------+------+---------+--------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
-    |+ cordic            |     -|  3.30|        7|  70.000|         -|        5|     -|    rewind|  1 (~0%)|   -|  324 (~0%)|  970 (~0%)|    -|
-    | o FIXED_STEP_LOOP  |     -|  7.30|        5|  50.000|         2|        1|     5|       yes|        -|   -|          -|          -|    -|
-    +--------------------+------+------+---------+--------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
+    +--------------------+------+------+---------+---------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
+    |       Modules      | Issue|      |      Latency      | Iteration|         | Trip |          |         |    |           |           |     |
+    |       & Loops      | Type | Slack| (cycles)|   (ns)  |  Latency | Interval| Count| Pipelined|  BRAM   | DSP|     FF    |    LUT    | URAM|
+    +--------------------+------+------+---------+---------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
+    |+ cordic            |     -|  3.30|       42|  420.000|         -|       40|     -|    rewind|  1 (~0%)|   -|  330 (~0%)|  974 (~0%)|    -|
+    | o VITIS_LOOP_31_1  |     -|  7.30|       40|  400.000|         2|        1|    40|       yes|        -|   -|          -|          -|    -|
+    +--------------------+------+------+---------+---------+----------+---------+------+----------+---------+----+-----------+-----------+-----+
 
 
 ================================================================
@@ -87,17 +87,17 @@
 | Name                    | DSP | Pragma | Variable    | Op     | Impl      | Latency |
 +-------------------------+-----+--------+-------------+--------+-----------+---------+
 | + cordic                | 0   |        |             |        |           |         |
-|   ashr_ln36_fu_196_p2   |     |        | ashr_ln36   | ashr   | auto_pipe | 0       |
-|   sub_ln36_1_fu_210_p2  |     |        | sub_ln36_1  | sub    | fabric    | 0       |
-|   select_ln36_fu_216_p3 |     |        | select_ln36 | select | auto_sel  | 0       |
-|   sub_ln36_fu_232_p2    |     |        | sub_ln36    | sub    | fabric    | 0       |
-|   ashr_ln37_fu_249_p2   |     |        | ashr_ln37   | ashr   | auto_pipe | 0       |
-|   sub_ln37_fu_263_p2    |     |        | sub_ln37    | sub    | fabric    | 0       |
-|   select_ln37_fu_269_p3 |     |        | select_ln37 | select | auto_sel  | 0       |
-|   add_ln37_fu_285_p2    |     |        | add_ln37    | add    | fabric    | 0       |
-|   sub_ln38_1_fu_314_p2  |     |        | sub_ln38_1  | sub    | fabric    | 0       |
-|   select_ln38_fu_320_p3 |     |        | select_ln38 | select | auto_sel  | 0       |
-|   sub_ln38_fu_340_p2    |     |        | sub_ln38    | sub    | fabric    | 0       |
+|   ashr_ln35_fu_196_p2   |     |        | ashr_ln35   | ashr   | auto_pipe | 0       |
+|   sub_ln35_1_fu_210_p2  |     |        | sub_ln35_1  | sub    | fabric    | 0       |
+|   select_ln35_fu_216_p3 |     |        | select_ln35 | select | auto_sel  | 0       |
+|   sub_ln35_fu_232_p2    |     |        | sub_ln35    | sub    | fabric    | 0       |
+|   ashr_ln36_fu_249_p2   |     |        | ashr_ln36   | ashr   | auto_pipe | 0       |
+|   sub_ln36_fu_263_p2    |     |        | sub_ln36    | sub    | fabric    | 0       |
+|   select_ln36_fu_269_p3 |     |        | select_ln36 | select | auto_sel  | 0       |
+|   add_ln36_fu_285_p2    |     |        | add_ln36    | add    | fabric    | 0       |
+|   sub_ln37_1_fu_314_p2  |     |        | sub_ln37_1  | sub    | fabric    | 0       |
+|   select_ln37_fu_320_p3 |     |        | select_ln37 | select | auto_sel  | 0       |
+|   sub_ln37_fu_340_p2    |     |        | sub_ln37    | sub    | fabric    | 0       |
 |   i_fu_159_p2           |     |        | i           | add    | fabric    | 0       |
 |   icmp_ln31_fu_165_p2   |     |        | icmp_ln31   | seteq  | auto      | 0       |
 +-------------------------+-----+--------+-------------+--------+-----------+---------+

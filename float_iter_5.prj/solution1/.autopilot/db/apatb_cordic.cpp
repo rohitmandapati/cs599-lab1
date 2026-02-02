@@ -30,6 +30,8 @@ using namespace std;
 
 
 // tvout file define:
+#define AUTOTB_TVOUT_PC_s "../tv/rtldatafile/rtl.cordic.autotvout_s.dat"
+#define AUTOTB_TVOUT_PC_c "../tv/rtldatafile/rtl.cordic.autotvout_c.dat"
 
 
 namespace hls::sim
@@ -1253,8 +1255,9 @@ void apatb_cordic_hw(double __xlx_apatb_param_theta, void* __xlx_apatb_param_s, 
     .name = "s",
     .width = 64,
 #ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_s),
 #else
-    .owriter = nullptr,
+    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_s),
     .iwriter = new hls::sim::Writer(AUTOTB_TVIN_s),
 #endif
   };
@@ -1264,8 +1267,9 @@ void apatb_cordic_hw(double __xlx_apatb_param_theta, void* __xlx_apatb_param_s, 
     .name = "c",
     .width = 64,
 #ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_c),
 #else
-    .owriter = nullptr,
+    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_c),
     .iwriter = new hls::sim::Writer(AUTOTB_TVIN_c),
 #endif
   };
@@ -1274,6 +1278,8 @@ void apatb_cordic_hw(double __xlx_apatb_param_theta, void* __xlx_apatb_param_s, 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
+    check(port1);
+    check(port2);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     tcl.containsVLA = 0;
@@ -1287,6 +1293,8 @@ void apatb_cordic_hw(double __xlx_apatb_param_theta, void* __xlx_apatb_param_s, 
     CodeState = CALL_C_DUT;
     cordic_hw_stub_wrapper(__xlx_apatb_param_theta, __xlx_apatb_param_s, __xlx_apatb_param_c);
     CodeState = DUMP_OUTPUTS;
+    dump(port1, port1.owriter, tcl.AESL_transaction);
+    dump(port2, port2.owriter, tcl.AESL_transaction);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

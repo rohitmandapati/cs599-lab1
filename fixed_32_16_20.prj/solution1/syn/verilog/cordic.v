@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="cordic_cordic,hls_ip_2025_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xck26-sfvc784-2LV-c,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=3.994667,HLS_SYN_LAT=7,HLS_SYN_TPT=none,HLS_SYN_MEM=1,HLS_SYN_DSP=0,HLS_SYN_FF=324,HLS_SYN_LUT=970,HLS_VERSION=2025_1}" *)
+(* CORE_GENERATION_INFO="cordic_cordic,hls_ip_2025_1,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xck26-sfvc784-2LV-c,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=3.994667,HLS_SYN_LAT=42,HLS_SYN_TPT=none,HLS_SYN_MEM=1,HLS_SYN_DSP=0,HLS_SYN_FF=330,HLS_SYN_LUT=974,HLS_VERSION=2025_1}" *)
 
 module cordic (
         ap_clk,
@@ -85,15 +85,15 @@ reg   [31:0] s;
 reg   [31:0] c;
 wire   [5:0] cordic_ctab_address0;
 wire   [15:0] cordic_ctab_q0;
-reg   [2:0] i1_load_reg_399;
+reg   [5:0] i1_load_reg_399;
 reg    ap_block_pp0_stage0_11001;
 reg   [0:0] icmp_ln31_reg_409;
 wire   [63:0] zext_ln31_fu_154_p1;
 wire    ap_block_pp0_stage0;
-reg   [2:0] i1_fu_82;
-wire   [2:0] i_fu_159_p2;
+reg   [5:0] i1_fu_82;
+wire   [5:0] i_fu_159_p2;
 wire    ap_loop_init;
-reg   [2:0] ap_sig_allocacmp_i1_load;
+reg   [5:0] ap_sig_allocacmp_i1_load;
 reg   [31:0] theta_12_fu_86;
 reg   [31:0] x3_fu_90;
 reg   [31:0] y4_fu_94;
@@ -102,27 +102,27 @@ reg    ap_loop_exit_ready_pp0_iter1_reg;
 reg    ap_block_pp0_stage0_01001;
 reg   [31:0] s_preg;
 reg    cordic_ctab_ce0_local;
-wire   [31:0] zext_ln36_fu_193_p1;
-wire   [31:0] ashr_ln36_fu_196_p2;
+wire   [31:0] zext_ln35_fu_193_p1;
+wire   [31:0] ashr_ln35_fu_196_p2;
 wire   [47:0] p_shl9_fu_202_p3;
 wire   [0:0] tmp_fu_185_p3;
-wire   [47:0] sub_ln36_1_fu_210_p2;
+wire   [47:0] sub_ln35_1_fu_210_p2;
 wire   [47:0] shl_ln_fu_224_p3;
-wire   [47:0] select_ln36_fu_216_p3;
-wire   [47:0] sub_ln36_fu_232_p2;
-wire   [31:0] ashr_ln37_fu_249_p2;
+wire   [47:0] select_ln35_fu_216_p3;
+wire   [47:0] sub_ln35_fu_232_p2;
+wire   [31:0] ashr_ln36_fu_249_p2;
 wire   [47:0] p_shl8_fu_255_p3;
-wire   [47:0] sub_ln37_fu_263_p2;
-wire   [47:0] shl_ln37_1_fu_277_p3;
-wire   [47:0] select_ln37_fu_269_p3;
-wire   [47:0] add_ln37_fu_285_p2;
+wire   [47:0] sub_ln36_fu_263_p2;
+wire   [47:0] shl_ln36_1_fu_277_p3;
+wire   [47:0] select_ln36_fu_269_p3;
+wire   [47:0] add_ln36_fu_285_p2;
 wire   [31:0] tmp_1_fu_302_p3;
-wire   [32:0] zext_ln38_fu_310_p1;
-wire   [32:0] sub_ln38_1_fu_314_p2;
-wire   [32:0] select_ln38_fu_320_p3;
+wire   [32:0] zext_ln37_fu_310_p1;
+wire   [32:0] sub_ln37_1_fu_314_p2;
+wire   [32:0] select_ln37_fu_320_p3;
 wire   [47:0] shl_ln2_fu_328_p3;
-wire  signed [47:0] sext_ln38_fu_336_p1;
-wire   [47:0] sub_ln38_fu_340_p2;
+wire  signed [47:0] sext_ln37_fu_336_p1;
+wire   [47:0] sub_ln37_fu_340_p2;
 wire    ap_continue_int;
 reg    ap_done_int;
 reg   [0:0] ap_NS_fsm;
@@ -141,7 +141,7 @@ initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 ap_enable_reg_pp0_iter1 = 1'b0;
 #0 ap_done_reg = 1'b0;
-#0 i1_fu_82 = 3'd0;
+#0 i1_fu_82 = 6'd0;
 #0 theta_12_fu_86 = 32'd0;
 #0 x3_fu_90 = 32'd0;
 #0 y4_fu_94 = 32'd0;
@@ -247,7 +247,7 @@ always @ (posedge ap_clk) begin
         c_preg <= 32'd0;
     end else begin
         if (((icmp_ln31_reg_409 == 1'd1) & (1'b0 == ap_block_pp0_stage0_01001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_exit_ready_pp0_iter1_reg == 1'b1))) begin
-            c_preg <= {{sub_ln36_fu_232_p2[47:16]}};
+            c_preg <= {{sub_ln35_fu_232_p2[47:16]}};
         end
     end
 end
@@ -257,7 +257,7 @@ always @ (posedge ap_clk) begin
         s_preg <= 32'd0;
     end else begin
         if (((icmp_ln31_reg_409 == 1'd1) & (1'b0 == ap_block_pp0_stage0_01001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_exit_ready_pp0_iter1_reg == 1'b1))) begin
-            s_preg <= {{add_ln37_fu_285_p2[47:16]}};
+            s_preg <= {{add_ln36_fu_285_p2[47:16]}};
         end
     end
 end
@@ -295,7 +295,7 @@ if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begi
     if (((ap_start_int == 1'b1) & (ap_loop_init == 1'b1))) begin
         theta_12_fu_86 <= theta;
     end else if ((ap_enable_reg_pp0_iter1 == 1'b1)) begin
-        theta_12_fu_86 <= {{sub_ln38_fu_340_p2[47:16]}};
+        theta_12_fu_86 <= {{sub_ln37_fu_340_p2[47:16]}};
     end
 end
 end
@@ -305,7 +305,7 @@ if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begi
     if (((ap_start_int == 1'b1) & (ap_loop_init == 1'b1))) begin
         x3_fu_90 <= 32'd39796;
     end else if ((ap_enable_reg_pp0_iter1 == 1'b1)) begin
-        x3_fu_90 <= {{sub_ln36_fu_232_p2[47:16]}};
+        x3_fu_90 <= {{sub_ln35_fu_232_p2[47:16]}};
     end
 end
 end
@@ -315,7 +315,7 @@ if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begi
     if (((ap_start_int == 1'b1) & (ap_loop_init == 1'b1))) begin
         y4_fu_94 <= 32'd0;
     end else if ((ap_enable_reg_pp0_iter1 == 1'b1)) begin
-        y4_fu_94 <= {{add_ln37_fu_285_p2[47:16]}};
+        y4_fu_94 <= {{add_ln36_fu_285_p2[47:16]}};
     end
 end
 end
@@ -369,7 +369,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_pp0_stage0) & (ap_start_int == 1'b1) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_init == 1'b1))) begin
-        ap_sig_allocacmp_i1_load = 3'd0;
+        ap_sig_allocacmp_i1_load = 6'd0;
     end else begin
         ap_sig_allocacmp_i1_load = i1_fu_82;
     end
@@ -377,7 +377,7 @@ end
 
 always @ (*) begin
     if (((icmp_ln31_reg_409 == 1'd1) & (1'b0 == ap_block_pp0_stage0_01001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_exit_ready_pp0_iter1_reg == 1'b1))) begin
-        c = {{sub_ln36_fu_232_p2[47:16]}};
+        c = {{sub_ln35_fu_232_p2[47:16]}};
     end else begin
         c = c_preg;
     end
@@ -393,7 +393,7 @@ end
 
 always @ (*) begin
     if (((icmp_ln31_reg_409 == 1'd1) & (1'b0 == ap_block_pp0_stage0_01001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_exit_ready_pp0_iter1_reg == 1'b1))) begin
-        s = {{add_ln37_fu_285_p2[47:16]}};
+        s = {{add_ln36_fu_285_p2[47:16]}};
     end else begin
         s = s_preg;
     end
@@ -410,7 +410,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln37_fu_285_p2 = (shl_ln37_1_fu_277_p3 + select_ln37_fu_269_p3);
+assign add_ln36_fu_285_p2 = (shl_ln36_1_fu_277_p3 + select_ln36_fu_269_p3);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -446,43 +446,43 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign ashr_ln36_fu_196_p2 = $signed(y4_fu_94) >>> zext_ln36_fu_193_p1;
+assign ashr_ln35_fu_196_p2 = $signed(y4_fu_94) >>> zext_ln35_fu_193_p1;
 
-assign ashr_ln37_fu_249_p2 = $signed(x3_fu_90) >>> zext_ln36_fu_193_p1;
+assign ashr_ln36_fu_249_p2 = $signed(x3_fu_90) >>> zext_ln35_fu_193_p1;
 
 assign cordic_ctab_address0 = zext_ln31_fu_154_p1;
 
-assign i_fu_159_p2 = (ap_sig_allocacmp_i1_load + 3'd1);
+assign i_fu_159_p2 = (ap_sig_allocacmp_i1_load + 6'd1);
 
-assign icmp_ln31_fu_165_p2 = ((ap_sig_allocacmp_i1_load == 3'd4) ? 1'b1 : 1'b0);
+assign icmp_ln31_fu_165_p2 = ((ap_sig_allocacmp_i1_load == 6'd39) ? 1'b1 : 1'b0);
 
-assign p_shl8_fu_255_p3 = {{ashr_ln37_fu_249_p2}, {16'd0}};
+assign p_shl8_fu_255_p3 = {{ashr_ln36_fu_249_p2}, {16'd0}};
 
-assign p_shl9_fu_202_p3 = {{ashr_ln36_fu_196_p2}, {16'd0}};
+assign p_shl9_fu_202_p3 = {{ashr_ln35_fu_196_p2}, {16'd0}};
 
-assign select_ln36_fu_216_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln36_1_fu_210_p2 : p_shl9_fu_202_p3);
+assign select_ln35_fu_216_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln35_1_fu_210_p2 : p_shl9_fu_202_p3);
 
-assign select_ln37_fu_269_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln37_fu_263_p2 : p_shl8_fu_255_p3);
+assign select_ln36_fu_269_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln36_fu_263_p2 : p_shl8_fu_255_p3);
 
-assign select_ln38_fu_320_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln38_1_fu_314_p2 : zext_ln38_fu_310_p1);
+assign select_ln37_fu_320_p3 = ((tmp_fu_185_p3[0:0] == 1'b1) ? sub_ln37_1_fu_314_p2 : zext_ln37_fu_310_p1);
 
-assign sext_ln38_fu_336_p1 = $signed(select_ln38_fu_320_p3);
+assign sext_ln37_fu_336_p1 = $signed(select_ln37_fu_320_p3);
 
 assign shl_ln2_fu_328_p3 = {{theta_12_fu_86}, {16'd0}};
 
-assign shl_ln37_1_fu_277_p3 = {{y4_fu_94}, {16'd0}};
+assign shl_ln36_1_fu_277_p3 = {{y4_fu_94}, {16'd0}};
 
 assign shl_ln_fu_224_p3 = {{x3_fu_90}, {16'd0}};
 
-assign sub_ln36_1_fu_210_p2 = (48'd0 - p_shl9_fu_202_p3);
+assign sub_ln35_1_fu_210_p2 = (48'd0 - p_shl9_fu_202_p3);
 
-assign sub_ln36_fu_232_p2 = (shl_ln_fu_224_p3 - select_ln36_fu_216_p3);
+assign sub_ln35_fu_232_p2 = (shl_ln_fu_224_p3 - select_ln35_fu_216_p3);
 
-assign sub_ln37_fu_263_p2 = (48'd0 - p_shl8_fu_255_p3);
+assign sub_ln36_fu_263_p2 = (48'd0 - p_shl8_fu_255_p3);
 
-assign sub_ln38_1_fu_314_p2 = (33'd0 - zext_ln38_fu_310_p1);
+assign sub_ln37_1_fu_314_p2 = (33'd0 - zext_ln37_fu_310_p1);
 
-assign sub_ln38_fu_340_p2 = ($signed(shl_ln2_fu_328_p3) - $signed(sext_ln38_fu_336_p1));
+assign sub_ln37_fu_340_p2 = ($signed(shl_ln2_fu_328_p3) - $signed(sext_ln37_fu_336_p1));
 
 assign tmp_1_fu_302_p3 = {{cordic_ctab_q0}, {16'd0}};
 
@@ -490,8 +490,8 @@ assign tmp_fu_185_p3 = theta_12_fu_86[32'd31];
 
 assign zext_ln31_fu_154_p1 = ap_sig_allocacmp_i1_load;
 
-assign zext_ln36_fu_193_p1 = i1_load_reg_399;
+assign zext_ln35_fu_193_p1 = i1_load_reg_399;
 
-assign zext_ln38_fu_310_p1 = tmp_1_fu_302_p3;
+assign zext_ln37_fu_310_p1 = tmp_1_fu_302_p3;
 
 endmodule //cordic

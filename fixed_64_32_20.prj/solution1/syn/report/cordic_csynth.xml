@@ -22,42 +22,42 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>11</Best-caseLatency>
-<Average-caseLatency>11</Average-caseLatency>
-<Worst-caseLatency>11</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.110 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.110 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.110 us</Worst-caseRealTimeLatency>
-<Interval-min>10</Interval-min>
-<Interval-max>10</Interval-max>
+<Best-caseLatency>81</Best-caseLatency>
+<Average-caseLatency>81</Average-caseLatency>
+<Worst-caseLatency>81</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.810 us</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.810 us</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.810 us</Worst-caseRealTimeLatency>
+<Interval-min>80</Interval-min>
+<Interval-max>80</Interval-max>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<FIXED_STEP_LOOP>
+<VITIS_LOOP_31_1>
 <Slack>7.30</Slack>
-<TripCount>5</TripCount>
+<TripCount>40</TripCount>
 <isPerfectNested>0</isPerfectNested>
-<Latency>9</Latency>
-<AbsoluteTimeLatency>90</AbsoluteTimeLatency>
+<Latency>79</Latency>
+<AbsoluteTimeLatency>790</AbsoluteTimeLatency>
 <PipelineII>2</PipelineII>
 <PipelineDepth>2</PipelineDepth>
 <PerformancePragma>-</PerformancePragma>
 <InstanceList>
 </InstanceList>
-</FIXED_STEP_LOOP>
+</VITIS_LOOP_31_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>cordic.cpp:17</SourceLocation>
 <SummaryOfLoopViolations>
-<FIXED_STEP_LOOP>
-<Name>FIXED_STEP_LOOP</Name>
+<VITIS_LOOP_31_1>
+<Name>VITIS_LOOP_31_1</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Memory Dependency</ViolationType>
 <IterationDistance>1</IterationDistance>
 <SourceLocation>cordic.cpp:31</SourceLocation>
-</FIXED_STEP_LOOP>
+</VITIS_LOOP_31_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -66,8 +66,8 @@
 <Resources>
 <BRAM_18K>1</BRAM_18K>
 <DSP>20</DSP>
-<FF>1089</FF>
-<LUT>1587</LUT>
+<FF>1092</FF>
+<LUT>1591</LUT>
 <URAM>0</URAM>
 </Resources>
 <AvailableResources>

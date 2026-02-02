@@ -38859,21 +38859,19 @@ __attribute__((sdx_kernel("cordic", 0))) void cordic(theta_type theta, cos_sin_t
 
 
 
+FIXED_STEP_LOOP:
+
   const cos_sin_type K = (cos_sin_type)0.6072529350088812561694;
 
   cos_sin_type x = K;
   cos_sin_type y = 0;
+  VITIS_LOOP_31_1: for (int i = 0; i < 40; i++) {
 
-FIXED_STEP_LOOP:
-  for (int i = 0; i < 5; i++) {
+    cos_sin_type sign = (theta >= 0) ? (cos_sin_type)1 : (cos_sin_type)-1;
 
-    cos_sin_type di = (theta >= 0) ? (cos_sin_type)1 : (cos_sin_type)-1;
-
-
-    cos_sin_type x_new = x - di * (y >> i);
-    cos_sin_type y_new = y + di * (x >> i);
-    theta_type t_new = theta - di * cordic_ctab[i];
-
+    cos_sin_type x_new = x - sign * (y >> i);
+    cos_sin_type y_new = y + sign * (x >> i);
+    theta_type t_new = theta - sign * cordic_ctab[i];
     x = x_new;
     y = y_new;
     theta = t_new;
@@ -38881,5 +38879,5 @@ FIXED_STEP_LOOP:
 
   c = x;
   s = y;
-# 56 "cordic.cpp"
+# 69 "cordic.cpp"
 }

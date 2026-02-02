@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'cordic'
 ================================================================
-* Date:           Sun Feb  1 17:27:39 2026
+* Date:           Sun Feb  1 22:05:42 2026
 
 * Version:        2025.1 (Build 6135595 on May 21 2025)
 * Project:        fixed_32_16_20.prj
@@ -25,12 +25,12 @@
 
 + Latency: 
     * Summary: 
-    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
-    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                    |
-    |   min   |   max   |    min    |    max    | min | max |                      Type                      |
-    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
-    |        7|        7|  70.000 ns|  70.000 ns|    5|    5|  loop auto-rewind stp (delay=0 clock cycles(s))|
-    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       42|       42|  0.420 us|  0.420 us|   40|   40|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
 
     + Detail: 
         * Instance: 
@@ -41,7 +41,7 @@
         |                   |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
         |     Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
         +-------------------+---------+---------+----------+-----------+-----------+------+----------+
-        |- FIXED_STEP_LOOP  |        5|        5|         2|          1|          1|     5|       yes|
+        |- VITIS_LOOP_31_1  |       40|       40|         2|          1|          1|    40|       yes|
         +-------------------+---------+---------+----------+-----------+-----------+------+----------+
 
 
@@ -54,14 +54,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|     657|    -|
+|Expression       |        -|     -|       0|     661|    -|
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        0|     -|     150|     232|    0|
 |Memory           |        1|     -|       0|       0|    -|
 |Multiplexer      |        -|     -|       0|      81|    -|
-|Register         |        -|     -|     174|       -|    -|
+|Register         |        -|     -|     180|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        1|     0|     324|     970|    0|
+|Total            |        1|     0|     330|     974|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |      288|  1248|  234240|  117120|   64|
 +-----------------+---------+------+--------+--------+-----+
@@ -97,24 +97,24 @@
     +---------------------------+----------+----+---+----+------------+------------+
     |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +---------------------------+----------+----+---+----+------------+------------+
-    |add_ln37_fu_285_p2         |         +|   0|  0|  55|          48|          48|
-    |i_fu_159_p2                |         +|   0|  0|  10|           3|           1|
-    |sub_ln36_1_fu_210_p2       |         -|   0|  0|  55|           1|          48|
-    |sub_ln36_fu_232_p2         |         -|   0|  0|  55|          48|          48|
-    |sub_ln37_fu_263_p2         |         -|   0|  0|  55|           1|          48|
-    |sub_ln38_1_fu_314_p2       |         -|   0|  0|  40|           1|          33|
-    |sub_ln38_fu_340_p2         |         -|   0|  0|  55|          48|          48|
+    |add_ln36_fu_285_p2         |         +|   0|  0|  55|          48|          48|
+    |i_fu_159_p2                |         +|   0|  0|  13|           6|           1|
+    |sub_ln35_1_fu_210_p2       |         -|   0|  0|  55|           1|          48|
+    |sub_ln35_fu_232_p2         |         -|   0|  0|  55|          48|          48|
+    |sub_ln36_fu_263_p2         |         -|   0|  0|  55|           1|          48|
+    |sub_ln37_1_fu_314_p2       |         -|   0|  0|  40|           1|          33|
+    |sub_ln37_fu_340_p2         |         -|   0|  0|  55|          48|          48|
     |ap_condition_122           |       and|   0|  0|   2|           1|           1|
-    |ashr_ln36_fu_196_p2        |      ashr|   0|  0|  96|          32|          32|
-    |ashr_ln37_fu_249_p2        |      ashr|   0|  0|  96|          32|          32|
-    |icmp_ln31_fu_165_p2        |      icmp|   0|  0|  12|           3|           4|
+    |ashr_ln35_fu_196_p2        |      ashr|   0|  0|  96|          32|          32|
+    |ashr_ln36_fu_249_p2        |      ashr|   0|  0|  96|          32|          32|
+    |icmp_ln31_fu_165_p2        |      icmp|   0|  0|  13|           6|           6|
     |ap_block_pp0_stage0_01001  |        or|   0|  0|   2|           1|           1|
-    |select_ln36_fu_216_p3      |    select|   0|  0|  45|           1|          48|
-    |select_ln37_fu_269_p3      |    select|   0|  0|  45|           1|          48|
-    |select_ln38_fu_320_p3      |    select|   0|  0|  32|           1|          33|
+    |select_ln35_fu_216_p3      |    select|   0|  0|  45|           1|          48|
+    |select_ln36_fu_269_p3      |    select|   0|  0|  45|           1|          48|
+    |select_ln37_fu_320_p3      |    select|   0|  0|  32|           1|          33|
     |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
     +---------------------------+----------+----+---+----+------------+------------+
-    |Total                      |          |   0|  0| 657|         223|         475|
+    |Total                      |          |   0|  0| 661|         229|         477|
     +---------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
@@ -123,15 +123,15 @@
     +----------------------------------+----+-----------+-----+-----------+
     |ap_done_int                       |   9|          2|    1|          2|
     |ap_loop_exit_ready_pp0_iter1_reg  |   9|          2|    1|          2|
-    |ap_sig_allocacmp_i1_load          |   9|          2|    3|          6|
+    |ap_sig_allocacmp_i1_load          |   9|          2|    6|         12|
     |c                                 |   9|          2|   32|         64|
-    |i1_fu_82                          |   9|          2|    3|          6|
+    |i1_fu_82                          |   9|          2|    6|         12|
     |s                                 |   9|          2|   32|         64|
     |theta_12_fu_86                    |   9|          2|   32|         64|
     |x3_fu_90                          |   9|          2|   32|         64|
     |y4_fu_94                          |   9|          2|   32|         64|
     +----------------------------------+----+-----------+-----+-----------+
-    |Total                             |  81|         18|  168|        336|
+    |Total                             |  81|         18|  174|        348|
     +----------------------------------+----+-----------+-----+-----------+
 
     * Register: 
@@ -146,15 +146,15 @@
     |ap_rst_reg_1                      |   1|   0|    1|          0|
     |ap_rst_reg_2                      |   1|   0|    1|          0|
     |c_preg                            |  32|   0|   32|          0|
-    |i1_fu_82                          |   3|   0|    3|          0|
-    |i1_load_reg_399                   |   3|   0|    3|          0|
+    |i1_fu_82                          |   6|   0|    6|          0|
+    |i1_load_reg_399                   |   6|   0|    6|          0|
     |icmp_ln31_reg_409                 |   1|   0|    1|          0|
     |s_preg                            |  32|   0|   32|          0|
     |theta_12_fu_86                    |  32|   0|   32|          0|
     |x3_fu_90                          |  32|   0|   32|          0|
     |y4_fu_94                          |  32|   0|   32|          0|
     +----------------------------------+----+----+-----+-----------+
-    |Total                             | 174|   0|  174|          0|
+    |Total                             | 180|   0|  180|          0|
     +----------------------------------+----+----+-----+-----------+
 
 
@@ -249,55 +249,55 @@ ST_1 : Operation 21 [1/1] (1.00ns)   --->   "%theta_read = read i32 @_ssdm_op_Re
 ST_1 : Operation 22 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 0, i32 %y4"   --->   Operation 22 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 23 [1/1] (0.42ns)   --->   "%store_ln0 = store i32 39796, i32 %x3"   --->   Operation 23 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 24 [1/1] (0.42ns)   --->   "%store_ln17 = store i32 %theta_read, i32 %theta_12" [cordic.cpp:17]   --->   Operation 24 'store' 'store_ln17' <Predicate = true> <Delay = 0.42>
-ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln0 = store i3 0, i3 %i1"   --->   Operation 25 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln0 = store i6 0, i6 %i1"   --->   Operation 25 'store' 'store_ln0' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln31 = br void %for.body.split" [cordic.cpp:31]   --->   Operation 26 'br' 'br_ln31' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%i1_load = load i3 %i1" [cordic.cpp:31]   --->   Operation 27 'load' 'i1_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%zext_ln31 = zext i3 %i1_load" [cordic.cpp:31]   --->   Operation 28 'zext' 'zext_ln31' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%cordic_ctab_addr = getelementptr i16 %cordic_ctab, i64 0, i64 %zext_ln31" [cordic.cpp:38]   --->   Operation 29 'getelementptr' 'cordic_ctab_addr' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 30 [2/2] (1.23ns)   --->   "%cordic_ctab_load = load i6 %cordic_ctab_addr" [cordic.cpp:38]   --->   Operation 30 'load' 'cordic_ctab_load' <Predicate = true> <Delay = 1.23> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 64> <ROM>
-ST_1 : Operation 31 [1/1] (0.67ns)   --->   "%i = add i3 %i1_load, i3 1" [cordic.cpp:31]   --->   Operation 31 'add' 'i' <Predicate = true> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 32 [1/1] (0.67ns)   --->   "%icmp_ln31 = icmp_eq  i3 %i1_load, i3 4" [cordic.cpp:31]   --->   Operation 32 'icmp' 'icmp_ln31' <Predicate = true> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 33 [1/1] (0.42ns)   --->   "%store_ln31 = store i3 %i, i3 %i1" [cordic.cpp:31]   --->   Operation 33 'store' 'store_ln31' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%i1_load = load i6 %i1" [cordic.cpp:31]   --->   Operation 27 'load' 'i1_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%zext_ln31 = zext i6 %i1_load" [cordic.cpp:31]   --->   Operation 28 'zext' 'zext_ln31' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%cordic_ctab_addr = getelementptr i16 %cordic_ctab, i64 0, i64 %zext_ln31" [cordic.cpp:37]   --->   Operation 29 'getelementptr' 'cordic_ctab_addr' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [2/2] (1.23ns)   --->   "%cordic_ctab_load = load i6 %cordic_ctab_addr" [cordic.cpp:37]   --->   Operation 30 'load' 'cordic_ctab_load' <Predicate = true> <Delay = 1.23> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 64> <ROM>
+ST_1 : Operation 31 [1/1] (0.78ns)   --->   "%i = add i6 %i1_load, i6 1" [cordic.cpp:31]   --->   Operation 31 'add' 'i' <Predicate = true> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 32 [1/1] (0.78ns)   --->   "%icmp_ln31 = icmp_eq  i6 %i1_load, i6 39" [cordic.cpp:31]   --->   Operation 32 'icmp' 'icmp_ln31' <Predicate = true> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 33 [1/1] (0.42ns)   --->   "%store_ln31 = store i6 %i, i6 %i1" [cordic.cpp:31]   --->   Operation 33 'store' 'store_ln31' <Predicate = true> <Delay = 0.42>
 ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln31 = br i1 %icmp_ln31, void %for.body.split, void %for.cond.cleanup" [cordic.cpp:31]   --->   Operation 34 'br' 'br_ln31' <Predicate = true> <Delay = 0.00>
 
 State 2 <SV = 1> <Delay = 3.99>
 ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%theta_12_load = load i32 %theta_12" [cordic.cpp:33]   --->   Operation 35 'load' 'theta_12_load' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%x3_load = load i32 %x3" [cordic.cpp:37]   --->   Operation 36 'load' 'x3_load' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%y4_load = load i32 %y4" [cordic.cpp:36]   --->   Operation 37 'load' 'y4_load' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%specpipeline_ln28 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [cordic.cpp:28]   --->   Operation 38 'specpipeline' 'specpipeline_ln28' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%speclooptripcount_ln28 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 5, i64 5, i64 5" [cordic.cpp:28]   --->   Operation 39 'speclooptripcount' 'speclooptripcount_ln28' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%x3_load = load i32 %x3" [cordic.cpp:36]   --->   Operation 36 'load' 'x3_load' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 37 [1/1] (0.00ns)   --->   "%y4_load = load i32 %y4" [cordic.cpp:35]   --->   Operation 37 'load' 'y4_load' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%specpipeline_ln30 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0" [cordic.cpp:30]   --->   Operation 38 'specpipeline' 'specpipeline_ln30' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%speclooptripcount_ln30 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 40, i64 40, i64 40" [cordic.cpp:30]   --->   Operation 39 'speclooptripcount' 'speclooptripcount_ln30' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%specloopname_ln31 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8" [cordic.cpp:31]   --->   Operation 40 'specloopname' 'specloopname_ln31' <Predicate = true> <Delay = 0.00>
 ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %theta_12_load, i32 31" [cordic.cpp:33]   --->   Operation 41 'bitselect' 'tmp' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%zext_ln36 = zext i3 %i1_load" [cordic.cpp:36]   --->   Operation 42 'zext' 'zext_ln36' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 43 [1/1] (1.38ns)   --->   "%ashr_ln36 = ashr i32 %y4_load, i32 %zext_ln36" [cordic.cpp:36]   --->   Operation 43 'ashr' 'ashr_ln36' <Predicate = true> <Delay = 1.38> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.38> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%p_shl9 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln36, i16 0" [cordic.cpp:36]   --->   Operation 44 'bitconcatenate' 'p_shl9' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 45 [1/1] (1.09ns)   --->   "%sub_ln36_1 = sub i48 0, i48 %p_shl9" [cordic.cpp:36]   --->   Operation 45 'sub' 'sub_ln36_1' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 46 [1/1] (0.00ns) (grouped into LUT with out node sub_ln36)   --->   "%select_ln36 = select i1 %tmp, i48 %sub_ln36_1, i48 %p_shl9" [cordic.cpp:36]   --->   Operation 46 'select' 'select_ln36' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_2 : Operation 47 [1/1] (0.00ns) (grouped into LUT with out node sub_ln36)   --->   "%shl_ln = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %x3_load, i16 0" [cordic.cpp:36]   --->   Operation 47 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 48 [1/1] (1.09ns) (out node of the LUT)   --->   "%sub_ln36 = sub i48 %shl_ln, i48 %select_ln36" [cordic.cpp:36]   --->   Operation 48 'sub' 'sub_ln36' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%x = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln36, i32 16, i32 47" [cordic.cpp:36]   --->   Operation 49 'partselect' 'x' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 50 [1/1] (1.38ns)   --->   "%ashr_ln37 = ashr i32 %x3_load, i32 %zext_ln36" [cordic.cpp:37]   --->   Operation 50 'ashr' 'ashr_ln37' <Predicate = true> <Delay = 1.38> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.38> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 51 [1/1] (0.00ns)   --->   "%p_shl8 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln37, i16 0" [cordic.cpp:37]   --->   Operation 51 'bitconcatenate' 'p_shl8' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 52 [1/1] (1.09ns)   --->   "%sub_ln37 = sub i48 0, i48 %p_shl8" [cordic.cpp:37]   --->   Operation 52 'sub' 'sub_ln37' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 53 [1/1] (0.00ns) (grouped into LUT with out node add_ln37)   --->   "%select_ln37 = select i1 %tmp, i48 %sub_ln37, i48 %p_shl8" [cordic.cpp:37]   --->   Operation 53 'select' 'select_ln37' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_2 : Operation 54 [1/1] (0.00ns) (grouped into LUT with out node add_ln37)   --->   "%shl_ln37_1 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %y4_load, i16 0" [cordic.cpp:37]   --->   Operation 54 'bitconcatenate' 'shl_ln37_1' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 55 [1/1] (1.09ns) (out node of the LUT)   --->   "%add_ln37 = add i48 %shl_ln37_1, i48 %select_ln37" [cordic.cpp:37]   --->   Operation 55 'add' 'add_ln37' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 56 [1/1] (0.00ns)   --->   "%y = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %add_ln37, i32 16, i32 47" [cordic.cpp:37]   --->   Operation 56 'partselect' 'y' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 57 [1/2] ( I:1.23ns O:1.23ns )   --->   "%cordic_ctab_load = load i6 %cordic_ctab_addr" [cordic.cpp:38]   --->   Operation 57 'load' 'cordic_ctab_load' <Predicate = true> <Delay = 1.23> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 64> <ROM>
-ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%tmp_1 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i16.i16, i16 %cordic_ctab_load, i16 0" [cordic.cpp:38]   --->   Operation 58 'bitconcatenate' 'tmp_1' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 59 [1/1] (0.00ns)   --->   "%zext_ln38 = zext i32 %tmp_1" [cordic.cpp:38]   --->   Operation 59 'zext' 'zext_ln38' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 60 [1/1] (1.01ns)   --->   "%sub_ln38_1 = sub i33 0, i33 %zext_ln38" [cordic.cpp:38]   --->   Operation 60 'sub' 'sub_ln38_1' <Predicate = true> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 61 [1/1] (0.00ns) (grouped into LUT with out node sub_ln38)   --->   "%select_ln38 = select i1 %tmp, i33 %sub_ln38_1, i33 %zext_ln38" [cordic.cpp:38]   --->   Operation 61 'select' 'select_ln38' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.43> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_2 : Operation 62 [1/1] (0.00ns) (grouped into LUT with out node sub_ln38)   --->   "%shl_ln2 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %theta_12_load, i16 0" [cordic.cpp:38]   --->   Operation 62 'bitconcatenate' 'shl_ln2' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 63 [1/1] (0.00ns) (grouped into LUT with out node sub_ln38)   --->   "%sext_ln38 = sext i33 %select_ln38" [cordic.cpp:38]   --->   Operation 63 'sext' 'sext_ln38' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 64 [1/1] (1.09ns) (out node of the LUT)   --->   "%sub_ln38 = sub i48 %shl_ln2, i48 %sext_ln38" [cordic.cpp:38]   --->   Operation 64 'sub' 'sub_ln38' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 65 [1/1] (0.00ns)   --->   "%theta_2 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln38, i32 16, i32 47" [cordic.cpp:38]   --->   Operation 65 'partselect' 'theta_2' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 66 [1/1] (0.42ns)   --->   "%store_ln37 = store i32 %y, i32 %y4" [cordic.cpp:37]   --->   Operation 66 'store' 'store_ln37' <Predicate = true> <Delay = 0.42>
-ST_2 : Operation 67 [1/1] (0.42ns)   --->   "%store_ln36 = store i32 %x, i32 %x3" [cordic.cpp:36]   --->   Operation 67 'store' 'store_ln36' <Predicate = true> <Delay = 0.42>
-ST_2 : Operation 68 [1/1] (0.42ns)   --->   "%store_ln38 = store i32 %theta_2, i32 %theta_12" [cordic.cpp:38]   --->   Operation 68 'store' 'store_ln38' <Predicate = true> <Delay = 0.42>
-ST_2 : Operation 69 [1/1] (1.00ns)   --->   "%write_ln45 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %c, i32 %x" [cordic.cpp:45]   --->   Operation 69 'write' 'write_ln45' <Predicate = (icmp_ln31)> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 120 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_2 : Operation 70 [1/1] (1.00ns)   --->   "%write_ln46 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %s, i32 %y" [cordic.cpp:46]   --->   Operation 70 'write' 'write_ln46' <Predicate = (icmp_ln31)> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 120 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_2 : Operation 71 [1/1] (0.42ns)   --->   "%ret_ln56 = ret" [cordic.cpp:56]   --->   Operation 71 'ret' 'ret_ln56' <Predicate = (icmp_ln31)> <Delay = 0.42>
+ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%zext_ln35 = zext i6 %i1_load" [cordic.cpp:35]   --->   Operation 42 'zext' 'zext_ln35' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 43 [1/1] (1.38ns)   --->   "%ashr_ln35 = ashr i32 %y4_load, i32 %zext_ln35" [cordic.cpp:35]   --->   Operation 43 'ashr' 'ashr_ln35' <Predicate = true> <Delay = 1.38> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.38> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 44 [1/1] (0.00ns)   --->   "%p_shl9 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln35, i16 0" [cordic.cpp:35]   --->   Operation 44 'bitconcatenate' 'p_shl9' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 45 [1/1] (1.09ns)   --->   "%sub_ln35_1 = sub i48 0, i48 %p_shl9" [cordic.cpp:35]   --->   Operation 45 'sub' 'sub_ln35_1' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 46 [1/1] (0.00ns) (grouped into LUT with out node sub_ln35)   --->   "%select_ln35 = select i1 %tmp, i48 %sub_ln35_1, i48 %p_shl9" [cordic.cpp:35]   --->   Operation 46 'select' 'select_ln35' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 47 [1/1] (0.00ns) (grouped into LUT with out node sub_ln35)   --->   "%shl_ln = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %x3_load, i16 0" [cordic.cpp:35]   --->   Operation 47 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 48 [1/1] (1.09ns) (out node of the LUT)   --->   "%sub_ln35 = sub i48 %shl_ln, i48 %select_ln35" [cordic.cpp:35]   --->   Operation 48 'sub' 'sub_ln35' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%x = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln35, i32 16, i32 47" [cordic.cpp:35]   --->   Operation 49 'partselect' 'x' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 50 [1/1] (1.38ns)   --->   "%ashr_ln36 = ashr i32 %x3_load, i32 %zext_ln35" [cordic.cpp:36]   --->   Operation 50 'ashr' 'ashr_ln36' <Predicate = true> <Delay = 1.38> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 1.38> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 51 [1/1] (0.00ns)   --->   "%p_shl8 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %ashr_ln36, i16 0" [cordic.cpp:36]   --->   Operation 51 'bitconcatenate' 'p_shl8' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 52 [1/1] (1.09ns)   --->   "%sub_ln36 = sub i48 0, i48 %p_shl8" [cordic.cpp:36]   --->   Operation 52 'sub' 'sub_ln36' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 53 [1/1] (0.00ns) (grouped into LUT with out node add_ln36)   --->   "%select_ln36 = select i1 %tmp, i48 %sub_ln36, i48 %p_shl8" [cordic.cpp:36]   --->   Operation 53 'select' 'select_ln36' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.52> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 54 [1/1] (0.00ns) (grouped into LUT with out node add_ln36)   --->   "%shl_ln36_1 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %y4_load, i16 0" [cordic.cpp:36]   --->   Operation 54 'bitconcatenate' 'shl_ln36_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 55 [1/1] (1.09ns) (out node of the LUT)   --->   "%add_ln36 = add i48 %shl_ln36_1, i48 %select_ln36" [cordic.cpp:36]   --->   Operation 55 'add' 'add_ln36' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 56 [1/1] (0.00ns)   --->   "%y = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %add_ln36, i32 16, i32 47" [cordic.cpp:36]   --->   Operation 56 'partselect' 'y' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 57 [1/2] ( I:1.23ns O:1.23ns )   --->   "%cordic_ctab_load = load i6 %cordic_ctab_addr" [cordic.cpp:37]   --->   Operation 57 'load' 'cordic_ctab_load' <Predicate = true> <Delay = 1.23> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 64> <ROM>
+ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%tmp_1 = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i16.i16, i16 %cordic_ctab_load, i16 0" [cordic.cpp:37]   --->   Operation 58 'bitconcatenate' 'tmp_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 59 [1/1] (0.00ns)   --->   "%zext_ln37 = zext i32 %tmp_1" [cordic.cpp:37]   --->   Operation 59 'zext' 'zext_ln37' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 60 [1/1] (1.01ns)   --->   "%sub_ln37_1 = sub i33 0, i33 %zext_ln37" [cordic.cpp:37]   --->   Operation 60 'sub' 'sub_ln37_1' <Predicate = true> <Delay = 1.01> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.01> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 61 [1/1] (0.00ns) (grouped into LUT with out node sub_ln37)   --->   "%select_ln37 = select i1 %tmp, i33 %sub_ln37_1, i33 %zext_ln37" [cordic.cpp:37]   --->   Operation 61 'select' 'select_ln37' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.43> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 62 [1/1] (0.00ns) (grouped into LUT with out node sub_ln37)   --->   "%shl_ln2 = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %theta_12_load, i16 0" [cordic.cpp:37]   --->   Operation 62 'bitconcatenate' 'shl_ln2' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 63 [1/1] (0.00ns) (grouped into LUT with out node sub_ln37)   --->   "%sext_ln37 = sext i33 %select_ln37" [cordic.cpp:37]   --->   Operation 63 'sext' 'sext_ln37' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 64 [1/1] (1.09ns) (out node of the LUT)   --->   "%sub_ln37 = sub i48 %shl_ln2, i48 %sext_ln37" [cordic.cpp:37]   --->   Operation 64 'sub' 'sub_ln37' <Predicate = true> <Delay = 1.09> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.09> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 65 [1/1] (0.00ns)   --->   "%theta_2 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %sub_ln37, i32 16, i32 47" [cordic.cpp:37]   --->   Operation 65 'partselect' 'theta_2' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 66 [1/1] (0.42ns)   --->   "%store_ln36 = store i32 %y, i32 %y4" [cordic.cpp:36]   --->   Operation 66 'store' 'store_ln36' <Predicate = true> <Delay = 0.42>
+ST_2 : Operation 67 [1/1] (0.42ns)   --->   "%store_ln35 = store i32 %x, i32 %x3" [cordic.cpp:35]   --->   Operation 67 'store' 'store_ln35' <Predicate = true> <Delay = 0.42>
+ST_2 : Operation 68 [1/1] (0.42ns)   --->   "%store_ln37 = store i32 %theta_2, i32 %theta_12" [cordic.cpp:37]   --->   Operation 68 'store' 'store_ln37' <Predicate = true> <Delay = 0.42>
+ST_2 : Operation 69 [1/1] (1.00ns)   --->   "%write_ln43 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %c, i32 %x" [cordic.cpp:43]   --->   Operation 69 'write' 'write_ln43' <Predicate = (icmp_ln31)> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 120 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 70 [1/1] (1.00ns)   --->   "%write_ln44 = write void @_ssdm_op_Write.ap_none.i32P0A, i32 %s, i32 %y" [cordic.cpp:44]   --->   Operation 70 'write' 'write_ln44' <Predicate = (icmp_ln31)> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 120 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 71 [1/1] (0.42ns)   --->   "%ret_ln69 = ret" [cordic.cpp:69]   --->   Operation 71 'ret' 'ret_ln69' <Predicate = (icmp_ln31)> <Delay = 0.42>
 
 
 ============================================================
@@ -353,40 +353,40 @@ br_ln31                (br               ) [ 000]
 theta_12_load          (load             ) [ 000]
 x3_load                (load             ) [ 000]
 y4_load                (load             ) [ 000]
-specpipeline_ln28      (specpipeline     ) [ 000]
-speclooptripcount_ln28 (speclooptripcount) [ 000]
+specpipeline_ln30      (specpipeline     ) [ 000]
+speclooptripcount_ln30 (speclooptripcount) [ 000]
 specloopname_ln31      (specloopname     ) [ 000]
 tmp                    (bitselect        ) [ 000]
-zext_ln36              (zext             ) [ 000]
-ashr_ln36              (ashr             ) [ 000]
+zext_ln35              (zext             ) [ 000]
+ashr_ln35              (ashr             ) [ 000]
 p_shl9                 (bitconcatenate   ) [ 000]
-sub_ln36_1             (sub              ) [ 000]
-select_ln36            (select           ) [ 000]
+sub_ln35_1             (sub              ) [ 000]
+select_ln35            (select           ) [ 000]
 shl_ln                 (bitconcatenate   ) [ 000]
-sub_ln36               (sub              ) [ 000]
+sub_ln35               (sub              ) [ 000]
 x                      (partselect       ) [ 000]
-ashr_ln37              (ashr             ) [ 000]
+ashr_ln36              (ashr             ) [ 000]
 p_shl8                 (bitconcatenate   ) [ 000]
-sub_ln37               (sub              ) [ 000]
-select_ln37            (select           ) [ 000]
-shl_ln37_1             (bitconcatenate   ) [ 000]
-add_ln37               (add              ) [ 000]
+sub_ln36               (sub              ) [ 000]
+select_ln36            (select           ) [ 000]
+shl_ln36_1             (bitconcatenate   ) [ 000]
+add_ln36               (add              ) [ 000]
 y                      (partselect       ) [ 000]
 cordic_ctab_load       (load             ) [ 000]
 tmp_1                  (bitconcatenate   ) [ 000]
-zext_ln38              (zext             ) [ 000]
-sub_ln38_1             (sub              ) [ 000]
-select_ln38            (select           ) [ 000]
+zext_ln37              (zext             ) [ 000]
+sub_ln37_1             (sub              ) [ 000]
+select_ln37            (select           ) [ 000]
 shl_ln2                (bitconcatenate   ) [ 000]
-sext_ln38              (sext             ) [ 000]
-sub_ln38               (sub              ) [ 000]
+sext_ln37              (sext             ) [ 000]
+sub_ln37               (sub              ) [ 000]
 theta_2                (partselect       ) [ 000]
-store_ln37             (store            ) [ 000]
 store_ln36             (store            ) [ 000]
-store_ln38             (store            ) [ 000]
-write_ln45             (write            ) [ 000]
-write_ln46             (write            ) [ 000]
-ret_ln56               (ret              ) [ 000]
+store_ln35             (store            ) [ 000]
+store_ln37             (store            ) [ 000]
+write_ln43             (write            ) [ 000]
+write_ln44             (write            ) [ 000]
+ret_ln69               (ret              ) [ 000]
 </LifeTime>
 
 <model>
@@ -765,7 +765,7 @@ ret_ln56               (ret              ) [ 000]
 <comp id="82" class="1004" name="i1_fu_82">
 <pin_list>
 <pin id="83" dir="0" index="0" bw="1" slack="0"/>
-<pin id="84" dir="1" index="1" bw="3" slack="0"/>
+<pin id="84" dir="1" index="1" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opcode="alloca(26) " fcode="alloca"/>
@@ -818,7 +818,7 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="104" class="1004" name="write_ln45_write_fu_104">
+<comp id="104" class="1004" name="write_ln43_write_fu_104">
 <pin_list>
 <pin id="105" dir="0" index="0" bw="0" slack="0"/>
 <pin id="106" dir="0" index="1" bw="32" slack="0"/>
@@ -827,11 +827,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln45/2 "/>
+<opset="write_ln43/2 "/>
 </bind>
 </comp>
 
-<comp id="111" class="1004" name="write_ln46_write_fu_111">
+<comp id="111" class="1004" name="write_ln44_write_fu_111">
 <pin_list>
 <pin id="112" dir="0" index="0" bw="0" slack="0"/>
 <pin id="113" dir="0" index="1" bw="32" slack="0"/>
@@ -840,7 +840,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln46/2 "/>
+<opset="write_ln44/2 "/>
 </bind>
 </comp>
 
@@ -848,7 +848,7 @@ ret_ln56               (ret              ) [ 000]
 <pin_list>
 <pin id="119" dir="0" index="0" bw="16" slack="0"/>
 <pin id="120" dir="0" index="1" bw="1" slack="0"/>
-<pin id="121" dir="0" index="2" bw="3" slack="0"/>
+<pin id="121" dir="0" index="2" bw="6" slack="0"/>
 <pin id="122" dir="1" index="3" bw="6" slack="0"/>
 </pin_list>
 <bind>
@@ -909,7 +909,7 @@ ret_ln56               (ret              ) [ 000]
 <comp id="146" class="1004" name="store_ln0_store_fu_146">
 <pin_list>
 <pin id="147" dir="0" index="0" bw="1" slack="0"/>
-<pin id="148" dir="0" index="1" bw="3" slack="0"/>
+<pin id="148" dir="0" index="1" bw="6" slack="0"/>
 <pin id="149" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -920,8 +920,8 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="151" class="1004" name="i1_load_load_fu_151">
 <pin_list>
-<pin id="152" dir="0" index="0" bw="3" slack="0"/>
-<pin id="153" dir="1" index="1" bw="3" slack="0"/>
+<pin id="152" dir="0" index="0" bw="6" slack="0"/>
+<pin id="153" dir="1" index="1" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
@@ -931,7 +931,7 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="154" class="1004" name="zext_ln31_fu_154">
 <pin_list>
-<pin id="155" dir="0" index="0" bw="3" slack="0"/>
+<pin id="155" dir="0" index="0" bw="6" slack="0"/>
 <pin id="156" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
@@ -942,9 +942,9 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="159" class="1004" name="i_fu_159">
 <pin_list>
-<pin id="160" dir="0" index="0" bw="3" slack="0"/>
+<pin id="160" dir="0" index="0" bw="6" slack="0"/>
 <pin id="161" dir="0" index="1" bw="1" slack="0"/>
-<pin id="162" dir="1" index="2" bw="3" slack="0"/>
+<pin id="162" dir="1" index="2" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
@@ -954,8 +954,8 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="165" class="1004" name="icmp_ln31_fu_165">
 <pin_list>
-<pin id="166" dir="0" index="0" bw="3" slack="0"/>
-<pin id="167" dir="0" index="1" bw="3" slack="0"/>
+<pin id="166" dir="0" index="0" bw="6" slack="0"/>
+<pin id="167" dir="0" index="1" bw="6" slack="0"/>
 <pin id="168" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
 <bind>
@@ -966,8 +966,8 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="171" class="1004" name="store_ln31_store_fu_171">
 <pin_list>
-<pin id="172" dir="0" index="0" bw="3" slack="0"/>
-<pin id="173" dir="0" index="1" bw="3" slack="0"/>
+<pin id="172" dir="0" index="0" bw="6" slack="0"/>
+<pin id="173" dir="0" index="1" bw="6" slack="0"/>
 <pin id="174" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -1022,26 +1022,26 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="193" class="1004" name="zext_ln36_fu_193">
+<comp id="193" class="1004" name="zext_ln35_fu_193">
 <pin_list>
-<pin id="194" dir="0" index="0" bw="3" slack="1"/>
+<pin id="194" dir="0" index="0" bw="6" slack="1"/>
 <pin id="195" dir="1" index="1" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln36/2 "/>
+<opset="zext_ln35/2 "/>
 </bind>
 </comp>
 
-<comp id="196" class="1004" name="ashr_ln36_fu_196">
+<comp id="196" class="1004" name="ashr_ln35_fu_196">
 <pin_list>
 <pin id="197" dir="0" index="0" bw="32" slack="0"/>
-<pin id="198" dir="0" index="1" bw="3" slack="0"/>
+<pin id="198" dir="0" index="1" bw="6" slack="0"/>
 <pin id="199" dir="1" index="2" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="ashr(22) " fcode="ashr"/>
-<opset="ashr_ln36/2 "/>
+<opset="ashr_ln35/2 "/>
 </bind>
 </comp>
 
@@ -1058,7 +1058,7 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="210" class="1004" name="sub_ln36_1_fu_210">
+<comp id="210" class="1004" name="sub_ln35_1_fu_210">
 <pin_list>
 <pin id="211" dir="0" index="0" bw="1" slack="0"/>
 <pin id="212" dir="0" index="1" bw="48" slack="0"/>
@@ -1066,11 +1066,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="sub(10) " fcode="sub"/>
-<opset="sub_ln36_1/2 "/>
+<opset="sub_ln35_1/2 "/>
 </bind>
 </comp>
 
-<comp id="216" class="1004" name="select_ln36_fu_216">
+<comp id="216" class="1004" name="select_ln35_fu_216">
 <pin_list>
 <pin id="217" dir="0" index="0" bw="1" slack="0"/>
 <pin id="218" dir="0" index="1" bw="48" slack="0"/>
@@ -1079,7 +1079,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="select(49) " fcode="select"/>
-<opset="select_ln36/2 "/>
+<opset="select_ln35/2 "/>
 </bind>
 </comp>
 
@@ -1096,7 +1096,7 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="232" class="1004" name="sub_ln36_fu_232">
+<comp id="232" class="1004" name="sub_ln35_fu_232">
 <pin_list>
 <pin id="233" dir="0" index="0" bw="48" slack="0"/>
 <pin id="234" dir="0" index="1" bw="48" slack="0"/>
@@ -1104,7 +1104,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="sub(10) " fcode="sub"/>
-<opset="sub_ln36/2 "/>
+<opset="sub_ln35/2 "/>
 </bind>
 </comp>
 
@@ -1122,15 +1122,15 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="249" class="1004" name="ashr_ln37_fu_249">
+<comp id="249" class="1004" name="ashr_ln36_fu_249">
 <pin_list>
 <pin id="250" dir="0" index="0" bw="32" slack="0"/>
-<pin id="251" dir="0" index="1" bw="3" slack="0"/>
+<pin id="251" dir="0" index="1" bw="6" slack="0"/>
 <pin id="252" dir="1" index="2" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="ashr(22) " fcode="ashr"/>
-<opset="ashr_ln37/2 "/>
+<opset="ashr_ln36/2 "/>
 </bind>
 </comp>
 
@@ -1147,7 +1147,7 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="263" class="1004" name="sub_ln37_fu_263">
+<comp id="263" class="1004" name="sub_ln36_fu_263">
 <pin_list>
 <pin id="264" dir="0" index="0" bw="1" slack="0"/>
 <pin id="265" dir="0" index="1" bw="48" slack="0"/>
@@ -1155,11 +1155,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="sub(10) " fcode="sub"/>
-<opset="sub_ln37/2 "/>
+<opset="sub_ln36/2 "/>
 </bind>
 </comp>
 
-<comp id="269" class="1004" name="select_ln37_fu_269">
+<comp id="269" class="1004" name="select_ln36_fu_269">
 <pin_list>
 <pin id="270" dir="0" index="0" bw="1" slack="0"/>
 <pin id="271" dir="0" index="1" bw="48" slack="0"/>
@@ -1168,11 +1168,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="select(49) " fcode="select"/>
-<opset="select_ln37/2 "/>
+<opset="select_ln36/2 "/>
 </bind>
 </comp>
 
-<comp id="277" class="1004" name="shl_ln37_1_fu_277">
+<comp id="277" class="1004" name="shl_ln36_1_fu_277">
 <pin_list>
 <pin id="278" dir="0" index="0" bw="48" slack="0"/>
 <pin id="279" dir="0" index="1" bw="32" slack="0"/>
@@ -1181,11 +1181,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="bitconcatenate(1004) " fcode="bitconcatenate"/>
-<opset="shl_ln37_1/2 "/>
+<opset="shl_ln36_1/2 "/>
 </bind>
 </comp>
 
-<comp id="285" class="1004" name="add_ln37_fu_285">
+<comp id="285" class="1004" name="add_ln36_fu_285">
 <pin_list>
 <pin id="286" dir="0" index="0" bw="48" slack="0"/>
 <pin id="287" dir="0" index="1" bw="48" slack="0"/>
@@ -1193,7 +1193,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
-<opset="add_ln37/2 "/>
+<opset="add_ln36/2 "/>
 </bind>
 </comp>
 
@@ -1224,18 +1224,18 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="310" class="1004" name="zext_ln38_fu_310">
+<comp id="310" class="1004" name="zext_ln37_fu_310">
 <pin_list>
 <pin id="311" dir="0" index="0" bw="32" slack="0"/>
 <pin id="312" dir="1" index="1" bw="33" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln38/2 "/>
+<opset="zext_ln37/2 "/>
 </bind>
 </comp>
 
-<comp id="314" class="1004" name="sub_ln38_1_fu_314">
+<comp id="314" class="1004" name="sub_ln37_1_fu_314">
 <pin_list>
 <pin id="315" dir="0" index="0" bw="1" slack="0"/>
 <pin id="316" dir="0" index="1" bw="32" slack="0"/>
@@ -1243,11 +1243,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="sub(10) " fcode="sub"/>
-<opset="sub_ln38_1/2 "/>
+<opset="sub_ln37_1/2 "/>
 </bind>
 </comp>
 
-<comp id="320" class="1004" name="select_ln38_fu_320">
+<comp id="320" class="1004" name="select_ln37_fu_320">
 <pin_list>
 <pin id="321" dir="0" index="0" bw="1" slack="0"/>
 <pin id="322" dir="0" index="1" bw="33" slack="0"/>
@@ -1256,7 +1256,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="select(49) " fcode="select"/>
-<opset="select_ln38/2 "/>
+<opset="select_ln37/2 "/>
 </bind>
 </comp>
 
@@ -1273,18 +1273,18 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="336" class="1004" name="sext_ln38_fu_336">
+<comp id="336" class="1004" name="sext_ln37_fu_336">
 <pin_list>
 <pin id="337" dir="0" index="0" bw="33" slack="0"/>
 <pin id="338" dir="1" index="1" bw="48" slack="0"/>
 </pin_list>
 <bind>
 <opcode="sext(35) " fcode="sext"/>
-<opset="sext_ln38/2 "/>
+<opset="sext_ln37/2 "/>
 </bind>
 </comp>
 
-<comp id="340" class="1004" name="sub_ln38_fu_340">
+<comp id="340" class="1004" name="sub_ln37_fu_340">
 <pin_list>
 <pin id="341" dir="0" index="0" bw="48" slack="0"/>
 <pin id="342" dir="0" index="1" bw="33" slack="0"/>
@@ -1292,7 +1292,7 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="sub(10) " fcode="sub"/>
-<opset="sub_ln38/2 "/>
+<opset="sub_ln37/2 "/>
 </bind>
 </comp>
 
@@ -1310,7 +1310,7 @@ ret_ln56               (ret              ) [ 000]
 </bind>
 </comp>
 
-<comp id="356" class="1004" name="store_ln37_store_fu_356">
+<comp id="356" class="1004" name="store_ln36_store_fu_356">
 <pin_list>
 <pin id="357" dir="0" index="0" bw="32" slack="0"/>
 <pin id="358" dir="0" index="1" bw="32" slack="1"/>
@@ -1318,11 +1318,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="store(28) " fcode="store"/>
-<opset="store_ln37/2 "/>
+<opset="store_ln36/2 "/>
 </bind>
 </comp>
 
-<comp id="361" class="1004" name="store_ln36_store_fu_361">
+<comp id="361" class="1004" name="store_ln35_store_fu_361">
 <pin_list>
 <pin id="362" dir="0" index="0" bw="32" slack="0"/>
 <pin id="363" dir="0" index="1" bw="32" slack="1"/>
@@ -1330,11 +1330,11 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="store(28) " fcode="store"/>
-<opset="store_ln36/2 "/>
+<opset="store_ln35/2 "/>
 </bind>
 </comp>
 
-<comp id="366" class="1004" name="store_ln38_store_fu_366">
+<comp id="366" class="1004" name="store_ln37_store_fu_366">
 <pin_list>
 <pin id="367" dir="0" index="0" bw="32" slack="0"/>
 <pin id="368" dir="0" index="1" bw="32" slack="1"/>
@@ -1342,14 +1342,14 @@ ret_ln56               (ret              ) [ 000]
 </pin_list>
 <bind>
 <opcode="store(28) " fcode="store"/>
-<opset="store_ln38/2 "/>
+<opset="store_ln37/2 "/>
 </bind>
 </comp>
 
 <comp id="371" class="1005" name="i1_reg_371">
 <pin_list>
-<pin id="372" dir="0" index="0" bw="3" slack="0"/>
-<pin id="373" dir="1" index="1" bw="3" slack="0"/>
+<pin id="372" dir="0" index="0" bw="6" slack="0"/>
+<pin id="373" dir="1" index="1" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opset="i1 "/>
@@ -1388,8 +1388,8 @@ ret_ln56               (ret              ) [ 000]
 
 <comp id="399" class="1005" name="i1_load_reg_399">
 <pin_list>
-<pin id="400" dir="0" index="0" bw="3" slack="1"/>
-<pin id="401" dir="1" index="1" bw="3" slack="1"/>
+<pin id="400" dir="0" index="0" bw="6" slack="1"/>
+<pin id="401" dir="1" index="1" bw="6" slack="1"/>
 </pin_list>
 <bind>
 <opset="i1_load "/>
@@ -1666,33 +1666,33 @@ ret_ln56               (ret              ) [ 000]
 		br_ln31 : 3
 	State 2
 		tmp : 1
-		ashr_ln36 : 1
+		ashr_ln35 : 1
 		p_shl9 : 2
-		sub_ln36_1 : 3
-		select_ln36 : 4
+		sub_ln35_1 : 3
+		select_ln35 : 4
 		shl_ln : 1
-		sub_ln36 : 5
+		sub_ln35 : 5
 		x : 6
-		ashr_ln37 : 1
+		ashr_ln36 : 1
 		p_shl8 : 2
-		sub_ln37 : 3
-		select_ln37 : 4
-		shl_ln37_1 : 1
-		add_ln37 : 5
+		sub_ln36 : 3
+		select_ln36 : 4
+		shl_ln36_1 : 1
+		add_ln36 : 5
 		y : 6
 		tmp_1 : 1
-		zext_ln38 : 2
-		sub_ln38_1 : 3
-		select_ln38 : 4
+		zext_ln37 : 2
+		sub_ln37_1 : 3
+		select_ln37 : 4
 		shl_ln2 : 1
-		sext_ln38 : 5
-		sub_ln38 : 6
+		sext_ln37 : 5
+		sub_ln37 : 6
 		theta_2 : 7
-		store_ln37 : 7
 		store_ln36 : 7
-		store_ln38 : 8
-		write_ln45 : 7
-		write_ln46 : 7
+		store_ln35 : 7
+		store_ln37 : 8
+		write_ln43 : 7
+		write_ln44 : 7
 
 
 ============================================================
@@ -1703,39 +1703,39 @@ ret_ln56               (ret              ) [ 000]
 |----------|-------------------------|---------|---------|
 | Operation|     Functional Unit     |    FF   |   LUT   |
 |----------|-------------------------|---------|---------|
-|          |    sub_ln36_1_fu_210    |    0    |    55   |
-|          |     sub_ln36_fu_232     |    0    |    55   |
-|    sub   |     sub_ln37_fu_263     |    0    |    55   |
-|          |    sub_ln38_1_fu_314    |    0    |    39   |
-|          |     sub_ln38_fu_340     |    0    |    55   |
+|          |    sub_ln35_1_fu_210    |    0    |    55   |
+|          |     sub_ln35_fu_232     |    0    |    55   |
+|    sub   |     sub_ln36_fu_263     |    0    |    55   |
+|          |    sub_ln37_1_fu_314    |    0    |    39   |
+|          |     sub_ln37_fu_340     |    0    |    55   |
 |----------|-------------------------|---------|---------|
-|   ashr   |     ashr_ln36_fu_196    |    0    |    96   |
-|          |     ashr_ln37_fu_249    |    0    |    96   |
+|   ashr   |     ashr_ln35_fu_196    |    0    |    96   |
+|          |     ashr_ln36_fu_249    |    0    |    96   |
 |----------|-------------------------|---------|---------|
-|          |    select_ln36_fu_216   |    0    |    45   |
-|  select  |    select_ln37_fu_269   |    0    |    45   |
-|          |    select_ln38_fu_320   |    0    |    32   |
+|          |    select_ln35_fu_216   |    0    |    45   |
+|  select  |    select_ln36_fu_269   |    0    |    45   |
+|          |    select_ln37_fu_320   |    0    |    32   |
 |----------|-------------------------|---------|---------|
-|    add   |         i_fu_159        |    0    |    10   |
-|          |     add_ln37_fu_285     |    0    |    55   |
+|    add   |         i_fu_159        |    0    |    13   |
+|          |     add_ln36_fu_285     |    0    |    55   |
 |----------|-------------------------|---------|---------|
-|   icmp   |     icmp_ln31_fu_165    |    0    |    10   |
+|   icmp   |     icmp_ln31_fu_165    |    0    |    13   |
 |----------|-------------------------|---------|---------|
 |   read   |  theta_read_read_fu_98  |    0    |    0    |
 |----------|-------------------------|---------|---------|
-|   write  | write_ln45_write_fu_104 |    0    |    0    |
-|          | write_ln46_write_fu_111 |    0    |    0    |
+|   write  | write_ln43_write_fu_104 |    0    |    0    |
+|          | write_ln44_write_fu_111 |    0    |    0    |
 |----------|-------------------------|---------|---------|
 |          |     zext_ln31_fu_154    |    0    |    0    |
-|   zext   |     zext_ln36_fu_193    |    0    |    0    |
-|          |     zext_ln38_fu_310    |    0    |    0    |
+|   zext   |     zext_ln35_fu_193    |    0    |    0    |
+|          |     zext_ln37_fu_310    |    0    |    0    |
 |----------|-------------------------|---------|---------|
 | bitselect|        tmp_fu_185       |    0    |    0    |
 |----------|-------------------------|---------|---------|
 |          |      p_shl9_fu_202      |    0    |    0    |
 |          |      shl_ln_fu_224      |    0    |    0    |
 |bitconcatenate|      p_shl8_fu_255      |    0    |    0    |
-|          |    shl_ln37_1_fu_277    |    0    |    0    |
+|          |    shl_ln36_1_fu_277    |    0    |    0    |
 |          |       tmp_1_fu_302      |    0    |    0    |
 |          |      shl_ln2_fu_328     |    0    |    0    |
 |----------|-------------------------|---------|---------|
@@ -1743,9 +1743,9 @@ ret_ln56               (ret              ) [ 000]
 |partselect|         y_fu_291        |    0    |    0    |
 |          |      theta_2_fu_346     |    0    |    0    |
 |----------|-------------------------|---------|---------|
-|   sext   |     sext_ln38_fu_336    |    0    |    0    |
+|   sext   |     sext_ln37_fu_336    |    0    |    0    |
 |----------|-------------------------|---------|---------|
-|   Total  |                         |    0    |   648   |
+|   Total  |                         |    0    |   654   |
 |----------|-------------------------|---------|---------|
 
 Memories:
@@ -1762,14 +1762,14 @@ Memories:
 |                        |   FF   |
 +------------------------+--------+
 |cordic_ctab_addr_reg_404|    6   |
-|     i1_load_reg_399    |    3   |
-|       i1_reg_371       |    3   |
+|     i1_load_reg_399    |    6   |
+|       i1_reg_371       |    6   |
 |    icmp_ln31_reg_409   |    1   |
 |    theta_12_reg_378    |   32   |
 |       x3_reg_385       |   32   |
 |       y4_reg_392       |   32   |
 +------------------------+--------+
-|          Total         |   109  |
+|          Total         |   115  |
 +------------------------+--------+
 
 * Multiplexer (MUX) list: 
@@ -1787,10 +1787,10 @@ Memories:
 +-----------+--------+--------+--------+--------+
 |           |  BRAM  |  Delay |   FF   |   LUT  |
 +-----------+--------+--------+--------+--------+
-|  Function |    -   |    -   |    0   |   648  |
+|  Function |    -   |    -   |    0   |   654  |
 |   Memory  |    1   |    -   |    0   |    0   |
 |Multiplexer|    -   |    0   |    0   |    9   |
-|  Register |    -   |    -   |   109  |    -   |
+|  Register |    -   |    -   |   115  |    -   |
 +-----------+--------+--------+--------+--------+
-|   Total   |    1   |    0   |   109  |   657  |
+|   Total   |    1   |    0   |   115  |   663  |
 +-----------+--------+--------+--------+--------+

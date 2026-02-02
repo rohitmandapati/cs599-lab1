@@ -37,4 +37,13 @@ Diagnostics:
         Offset:          575386
         Length:          0
         ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_31_1:  '
+    FileOffset:      31
+    FilePath:        cordic.cpp
+    Replacements:    
+      - FilePath:        /home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/.autopilot/db/cordic.pp.0.cpp
+        Offset:          1838918
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_31_1: '
 ...

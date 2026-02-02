@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'cordic'" level="0">
-<item name = "Date">Sun Feb  1 17:26:54 2026
+<item name = "Date">Sun Feb  1 22:04:54 2026
 </item>
 <item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
 <item name = "Project">float_iter_5.prj</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">10.00 ns, 0 ns, 2.70 ns</column>
+<column name="ap_clk">10.00 ns, 7.042 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">0, 0, 0 ns, 0 ns, 1, 1, no</column>
+<column name="">61, 61, 0.610 us, 0.610 us, 60, 60, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,6 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_54_1">59, 59, 12, 12, 1, 5, yes</column>
 </table>
 </item>
 </section>
@@ -47,14 +48,14 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 2, -</column>
+<column name="Expression">-, -, 0, 613, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">0, -, 246, 424, 0</column>
-<column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, 0, 9, -</column>
-<column name="Register">-, -, 5, -, -</column>
+<column name="Instance">0, 42, 2478, 3397, 0</column>
+<column name="Memory">2, -, 0, 0, -</column>
+<column name="Multiplexer">-, -, 0, 146, -</column>
+<column name="Register">-, -, 920, -, -</column>
 <specialColumn name="Available">288, 1248, 234240, 117120, 64</specialColumn>
-<specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
+<specialColumn name="Utilization (%)">~0, 3, 1, 3, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -62,6 +63,15 @@
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="control_s_axi_U">control_s_axi, 0, 0, 246, 424, 0</column>
+<column name="dadd_64ns_64ns_64_5_full_dsp_1_U2">dadd_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dcmp_64ns_64ns_1_2_no_dsp_1_U7">dcmp_64ns_64ns_1_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U4">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U5">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dmul_64ns_64ns_64_5_max_dsp_1_U6">dmul_64ns_64ns_64_5_max_dsp_1, 0, 11, 299, 203, 0</column>
+<column name="dsub_64ns_64ns_64_5_full_dsp_1_U1">dsub_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="dsub_64ns_64ns_64_5_full_dsp_1_U3">dsub_64ns_64ns_64_5_full_dsp_1, 0, 3, 445, 782, 0</column>
+<column name="sparsemux_7_2_64_1_1_U8">sparsemux_7_2_64_1_1, 0, 0, 0, 9, 0</column>
+<column name="sparsemux_7_2_64_1_1_U9">sparsemux_7_2_64_1_1, 0, 0, 0, 9, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -70,6 +80,7 @@
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="cordic_ctab_U">cordic_ctab_ROM_AUTO_1R, 2, 0, 0, 0, 64, 64, 1, 4096</column>
 </table>
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
@@ -78,21 +89,81 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="i_fu_218_p2">+, 0, 0, 10, 3, 1</column>
+<column name="sub_ln17_1_fu_475_p2">-, 0, 0, 19, 12, 12</column>
+<column name="sub_ln17_fu_307_p2">-, 0, 0, 19, 12, 12</column>
+<column name="and_ln18_1_fu_505_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln18_fu_337_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln23_1_fu_523_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln23_fu_355_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln55_fu_270_p2">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln18_2_fu_499_p2">icmp, 0, 0, 59, 52, 1</column>
+<column name="icmp_ln18_fu_331_p2">icmp, 0, 0, 59, 52, 1</column>
+<column name="icmp_ln20_1_fu_487_p2">icmp, 0, 0, 19, 12, 11</column>
+<column name="icmp_ln20_fu_319_p2">icmp, 0, 0, 19, 12, 11</column>
+<column name="icmp_ln23_1_fu_349_p2">icmp, 0, 0, 19, 12, 1</column>
+<column name="icmp_ln23_2_fu_511_p2">icmp, 0, 0, 18, 11, 1</column>
+<column name="icmp_ln23_3_fu_517_p2">icmp, 0, 0, 19, 12, 1</column>
+<column name="icmp_ln23_fu_343_p2">icmp, 0, 0, 18, 11, 1</column>
+<column name="icmp_ln54_fu_623_p2">icmp, 0, 0, 12, 3, 4</column>
+<column name="icmp_ln55_1_fu_258_p2">icmp, 0, 0, 59, 52, 1</column>
+<column name="icmp_ln55_fu_252_p2">icmp, 0, 0, 18, 11, 2</column>
+<column name="ininf_1_fu_481_p2">icmp, 0, 0, 18, 11, 2</column>
+<column name="ininf_fu_313_p2">icmp, 0, 0, 18, 11, 2</column>
+<column name="ap_block_state1_pp0_stage0_iter0">or, 0, 0, 2, 1, 1</column>
+<column name="inf_1_fu_493_p2">or, 0, 0, 2, 1, 1</column>
+<column name="inf_fu_325_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln23_1_fu_529_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln23_fu_361_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln55_fu_264_p2">or, 0, 0, 2, 1, 1</column>
+<column name="sign_fu_276_p3">select, 0, 0, 64, 1, 62</column>
+<column name="xs_exp_3_fu_555_p3">select, 0, 0, 10, 1, 2</column>
+<column name="xs_exp_fu_387_p3">select, 0, 0, 10, 1, 2</column>
+<column name="xs_sig_3_fu_547_p3">select, 0, 0, 50, 1, 1</column>
+<column name="xs_sig_fu_379_p3">select, 0, 0, 50, 1, 1</column>
+<column name="xor_ln23_1_fu_589_p2">xor, 0, 0, 2, 1, 1</column>
+<column name="xor_ln23_fu_421_p2">xor, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
 <keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
-<column name="ap_done">9, 2, 1, 2</column>
+<column name="ap_NS_fsm">65, 13, 1, 13</column>
+<column name="ap_done_int">9, 2, 1, 2</column>
+<column name="ap_sig_allocacmp_i1_load">9, 2, 3, 6</column>
+<column name="ap_sig_allocacmp_theta_assign2_load">9, 2, 64, 128</column>
+<column name="c">9, 2, 64, 128</column>
+<column name="i1_fu_108">9, 2, 3, 6</column>
+<column name="s">9, 2, 64, 128</column>
+<column name="theta_assign2_fu_112">9, 2, 64, 128</column>
+<column name="x_16_fu_120">9, 2, 64, 128</column>
+<column name="y_13_fu_116">9, 2, 64, 128</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="ap_CS_fsm">1, 0, 1, 0</column>
+<column name="ap_CS_fsm">12, 0, 12, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="ap_rst_n_inv">1, 0, 1, 0</column>
 <column name="ap_rst_reg_1">1, 0, 1, 0</column>
 <column name="ap_rst_reg_2">1, 0, 1, 0</column>
+<column name="c_preg">64, 0, 64, 0</column>
+<column name="cordic_ctab_load_reg_726">64, 0, 64, 0</column>
+<column name="i1_fu_108">3, 0, 3, 0</column>
+<column name="i1_load_reg_681">3, 0, 3, 0</column>
+<column name="icmp_ln54_reg_731">1, 0, 1, 0</column>
+<column name="mul5_reg_740">64, 0, 64, 0</column>
+<column name="mul6_reg_745">64, 0, 64, 0</column>
+<column name="mul_reg_735">64, 0, 64, 0</column>
+<column name="retval_0_i1_reg_721">64, 0, 64, 0</column>
+<column name="retval_0_i_reg_716">64, 0, 64, 0</column>
+<column name="s_preg">64, 0, 64, 0</column>
+<column name="sign_reg_709">1, 0, 64, 63</column>
+<column name="theta_assign2_fu_112">64, 0, 64, 0</column>
+<column name="theta_assign2_load_reg_687">64, 0, 64, 0</column>
+<column name="x_16_fu_120">64, 0, 64, 0</column>
+<column name="x_16_load_reg_704">64, 0, 64, 0</column>
+<column name="y_13_fu_116">64, 0, 64, 0</column>
+<column name="y_13_load_reg_699">64, 0, 64, 0</column>
 </table>
 </item>
 </section>

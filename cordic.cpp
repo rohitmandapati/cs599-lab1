@@ -19,15 +19,15 @@ void cordic(theta_type theta, cos_sin_type &s, cos_sin_type &c) {
 // YOUR CODE GOES HERE
 // -----------------------------
 
- 
+
 
 #ifdef FIXED_TYPE // fixed-point design
-  const cos_sin_type K = (cos_sin_type)0.6072529350088812561694;
+FIXED_STEP_LOOP:
+   // K is scaling factor from "Parallel Programming for FPGAs"
+  const cos_sin_type K = (cos_sin_type)0.6072529350088812561694; 
 
   cos_sin_type x = K;
   cos_sin_type y = 0;
-
-FIXED_STEP_LOOP:
   for (int i = 0; i < NUM_ITER; i++) {
     // sign = sign(theta)
     cos_sin_type sign = (theta >= 0) ? (cos_sin_type)1 : (cos_sin_type)-1;
@@ -45,9 +45,24 @@ FIXED_STEP_LOOP:
 #else // floating point design
 
 FLOAT_STEP_LOOP:
-  for (int step = 0; step < NUM_ITER; step++) {
+   // K is scaling factor from "Parallel Programming for FPGAs"
+  const double K = (double)0.6072529350088812561694; 
 
+  double x = K;
+  double y = 0;
+
+  for (int i = 0; i < NUM_ITER; i++) {
+    double sign = (theta >= 0) ? (double)1 : (double)-1;
+
+    double x_new = x - sign * (std::ldexp(y, -i));
+    double y_new = y + sign * (std::ldexp(x, -i));
+    double t_new = theta - sign * cordic_ctab[i];
+    x = x_new;
+    y = y_new;
+    theta = t_new;
   }
+  c = x;
+  s = y;
 
 #endif
 

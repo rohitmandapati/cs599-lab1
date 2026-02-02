@@ -149,7 +149,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -630,7 +630,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -712,7 +712,7 @@
               <name>x3_load</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -728,7 +728,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
@@ -769,7 +769,7 @@
               <name>y4_load</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
+              <lineNumber>35</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -785,7 +785,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>36</second>
+                      <second>35</second>
                     </item>
                   </second>
                 </item>
@@ -937,10 +937,10 @@
             <Obj>
               <type>0</type>
               <id>37</id>
-              <name>ashr_ln36</name>
+              <name>ashr_ln35</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
+              <lineNumber>35</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -956,13 +956,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>36</second>
+                      <second>35</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>ashr_ln36_fu_189_p2</rtlName>
+              <rtlName>ashr_ln35_fu_189_p2</rtlName>
               <control>auto</control>
               <opType>ashr</opType>
               <implIndex>auto_pipe</implIndex>
@@ -995,6 +995,467 @@
             <Obj>
               <type>0</type>
               <id>38</id>
+              <name>sext_ln35</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName></rtlName>
+              <control></control>
+              <opType></opType>
+              <implIndex></implIndex>
+              <coreName></coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>1</count>
+            <item_version>0</item_version>
+            <item>115</item>
+          </oprand_edges>
+          <opcode>sext</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>18</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_22">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>39</id>
+              <name>mul_ln35</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>mul_64s_33s_96_1_1_U2</rtlName>
+              <control>auto</control>
+              <opType>mul</opType>
+              <implIndex>auto</implIndex>
+              <coreName>Multiplier</coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>3</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>2</count>
+            <item_version>0</item_version>
+            <item>116</item>
+            <item>118</item>
+          </oprand_edges>
+          <opcode>mul</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>4.53</m_delay>
+          <m_topoIndex>19</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_23">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>40</id>
+              <name>shl_ln35_1</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>shl_ln35_1_fu_228_p3</rtlName>
+              <control></control>
+              <opType></opType>
+              <implIndex></implIndex>
+              <coreName></coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>3</count>
+            <item_version>0</item_version>
+            <item>120</item>
+            <item>121</item>
+            <item>123</item>
+          </oprand_edges>
+          <opcode>bitconcatenate</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>28</m_topoIndex>
+          <m_clusterGroupNumber>1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_24">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>41</id>
+              <name>select_ln35</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>select_ln35_fu_235_p3</rtlName>
+              <control>auto</control>
+              <opType>select</opType>
+              <implIndex>auto_sel</implIndex>
+              <coreName>Sel</coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>73</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>3</count>
+            <item_version>0</item_version>
+            <item>124</item>
+            <item>125</item>
+            <item>126</item>
+          </oprand_edges>
+          <opcode>select</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>29</m_topoIndex>
+          <m_clusterGroupNumber>1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_25">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>42</id>
+              <name>shl_ln</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>shl_ln_fu_241_p3</rtlName>
+              <control></control>
+              <opType></opType>
+              <implIndex></implIndex>
+              <coreName></coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>3</count>
+            <item_version>0</item_version>
+            <item>127</item>
+            <item>128</item>
+            <item>129</item>
+          </oprand_edges>
+          <opcode>bitconcatenate</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>30</m_topoIndex>
+          <m_clusterGroupNumber>1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_26">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>43</id>
+              <name>sub_ln35</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>sub_ln35_fu_248_p2</rtlName>
+              <control>auto</control>
+              <opType>sub</opType>
+              <implIndex>fabric</implIndex>
+              <coreName>Adder</coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>1</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>96</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>3</count>
+            <item_version>0</item_version>
+            <item>130</item>
+            <item>131</item>
+            <item>2147483647</item>
+          </oprand_edges>
+          <opcode>sub</opcode>
+          <m_Display>1</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>1</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>1.33</m_delay>
+          <m_topoIndex>31</m_topoIndex>
+          <m_clusterGroupNumber>1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_27">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>44</id>
+              <name>x</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName>x_new</originalName>
+              <rtlName>x3_fu_88</rtlName>
+              <control></control>
+              <opType></opType>
+              <implIndex></implIndex>
+              <coreName></coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>64</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>4</count>
+            <item_version>0</item_version>
+            <item>133</item>
+            <item>134</item>
+            <item>136</item>
+            <item>138</item>
+          </oprand_edges>
+          <opcode>partselect</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.00</m_delay>
+          <m_topoIndex>32</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_28">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>45</id>
+              <name>ashr_ln36</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>36</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>36</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName>ashr_ln36_fu_200_p2</rtlName>
+              <control>auto</control>
+              <opType>ashr</opType>
+              <implIndex>auto_pipe</implIndex>
+              <coreName>Shifter</coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>75</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>64</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>2</count>
+            <item_version>0</item_version>
+            <item>139</item>
+            <item>140</item>
+          </oprand_edges>
+          <opcode>ashr</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>1.53</m_delay>
+          <m_topoIndex>20</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_29">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>46</id>
               <name>sext_ln36</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
@@ -1035,7 +1496,7 @@
           <oprand_edges>
             <count>1</count>
             <item_version>0</item_version>
-            <item>115</item>
+            <item>141</item>
           </oprand_edges>
           <opcode>sext</opcode>
           <m_Display>0</m_Display>
@@ -1043,14 +1504,14 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>18</m_topoIndex>
+          <m_topoIndex>21</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
-        <item class_id_reference="9" object_id="_22">
+        <item class_id_reference="9" object_id="_30">
           <Value>
             <Obj>
               <type>0</type>
-              <id>39</id>
+              <id>47</id>
               <name>mul_ln36</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
@@ -1071,467 +1532,6 @@
                         <second>cordic</second>
                       </first>
                       <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>mul_64s_33s_96_1_1_U2</rtlName>
-              <control>auto</control>
-              <opType>mul</opType>
-              <implIndex>auto</implIndex>
-              <coreName>Multiplier</coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>3</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>2</count>
-            <item_version>0</item_version>
-            <item>116</item>
-            <item>118</item>
-          </oprand_edges>
-          <opcode>mul</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>4.53</m_delay>
-          <m_topoIndex>19</m_topoIndex>
-          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_23">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>40</id>
-              <name>shl_ln36_1</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>shl_ln36_1_fu_228_p3</rtlName>
-              <control></control>
-              <opType></opType>
-              <implIndex></implIndex>
-              <coreName></coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>4294967295</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>120</item>
-            <item>121</item>
-            <item>123</item>
-          </oprand_edges>
-          <opcode>bitconcatenate</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.00</m_delay>
-          <m_topoIndex>28</m_topoIndex>
-          <m_clusterGroupNumber>1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_24">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>41</id>
-              <name>select_ln36</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>select_ln36_fu_235_p3</rtlName>
-              <control>auto</control>
-              <opType>select</opType>
-              <implIndex>auto_sel</implIndex>
-              <coreName>Sel</coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>73</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>124</item>
-            <item>125</item>
-            <item>126</item>
-          </oprand_edges>
-          <opcode>select</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.00</m_delay>
-          <m_topoIndex>29</m_topoIndex>
-          <m_clusterGroupNumber>1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_25">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>42</id>
-              <name>shl_ln</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>shl_ln_fu_241_p3</rtlName>
-              <control></control>
-              <opType></opType>
-              <implIndex></implIndex>
-              <coreName></coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>4294967295</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>127</item>
-            <item>128</item>
-            <item>129</item>
-          </oprand_edges>
-          <opcode>bitconcatenate</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.00</m_delay>
-          <m_topoIndex>30</m_topoIndex>
-          <m_clusterGroupNumber>1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_26">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>43</id>
-              <name>sub_ln36</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>sub_ln36_fu_248_p2</rtlName>
-              <control>auto</control>
-              <opType>sub</opType>
-              <implIndex>fabric</implIndex>
-              <coreName>Adder</coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>1</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>130</item>
-            <item>131</item>
-            <item>2147483647</item>
-          </oprand_edges>
-          <opcode>sub</opcode>
-          <m_Display>1</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>1</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>1.33</m_delay>
-          <m_topoIndex>31</m_topoIndex>
-          <m_clusterGroupNumber>1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_27">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>44</id>
-              <name>x</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>36</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>36</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName>x_new</originalName>
-              <rtlName>x3_fu_88</rtlName>
-              <control></control>
-              <opType></opType>
-              <implIndex></implIndex>
-              <coreName></coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>4294967295</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>64</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>4</count>
-            <item_version>0</item_version>
-            <item>133</item>
-            <item>134</item>
-            <item>136</item>
-            <item>138</item>
-          </oprand_edges>
-          <opcode>partselect</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.00</m_delay>
-          <m_topoIndex>32</m_topoIndex>
-          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_28">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>45</id>
-              <name>ashr_ln37</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>37</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName>ashr_ln37_fu_200_p2</rtlName>
-              <control>auto</control>
-              <opType>ashr</opType>
-              <implIndex>auto_pipe</implIndex>
-              <coreName>Shifter</coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>75</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>64</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>2</count>
-            <item_version>0</item_version>
-            <item>139</item>
-            <item>140</item>
-          </oprand_edges>
-          <opcode>ashr</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>1.53</m_delay>
-          <m_topoIndex>20</m_topoIndex>
-          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_29">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>46</id>
-              <name>sext_ln37</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>37</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName></rtlName>
-              <control></control>
-              <opType></opType>
-              <implIndex></implIndex>
-              <coreName></coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>4294967295</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>96</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>1</count>
-            <item_version>0</item_version>
-            <item>141</item>
-          </oprand_edges>
-          <opcode>sext</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.00</m_delay>
-          <m_topoIndex>21</m_topoIndex>
-          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_30">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>47</id>
-              <name>mul_ln37</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -1573,7 +1573,7 @@
               <name>shl_ln1</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1589,7 +1589,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
@@ -1628,10 +1628,10 @@
             <Obj>
               <type>0</type>
               <id>49</id>
-              <name>select_ln37</name>
+              <name>select_ln36</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1647,13 +1647,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>select_ln37_fu_272_p3</rtlName>
+              <rtlName>select_ln36_fu_272_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -1686,10 +1686,10 @@
             <Obj>
               <type>0</type>
               <id>50</id>
-              <name>shl_ln37_1</name>
+              <name>shl_ln36_1</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1705,13 +1705,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>shl_ln37_1_fu_278_p3</rtlName>
+              <rtlName>shl_ln36_1_fu_278_p3</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1744,10 +1744,10 @@
             <Obj>
               <type>0</type>
               <id>51</id>
-              <name>add_ln37</name>
+              <name>add_ln36</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1763,13 +1763,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>add_ln37_fu_285_p2</rtlName>
+              <rtlName>add_ln36_fu_285_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -1804,7 +1804,7 @@
               <name>y</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
+              <lineNumber>36</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1820,7 +1820,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>37</second>
+                      <second>36</second>
                     </item>
                   </second>
                 </item>
@@ -1863,7 +1863,7 @@
               <name>cordic_ctab_addr</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1879,7 +1879,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -1921,7 +1921,7 @@
               <name>cordic_ctab_load</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1937,7 +1937,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -1974,10 +1974,10 @@
             <Obj>
               <type>0</type>
               <id>55</id>
-              <name>zext_ln38</name>
+              <name>zext_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -1993,13 +1993,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>mul_ln38_fu_129_p00</rtlName>
+              <rtlName>mul_ln37_fu_129_p00</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2030,10 +2030,10 @@
             <Obj>
               <type>0</type>
               <id>56</id>
-              <name>mul_ln38</name>
+              <name>mul_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2049,7 +2049,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -2087,10 +2087,10 @@
             <Obj>
               <type>0</type>
               <id>57</id>
-              <name>shl_ln38_1</name>
+              <name>shl_ln37_1</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2106,13 +2106,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>shl_ln38_1_fu_307_p3</rtlName>
+              <rtlName>shl_ln37_1_fu_307_p3</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2145,10 +2145,10 @@
             <Obj>
               <type>0</type>
               <id>58</id>
-              <name>zext_ln38_1</name>
+              <name>zext_ln37_1</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2164,13 +2164,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>zext_ln38_1_fu_315_p1</rtlName>
+              <rtlName>zext_ln37_1_fu_315_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2201,10 +2201,10 @@
             <Obj>
               <type>0</type>
               <id>59</id>
-              <name>select_ln38</name>
+              <name>select_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2220,13 +2220,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>select_ln38_fu_319_p3</rtlName>
+              <rtlName>select_ln37_fu_319_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -2262,7 +2262,7 @@
               <name>shl_ln2</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2278,7 +2278,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -2317,10 +2317,10 @@
             <Obj>
               <type>0</type>
               <id>61</id>
-              <name>sext_ln38</name>
+              <name>sext_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2336,13 +2336,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>sext_ln38_fu_333_p1</rtlName>
+              <rtlName>sext_ln37_fu_333_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2373,10 +2373,10 @@
             <Obj>
               <type>0</type>
               <id>62</id>
-              <name>sub_ln38</name>
+              <name>sub_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2392,13 +2392,13 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>sub_ln38_fu_337_p2</rtlName>
+              <rtlName>sub_ln37_fu_337_p2</rtlName>
               <control>auto</control>
               <opType>sub</opType>
               <implIndex>fabric</implIndex>
@@ -2433,7 +2433,7 @@
               <name>theta_2</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2449,7 +2449,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -2524,7 +2524,7 @@
               <coreId>1</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -2537,7 +2537,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.67</m_delay>
+          <m_delay>0.78</m_delay>
           <m_topoIndex>25</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2594,7 +2594,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.67</m_delay>
+          <m_delay>0.78</m_delay>
           <m_topoIndex>26</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2603,66 +2603,7 @@
             <Obj>
               <type>0</type>
               <id>66</id>
-              <name>y4_write_ln37</name>
-              <fileName>cordic.cpp</fileName>
-              <fileDirectory>../.</fileDirectory>
-              <lineNumber>37</lineNumber>
-              <contextFuncName>cordic</contextFuncName>
-              <contextNormFuncName>cordic</contextNormFuncName>
-              <inlineStackInfo>
-                <count>1</count>
-                <item_version>0</item_version>
-                <item>
-                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-                  <second>
-                    <count>1</count>
-                    <item_version>0</item_version>
-                    <item>
-                      <first>
-                        <first>cordic.cpp</first>
-                        <second>cordic</second>
-                      </first>
-                      <second>37</second>
-                    </item>
-                  </second>
-                </item>
-              </inlineStackInfo>
-              <originalName></originalName>
-              <rtlName></rtlName>
-              <control></control>
-              <opType></opType>
-              <implIndex></implIndex>
-              <coreName></coreName>
-              <isStorage>0</isStorage>
-              <storageDepth>0</storageDepth>
-              <coreId>4294967295</coreId>
-              <rtlModuleName></rtlModuleName>
-            </Obj>
-            <bitwidth>0</bitwidth>
-          </Value>
-          <oprand_edges>
-            <count>4</count>
-            <item_version>0</item_version>
-            <item>191</item>
-            <item>192</item>
-            <item>403</item>
-            <item>408</item>
-          </oprand_edges>
-          <opcode>store</opcode>
-          <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
-          <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.42</m_delay>
-          <m_topoIndex>47</m_topoIndex>
-          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
-        </item>
-        <item class_id_reference="9" object_id="_50">
-          <Value>
-            <Obj>
-              <type>0</type>
-              <id>67</id>
-              <name>x3_write_ln36</name>
+              <name>y4_write_ln36</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
               <lineNumber>36</lineNumber>
@@ -2702,6 +2643,65 @@
           <oprand_edges>
             <count>4</count>
             <item_version>0</item_version>
+            <item>191</item>
+            <item>192</item>
+            <item>403</item>
+            <item>408</item>
+          </oprand_edges>
+          <opcode>store</opcode>
+          <m_Display>0</m_Display>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isLCDNode>0</m_isLCDNode>
+          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_delay>0.42</m_delay>
+          <m_topoIndex>47</m_topoIndex>
+          <m_clusterGroupNumber>-1</m_clusterGroupNumber>
+        </item>
+        <item class_id_reference="9" object_id="_50">
+          <Value>
+            <Obj>
+              <type>0</type>
+              <id>67</id>
+              <name>x3_write_ln35</name>
+              <fileName>cordic.cpp</fileName>
+              <fileDirectory>../.</fileDirectory>
+              <lineNumber>35</lineNumber>
+              <contextFuncName>cordic</contextFuncName>
+              <contextNormFuncName>cordic</contextNormFuncName>
+              <inlineStackInfo>
+                <count>1</count>
+                <item_version>0</item_version>
+                <item>
+                  <first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+                  <second>
+                    <count>1</count>
+                    <item_version>0</item_version>
+                    <item>
+                      <first>
+                        <first>cordic.cpp</first>
+                        <second>cordic</second>
+                      </first>
+                      <second>35</second>
+                    </item>
+                  </second>
+                </item>
+              </inlineStackInfo>
+              <originalName></originalName>
+              <rtlName></rtlName>
+              <control></control>
+              <opType></opType>
+              <implIndex></implIndex>
+              <coreName></coreName>
+              <isStorage>0</isStorage>
+              <storageDepth>0</storageDepth>
+              <coreId>4294967295</coreId>
+              <rtlModuleName></rtlModuleName>
+            </Obj>
+            <bitwidth>0</bitwidth>
+          </Value>
+          <oprand_edges>
+            <count>4</count>
+            <item_version>0</item_version>
             <item>193</item>
             <item>194</item>
             <item>404</item>
@@ -2721,10 +2721,10 @@
             <Obj>
               <type>0</type>
               <id>68</id>
-              <name>theta_12_write_ln38</name>
+              <name>theta_12_write_ln37</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>37</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2740,7 +2740,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>38</second>
+                      <second>37</second>
                     </item>
                   </second>
                 </item>
@@ -2897,10 +2897,10 @@
             <Obj>
               <type>0</type>
               <id>72</id>
-              <name>c_write_ln45</name>
+              <name>c_write_ln43</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>45</lineNumber>
+              <lineNumber>43</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2916,7 +2916,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>45</second>
+                      <second>43</second>
                     </item>
                   </second>
                 </item>
@@ -2955,10 +2955,10 @@
             <Obj>
               <type>0</type>
               <id>73</id>
-              <name>s_write_ln46</name>
+              <name>s_write_ln44</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>46</lineNumber>
+              <lineNumber>44</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -2974,7 +2974,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>46</second>
+                      <second>44</second>
                     </item>
                   </second>
                 </item>
@@ -3013,10 +3013,10 @@
             <Obj>
               <type>0</type>
               <id>74</id>
-              <name>_ln56</name>
+              <name>_ln69</name>
               <fileName>cordic.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>56</lineNumber>
+              <lineNumber>69</lineNumber>
               <contextFuncName>cordic</contextFuncName>
               <contextNormFuncName>cordic</contextNormFuncName>
               <inlineStackInfo>
@@ -3032,7 +3032,7 @@
                         <first>cordic.cpp</first>
                         <second>cordic</second>
                       </first>
-                      <second>56</second>
+                      <second>69</second>
                     </item>
                   </second>
                 </item>
@@ -3227,7 +3227,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>0</content>
@@ -3444,7 +3444,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>1</content>
@@ -3475,10 +3475,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>3</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>4</content>
+          <content>39</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -4447,8 +4447,8 @@
         <mDepth>-1</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>11</mMinLatency>
-        <mMaxLatency>11</mMaxLatency>
+        <mMinLatency>81</mMinLatency>
+        <mMaxLatency>81</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"></mDfPipe>
       </item>
@@ -4477,8 +4477,8 @@
       </item>
       <item class_id_reference="22" object_id="_188">
         <mId>3</mId>
-        <mTag>FIXED_STEP_LOOP</mTag>
-        <mNormTag>FIXED_STEP_LOOP</mNormTag>
+        <mTag>VITIS_LOOP_31_1</mTag>
+        <mNormTag>VITIS_LOOP_31_1</mNormTag>
         <mType>1</mType>
         <sub_regions>
           <count>0</count>
@@ -4491,10 +4491,10 @@
         </basic_blocks>
         <mII>2</mII>
         <mDepth>2</mDepth>
-        <mMinTripCount>5</mMinTripCount>
-        <mMaxTripCount>5</mMaxTripCount>
-        <mMinLatency>9</mMinLatency>
-        <mMaxLatency>9</mMaxLatency>
+        <mMinTripCount>40</mMinTripCount>
+        <mMaxTripCount>40</mMaxTripCount>
+        <mMinLatency>79</mMinLatency>
+        <mMaxLatency>79</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"></mDfPipe>
       </item>
@@ -5002,7 +5002,7 @@
         <count>11</count>
         <item_version>0</item_version>
         <item>
-          <first>add_ln37_fu_285_p2 ( + ) </first>
+          <first>add_ln36_fu_285_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5048,7 +5048,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln36_fu_189_p2 ( ashr ) </first>
+          <first>ashr_ln35_fu_189_p2 ( ashr ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5071,7 +5071,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln37_fu_200_p2 ( ashr ) </first>
+          <first>ashr_ln36_fu_200_p2 ( ashr ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5100,7 +5100,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>3</second>
+              <second>6</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5112,7 +5112,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>10</second>
+              <second>13</second>
             </item>
           </second>
         </item>
@@ -5123,11 +5123,11 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>3</second>
+              <second>6</second>
             </item>
             <item>
               <first>(1P1)</first>
-              <second>4</second>
+              <second>6</second>
             </item>
             <item>
               <first>FF</first>
@@ -5135,12 +5135,12 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>12</second>
+              <second>13</second>
             </item>
           </second>
         </item>
         <item>
-          <first>select_ln36_fu_235_p3 ( select ) </first>
+          <first>select_ln35_fu_235_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5167,7 +5167,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln37_fu_272_p3 ( select ) </first>
+          <first>select_ln36_fu_272_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5194,7 +5194,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln38_fu_319_p3 ( select ) </first>
+          <first>select_ln37_fu_319_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5221,7 +5221,7 @@
           </second>
         </item>
         <item>
-          <first>sub_ln36_fu_248_p2 ( - ) </first>
+          <first>sub_ln35_fu_248_p2 ( - ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5244,7 +5244,7 @@
           </second>
         </item>
         <item>
-          <first>sub_ln38_fu_337_p2 ( - ) </first>
+          <first>sub_ln37_fu_337_p2 ( - ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5378,11 +5378,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>3</second>
+              <second>6</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>6</second>
+              <second>12</second>
             </item>
             <item>
               <first>FF</first>
@@ -5513,11 +5513,11 @@
             </item>
             <item>
               <first>(1Bits)</first>
-              <second>3</second>
+              <second>6</second>
             </item>
             <item>
               <first>(2Count)</first>
-              <second>6</second>
+              <second>12</second>
             </item>
             <item>
               <first>FF</first>
@@ -5737,7 +5737,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln36_reg_418</first>
+          <first>ashr_ln35_reg_418</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -5756,7 +5756,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln37_reg_428</first>
+          <first>ashr_ln36_reg_428</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -5800,7 +5800,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>3</second>
+              <second>6</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -5808,7 +5808,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>3</second>
+              <second>6</second>
             </item>
           </second>
         </item>
@@ -5832,7 +5832,7 @@
           </second>
         </item>
         <item>
-          <first>mul_ln36_reg_423</first>
+          <first>mul_ln35_reg_423</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -5851,7 +5851,7 @@
           </second>
         </item>
         <item>
-          <first>mul_ln37_reg_433</first>
+          <first>mul_ln36_reg_433</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6093,7 +6093,7 @@
         <count>10</count>
         <item_version>0</item_version>
         <item>
-          <first>add_ln37_fu_285_p2 ( + ) </first>
+          <first>add_ln36_fu_285_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6101,7 +6101,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln36_fu_189_p2 ( ashr ) </first>
+          <first>ashr_ln35_fu_189_p2 ( ashr ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6109,7 +6109,7 @@
           </second>
         </item>
         <item>
-          <first>ashr_ln37_fu_200_p2 ( ashr ) </first>
+          <first>ashr_ln36_fu_200_p2 ( ashr ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6133,7 +6133,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln36_fu_235_p3 ( select ) </first>
+          <first>select_ln35_fu_235_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6141,7 +6141,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln37_fu_272_p3 ( select ) </first>
+          <first>select_ln36_fu_272_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6149,7 +6149,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln38_fu_319_p3 ( select ) </first>
+          <first>select_ln37_fu_319_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6157,7 +6157,7 @@
           </second>
         </item>
         <item>
-          <first>sub_ln36_fu_248_p2 ( - ) </first>
+          <first>sub_ln35_fu_248_p2 ( - ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6165,7 +6165,7 @@
           </second>
         </item>
         <item>
-          <first>sub_ln38_fu_337_p2 ( - ) </first>
+          <first>sub_ln37_fu_337_p2 ( - ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6601,7 +6601,7 @@
       <count>1</count>
       <item_version>0</item_version>
       <item class_id="48" tracking_level="1" version="0" object_id="_264">
-        <region_name>FIXED_STEP_LOOP</region_name>
+        <region_name>VITIS_LOOP_31_1</region_name>
         <basic_blocks>
           <count>1</count>
           <item_version>0</item_version>
@@ -7058,7 +7058,7 @@
       <count>34</count>
       <item_version>0</item_version>
       <item class_id="59" tracking_level="0" version="0">
-        <first>add_ln37_fu_285</first>
+        <first>add_ln36_fu_285</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7066,7 +7066,7 @@
         </second>
       </item>
       <item>
-        <first>ashr_ln36_fu_189</first>
+        <first>ashr_ln35_fu_189</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7074,7 +7074,7 @@
         </second>
       </item>
       <item>
-        <first>ashr_ln37_fu_200</first>
+        <first>ashr_ln36_fu_200</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7114,7 +7114,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln36_fu_134</first>
+        <first>mul_ln35_fu_134</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7122,7 +7122,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln37_fu_139</first>
+        <first>mul_ln36_fu_139</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7130,7 +7130,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln38_fu_129</first>
+        <first>mul_ln37_fu_129</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7138,7 +7138,7 @@
         </second>
       </item>
       <item>
-        <first>select_ln36_fu_235</first>
+        <first>select_ln35_fu_235</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7146,7 +7146,7 @@
         </second>
       </item>
       <item>
-        <first>select_ln37_fu_272</first>
+        <first>select_ln36_fu_272</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7154,7 +7154,7 @@
         </second>
       </item>
       <item>
-        <first>select_ln38_fu_319</first>
+        <first>select_ln37_fu_319</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7162,7 +7162,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln36_fu_195</first>
+        <first>sext_ln35_fu_195</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7170,7 +7170,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln37_fu_206</first>
+        <first>sext_ln36_fu_206</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7178,7 +7178,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln38_fu_333</first>
+        <first>sext_ln37_fu_333</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7202,7 +7202,7 @@
         </second>
       </item>
       <item>
-        <first>shl_ln36_1_fu_228</first>
+        <first>shl_ln35_1_fu_228</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7210,7 +7210,7 @@
         </second>
       </item>
       <item>
-        <first>shl_ln37_1_fu_278</first>
+        <first>shl_ln36_1_fu_278</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7218,7 +7218,7 @@
         </second>
       </item>
       <item>
-        <first>shl_ln38_1_fu_307</first>
+        <first>shl_ln37_1_fu_307</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7234,7 +7234,7 @@
         </second>
       </item>
       <item>
-        <first>sub_ln36_fu_248</first>
+        <first>sub_ln35_fu_248</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7242,7 +7242,7 @@
         </second>
       </item>
       <item>
-        <first>sub_ln38_fu_337</first>
+        <first>sub_ln37_fu_337</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7314,7 +7314,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln38_1_fu_315</first>
+        <first>zext_ln37_1_fu_315</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7322,7 +7322,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln38_fu_302</first>
+        <first>zext_ln37_fu_302</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7386,7 +7386,7 @@
         </second>
       </item>
       <item>
-        <first>store_ln36_store_fu_358</first>
+        <first>store_ln35_store_fu_358</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7394,7 +7394,7 @@
         </second>
       </item>
       <item>
-        <first>store_ln37_store_fu_353</first>
+        <first>store_ln36_store_fu_353</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7402,7 +7402,7 @@
         </second>
       </item>
       <item>
-        <first>store_ln38_store_fu_363</first>
+        <first>store_ln37_store_fu_363</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7426,7 +7426,7 @@
         </second>
       </item>
       <item>
-        <first>write_ln45_write_fu_102</first>
+        <first>write_ln43_write_fu_102</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7434,7 +7434,7 @@
         </second>
       </item>
       <item>
-        <first>write_ln46_write_fu_109</first>
+        <first>write_ln44_write_fu_109</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7598,7 +7598,7 @@
       <count>14</count>
       <item_version>0</item_version>
       <item>
-        <first>ashr_ln36_reg_418</first>
+        <first>ashr_ln35_reg_418</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7606,7 +7606,7 @@
         </second>
       </item>
       <item>
-        <first>ashr_ln37_reg_428</first>
+        <first>ashr_ln36_reg_428</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7638,7 +7638,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln36_reg_423</first>
+        <first>mul_ln35_reg_423</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7646,7 +7646,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln37_reg_433</first>
+        <first>mul_ln36_reg_433</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

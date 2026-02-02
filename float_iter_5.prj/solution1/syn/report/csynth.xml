@@ -12,36 +12,58 @@
         <FlowTarget>vitis</FlowTarget>
     </UserAssignments>
     <PerformanceEstimates>
-        <PipelineType>no</PipelineType>
+        <PipelineType>loop auto-rewind stp (delay=0 cycles)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>0.000</EstimatedClockPeriod>
+            <EstimatedClockPeriod>7.042</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>0</Best-caseLatency>
-            <Average-caseLatency>0</Average-caseLatency>
-            <Worst-caseLatency>0</Worst-caseLatency>
-            <Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
-            <Interval-min>1</Interval-min>
-            <Interval-max>1</Interval-max>
+            <Best-caseLatency>61</Best-caseLatency>
+            <Average-caseLatency>61</Average-caseLatency>
+            <Worst-caseLatency>61</Worst-caseLatency>
+            <Best-caseRealTimeLatency>0.610 us</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>0.610 us</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>0.610 us</Worst-caseRealTimeLatency>
+            <Interval-min>60</Interval-min>
+            <Interval-max>60</Interval-max>
             <PerformancePragma>-</PerformancePragma>
         </SummaryOfOverallLatency>
+        <SummaryOfLoopLatency>
+            <VITIS_LOOP_54_1>
+                <Slack>7.30</Slack>
+                <TripCount>5</TripCount>
+                <isPerfectNested>0</isPerfectNested>
+                <Latency>59</Latency>
+                <AbsoluteTimeLatency>590</AbsoluteTimeLatency>
+                <PipelineII>12</PipelineII>
+                <PipelineDepth>12</PipelineDepth>
+                <PerformancePragma>-</PerformancePragma>
+                <InstanceList/>
+            </VITIS_LOOP_54_1>
+        </SummaryOfLoopLatency>
         <SummaryOfViolations>
             <IssueType>-</IssueType>
             <ViolationType>-</ViolationType>
             <SourceLocation>cordic.cpp:17</SourceLocation>
+            <SummaryOfLoopViolations>
+                <VITIS_LOOP_54_1>
+                    <Name>VITIS_LOOP_54_1</Name>
+                    <IssueType>II Violation</IssueType>
+                    <ViolationType>Memory Dependency</ViolationType>
+                    <IterationDistance>1</IterationDistance>
+                    <SourceLocation>cordic.cpp:54</SourceLocation>
+                </VITIS_LOOP_54_1>
+            </SummaryOfLoopViolations>
         </SummaryOfViolations>
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <BRAM_18K>0</BRAM_18K>
-            <FF>251</FF>
-            <LUT>435</LUT>
+            <BRAM_18K>2</BRAM_18K>
+            <DSP>42</DSP>
+            <FF>3398</FF>
+            <LUT>4156</LUT>
             <URAM>0</URAM>
-            <DSP>0</DSP>
         </Resources>
         <AvailableResources>
             <BRAM_18K>288</BRAM_18K>
@@ -276,55 +298,125 @@
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="2">
             <ModuleName>cordic</ModuleName>
-            <BindInstances>control_s_axi_U</BindInstances>
+            <BindInstances>icmp_ln55_fu_252_p2 icmp_ln55_1_fu_258_p2 or_ln55_fu_264_p2 dcmp_64ns_64ns_1_2_no_dsp_1_U7 and_ln55_fu_270_p2 sign_fu_276_p3 sub_ln17_fu_307_p2 ininf_fu_313_p2 icmp_ln20_fu_319_p2 inf_fu_325_p2 icmp_ln18_fu_331_p2 and_ln18_fu_337_p2 icmp_ln23_fu_343_p2 icmp_ln23_1_fu_349_p2 and_ln23_fu_355_p2 or_ln23_fu_361_p2 xs_sig_fu_379_p3 xs_exp_fu_387_p3 xor_ln23_fu_421_p2 sparsemux_7_2_64_1_1_U8 dmul_64ns_64ns_64_5_max_dsp_1_U4 dsub_64ns_64ns_64_5_full_dsp_1_U1 sub_ln17_1_fu_475_p2 ininf_1_fu_481_p2 icmp_ln20_1_fu_487_p2 inf_1_fu_493_p2 icmp_ln18_2_fu_499_p2 and_ln18_1_fu_505_p2 icmp_ln23_2_fu_511_p2 icmp_ln23_3_fu_517_p2 and_ln23_1_fu_523_p2 or_ln23_1_fu_529_p2 xs_sig_3_fu_547_p3 xs_exp_3_fu_555_p3 xor_ln23_1_fu_589_p2 sparsemux_7_2_64_1_1_U9 dmul_64ns_64ns_64_5_max_dsp_1_U5 dadd_64ns_64ns_64_5_full_dsp_1_U2 dmul_64ns_64ns_64_5_max_dsp_1_U6 dsub_64ns_64ns_64_5_full_dsp_1_U3 i_fu_218_p2 icmp_ln54_fu_623_p2 cordic_ctab_U control_s_axi_U</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
             <Name>cordic</Name>
+            <Loops>
+                <VITIS_LOOP_54_1/>
+            </Loops>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>10.00</TargetClockPeriod>
                     <ClockUncertainty>2.70</ClockUncertainty>
-                    <EstimatedClockPeriod>0.000</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>7.042</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>0</Best-caseLatency>
-                    <Average-caseLatency>0</Average-caseLatency>
-                    <Worst-caseLatency>0</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineType>no</PipelineType>
+                    <Best-caseLatency>61</Best-caseLatency>
+                    <Average-caseLatency>61</Average-caseLatency>
+                    <Worst-caseLatency>61</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.610 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.610 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.610 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>60</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
                     <PerformancePragma>-</PerformancePragma>
                 </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_54_1>
+                        <Name>VITIS_LOOP_54_1</Name>
+                        <Slack>7.30</Slack>
+                        <TripCount>5</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>59</Latency>
+                        <AbsoluteTimeLatency>0.590 us</AbsoluteTimeLatency>
+                        <PipelineII>12</PipelineII>
+                        <PipelineDepth>12</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_54_1>
+                </SummaryOfLoopLatency>
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
                     <SourceLocation>cordic.cpp:17</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_54_1>
+                            <Name>VITIS_LOOP_54_1</Name>
+                            <IssueType>II Violation</IssueType>
+                            <ViolationType>Memory Dependency</ViolationType>
+                            <IterationDistance>1</IterationDistance>
+                            <SourceLocation>cordic.cpp:54</SourceLocation>
+                        </VITIS_LOOP_54_1>
+                    </SummaryOfLoopViolations>
                 </SummaryOfViolations>
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <BRAM_18K>0</BRAM_18K>
+                    <BRAM_18K>2</BRAM_18K>
                     <AVAIL_BRAM>288</AVAIL_BRAM>
-                    <UTIL_BRAM>0</UTIL_BRAM>
-                    <FF>251</FF>
+                    <UTIL_BRAM>~0</UTIL_BRAM>
+                    <DSP>42</DSP>
+                    <AVAIL_DSP>1248</AVAIL_DSP>
+                    <UTIL_DSP>3</UTIL_DSP>
+                    <FF>3398</FF>
                     <AVAIL_FF>234240</AVAIL_FF>
-                    <UTIL_FF>~0</UTIL_FF>
-                    <LUT>435</LUT>
+                    <UTIL_FF>1</UTIL_FF>
+                    <LUT>4156</LUT>
                     <AVAIL_LUT>117120</AVAIL_LUT>
-                    <UTIL_LUT>~0</UTIL_LUT>
+                    <UTIL_LUT>3</UTIL_LUT>
                     <URAM>0</URAM>
                     <AVAIL_URAM>64</AVAIL_URAM>
                     <UTIL_URAM>0</UTIL_URAM>
-                    <DSP>0</DSP>
-                    <AVAIL_DSP>1248</AVAIL_DSP>
-                    <UTIL_DSP>0</UTIL_DSP>
                 </Resources>
             </AreaEstimates>
             <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln55_fu_252_p2" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln55" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln55_1_fu_258_p2" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln55_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln55_fu_264_p2" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln55" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dcmp" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="VITIS_LOOP_54_1" OPTYPE="dcmp" PRAGMA="" RTLNAME="dcmp_64ns_64ns_1_2_no_dsp_1_U7" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln55_fu_270_p2" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln55" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="select" PRAGMA="" RTLNAME="sign_fu_276_p3" SOURCE="cordic.cpp:55" STORAGESUBTYPE="" URAM="0" VARIABLE="sign" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln17_fu_307_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:17" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln17" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="ininf_fu_313_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="ininf" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln20_fu_319_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:20" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln20" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="or" PRAGMA="" RTLNAME="inf_fu_325_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:20" STORAGESUBTYPE="" URAM="0" VARIABLE="inf" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln18_fu_331_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_isnan.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln18" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln18_fu_337_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_isnan.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln18" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln23_fu_343_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln23_1_fu_349_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln23_fu_355_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln23_fu_361_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="select" PRAGMA="" RTLNAME="xs_sig_fu_379_p3" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:25" STORAGESUBTYPE="" URAM="0" VARIABLE="xs_sig" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="select" PRAGMA="" RTLNAME="xs_exp_fu_387_p3" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:25" STORAGESUBTYPE="" URAM="0" VARIABLE="xs_exp" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln23_fu_421_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="onehotencoding_realdef" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_7_2_64_1_1_U8" SOURCE="cordic.cpp:58" STORAGESUBTYPE="" URAM="0" VARIABLE="retval_0_i" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dmul" DSP="11" ID="" IMPL="maxdsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dmul" PRAGMA="" RTLNAME="dmul_64ns_64ns_64_5_max_dsp_1_U4" SOURCE="cordic.cpp:57" STORAGESUBTYPE="" URAM="0" VARIABLE="mul" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dsub" DSP="3" ID="" IMPL="fulldsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dsub" PRAGMA="" RTLNAME="dsub_64ns_64ns_64_5_full_dsp_1_U1" SOURCE="cordic.cpp:57" STORAGESUBTYPE="" URAM="0" VARIABLE="x" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln17_1_fu_475_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:17" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln17_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="ininf_1_fu_481_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="ininf_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln20_1_fu_487_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:20" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln20_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="or" PRAGMA="" RTLNAME="inf_1_fu_493_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:20" STORAGESUBTYPE="" URAM="0" VARIABLE="inf_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln18_2_fu_499_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_isnan.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln18_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln18_1_fu_505_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_isnan.h:18" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln18_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_ln23_2_fu_511_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln23_3_fu_517_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln23_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln23_1_fu_523_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln23_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln23_1_fu_529_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln23_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="select" PRAGMA="" RTLNAME="xs_sig_3_fu_547_p3" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:25" STORAGESUBTYPE="" URAM="0" VARIABLE="xs_sig_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="select" PRAGMA="" RTLNAME="xs_exp_3_fu_555_p3" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:25" STORAGESUBTYPE="" URAM="0" VARIABLE="xs_exp_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln23_1_fu_589_p2" SOURCE="/wrk/ci/prod/2025.1/hls_product/continuous/640/2025.1/src/shared/hls/clib/hlsmath/include/FloatingPoint/hls_ldexp.h:23" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln23_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="onehotencoding_realdef" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_7_2_64_1_1_U9" SOURCE="cordic.cpp:57" STORAGESUBTYPE="" URAM="0" VARIABLE="retval_0_i1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dmul" DSP="11" ID="" IMPL="maxdsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dmul" PRAGMA="" RTLNAME="dmul_64ns_64ns_64_5_max_dsp_1_U5" SOURCE="cordic.cpp:58" STORAGESUBTYPE="" URAM="0" VARIABLE="mul5" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dadd" DSP="3" ID="" IMPL="fulldsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dadd" PRAGMA="" RTLNAME="dadd_64ns_64ns_64_5_full_dsp_1_U2" SOURCE="cordic.cpp:58" STORAGESUBTYPE="" URAM="0" VARIABLE="y" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dmul" DSP="11" ID="" IMPL="maxdsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dmul" PRAGMA="" RTLNAME="dmul_64ns_64ns_64_5_max_dsp_1_U6" SOURCE="cordic.cpp:59" STORAGESUBTYPE="" URAM="0" VARIABLE="mul6" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op dsub" DSP="3" ID="" IMPL="fulldsp" LATENCY="4" LOOP="VITIS_LOOP_54_1" OPTYPE="dsub" PRAGMA="" RTLNAME="dsub_64ns_64ns_64_5_full_dsp_1_U3" SOURCE="cordic.cpp:59" STORAGESUBTYPE="" URAM="0" VARIABLE="t_new" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="add" PRAGMA="" RTLNAME="i_fu_218_p2" SOURCE="cordic.cpp:54" STORAGESUBTYPE="" URAM="0" VARIABLE="i" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_54_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln54_fu_623_p2" SOURCE="cordic.cpp:54" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln54" VISIBLE="false"/>
+                <BindNode BINDTYPE="storage" BRAM="2" BUNDLEDNAME="" DISPNAME="bind_storage rom_1p" DSP="0" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="rom_1p" PRAGMA="" RTLNAME="cordic_ctab_U" SOURCE="" STORAGESIZE="64 64 1" STORAGESUBTYPE="" STORAGEUSAGE="rom_1p" URAM="0" VARIABLE="cordic_ctab" VISIBLE="true"/>
                 <BindNode BINDTYPE="adapter" BRAM="0" BUNDLEDNAME="control" DISPNAME="bind_adapter " DSP="0" ID="" IMPL="" LATENCY="" LOOP="" OPTYPE="" PRAGMA="" RTLNAME="control_s_axi_U" SOURCE="" STORAGESIZE="" STORAGESUBTYPE="s_axilite" STORAGEUSAGE="interface" URAM="0" VARIABLE=""/>
             </BindNodes>
         </Module>
@@ -338,16 +430,16 @@
                 <hwRef type="register" interface="s_axi_control" name="theta_2" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="s" index="1" direction="unused" srcType="double&amp;" srcSize="64">
+        <Arg ArgName="s" index="1" direction="out" srcType="double&amp;" srcSize="64">
             <hwRefs>
-                <hwRef type="register" interface="s_axi_control" name="s_1" usage="data" direction="in"/>
-                <hwRef type="register" interface="s_axi_control" name="s_2" usage="data" direction="in"/>
+                <hwRef type="register" interface="s_axi_control" name="s_1" usage="data" direction="out"/>
+                <hwRef type="register" interface="s_axi_control" name="s_2" usage="data" direction="out"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="c" index="2" direction="unused" srcType="double&amp;" srcSize="64">
+        <Arg ArgName="c" index="2" direction="out" srcType="double&amp;" srcSize="64">
             <hwRefs>
-                <hwRef type="register" interface="s_axi_control" name="c_1" usage="data" direction="in"/>
-                <hwRef type="register" interface="s_axi_control" name="c_2" usage="data" direction="in"/>
+                <hwRef type="register" interface="s_axi_control" name="c_1" usage="data" direction="out"/>
+                <hwRef type="register" interface="s_axi_control" name="c_2" usage="data" direction="out"/>
             </hwRefs>
         </Arg>
     </Args>
@@ -417,31 +509,31 @@
                         <field offset="0" width="32" name="theta" access="W" description="Bit 63 to 32 of theta"/>
                     </fields>
                 </register>
-                <register offset="0x1c" name="s_1" access="W" description="Data signal of s" range="32">
+                <register offset="0x1c" name="s_1" access="R" description="Data signal of s" range="32">
                     <fields>
-                        <field offset="0" width="32" name="s" access="W" description="Bit 31 to 0 of s"/>
+                        <field offset="0" width="32" name="s" access="R" description="Bit 31 to 0 of s"/>
                     </fields>
                 </register>
-                <register offset="0x20" name="s_2" access="W" description="Data signal of s" range="32">
+                <register offset="0x20" name="s_2" access="R" description="Data signal of s" range="32">
                     <fields>
-                        <field offset="0" width="32" name="s" access="W" description="Bit 63 to 32 of s"/>
+                        <field offset="0" width="32" name="s" access="R" description="Bit 63 to 32 of s"/>
                     </fields>
                 </register>
-                <register offset="0x28" name="c_1" access="W" description="Data signal of c" range="32">
+                <register offset="0x34" name="c_1" access="R" description="Data signal of c" range="32">
                     <fields>
-                        <field offset="0" width="32" name="c" access="W" description="Bit 31 to 0 of c"/>
+                        <field offset="0" width="32" name="c" access="R" description="Bit 31 to 0 of c"/>
                     </fields>
                 </register>
-                <register offset="0x2c" name="c_2" access="W" description="Data signal of c" range="32">
+                <register offset="0x38" name="c_2" access="R" description="Data signal of c" range="32">
                     <fields>
-                        <field offset="0" width="32" name="c" access="W" description="Bit 63 to 32 of c"/>
+                        <field offset="0" width="32" name="c" access="R" description="Bit 63 to 32 of c"/>
                     </fields>
                 </register>
             </registers>
             <constraints>
                 <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="16" argName="theta"/>
                 <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="28" argName="s"/>
-                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="40" argName="c"/>
+                <constraint constraint_type="pragma interface" mode="s_axilite" register_option="0" offset="52" argName="c"/>
             </constraints>
         </Interface>
         <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
@@ -496,10 +588,10 @@
                     <column name="s_axi_control">IP_ISR, 0x0c, 32, RW, IP Interrupt Status Register, 0=CHAN0_INT_ST 1=CHAN1_INT_ST</column>
                     <column name="s_axi_control">theta_1, 0x10, 32, W, Data signal of theta, </column>
                     <column name="s_axi_control">theta_2, 0x14, 32, W, Data signal of theta, </column>
-                    <column name="s_axi_control">s_1, 0x1c, 32, W, Data signal of s, </column>
-                    <column name="s_axi_control">s_2, 0x20, 32, W, Data signal of s, </column>
-                    <column name="s_axi_control">c_1, 0x28, 32, W, Data signal of c, </column>
-                    <column name="s_axi_control">c_2, 0x2c, 32, W, Data signal of c, </column>
+                    <column name="s_axi_control">s_1, 0x1c, 32, R, Data signal of s, </column>
+                    <column name="s_axi_control">s_2, 0x20, 32, R, Data signal of s, </column>
+                    <column name="s_axi_control">c_1, 0x34, 32, R, Data signal of c, </column>
+                    <column name="s_axi_control">c_2, 0x38, 32, R, Data signal of c, </column>
                 </table>
             </item>
             <item name="TOP LEVEL CONTROL">
@@ -519,8 +611,8 @@
                 <table>
                     <keys size="3">Argument, Direction, Datatype</keys>
                     <column name="theta">in, double</column>
-                    <column name="s">unused, double&amp;</column>
-                    <column name="c">unused, double&amp;</column>
+                    <column name="s">out, double&amp;</column>
+                    <column name="c">out, double&amp;</column>
                 </table>
             </item>
             <item name="SW-to-HW Mapping">
@@ -530,8 +622,8 @@
                     <column name="theta">s_axi_control, register, name=theta_2 offset=0x14 range=32</column>
                     <column name="s">s_axi_control, register, name=s_1 offset=0x1c range=32</column>
                     <column name="s">s_axi_control, register, name=s_2 offset=0x20 range=32</column>
-                    <column name="c">s_axi_control, register, name=c_1 offset=0x28 range=32</column>
-                    <column name="c">s_axi_control, register, name=c_2 offset=0x2c range=32</column>
+                    <column name="c">s_axi_control, register, name=c_1 offset=0x34 range=32</column>
+                    <column name="c">s_axi_control, register, name=c_2 offset=0x38 range=32</column>
                 </table>
             </item>
         </section>

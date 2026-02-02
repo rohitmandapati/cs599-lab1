@@ -3,12 +3,12 @@ source_filename = "llvm-link"
 target datalayout = "e-m:e-i64:64-i128:128-i256:256-i512:512-i1024:1024-i2048:2048-i4096:4096-n8:16:32:64-S128-v16:16-v24:32-v32:32-v48:64-v96:128-v192:256-v256:256-v512:512-v1024:1024"
 target triple = "fpga64-xilinx-none"
 
-; Function Attrs: noinline optnone
+; Function Attrs: argmemonly noinline willreturn
 define void @apatb_cordic_ir(double %theta, double* noalias nocapture nonnull dereferenceable(8) %s, double* noalias nocapture nonnull dereferenceable(8) %c) local_unnamed_addr #0 {
 entry:
   %s_copy = alloca double, align 512
   %c_copy = alloca double, align 512
-  call fastcc void @copy_in(double* %s, double* align 512 %s_copy, double* %c, double* align 512 %c_copy)
+  call fastcc void @copy_in(double* nonnull %s, double* nonnull align 512 %s_copy, double* nonnull %c, double* nonnull align 512 %c_copy)
   call void @apatb_cordic_hw(double %theta, double* %s_copy, double* %c_copy)
   call void @copy_back(double* %s, double* %s_copy, double* %c, double* %c_copy)
   ret void
@@ -67,7 +67,7 @@ entry:
   ret void
 }
 
-attributes #0 = { noinline optnone "fpga.wrapper.func"="wrapper" }
+attributes #0 = { argmemonly noinline willreturn "fpga.wrapper.func"="wrapper" }
 attributes #1 = { argmemonly noinline norecurse willreturn "fpga.wrapper.func"="copyin" }
 attributes #2 = { argmemonly noinline norecurse willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
 attributes #3 = { argmemonly noinline norecurse willreturn "fpga.wrapper.func"="copyout" }

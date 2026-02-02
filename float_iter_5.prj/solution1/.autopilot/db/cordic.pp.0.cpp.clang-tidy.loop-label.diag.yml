@@ -1,0 +1,13 @@
+---
+MainSourceFile:  /home/ugrad/rohitm06/cs599n1/lab1/float_iter_5.prj/solution1/.autopilot/db/cordic.pp.0.cpp
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_54_1:  '
+    FileOffset:      54
+    FilePath:        cordic.cpp
+    Replacements:    
+      - FilePath:        /home/ugrad/rohitm06/cs599n1/lab1/float_iter_5.prj/solution1/.autopilot/db/cordic.pp.0.cpp
+        Offset:          896730
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_54_1: '
+...

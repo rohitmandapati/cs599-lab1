@@ -1,14 +1,140 @@
 {
   "0": {
-    "basicblocks": 7,
-    "calls": "",
+    "basicblocks": 8,
+    "calls": "4 4",
     "control_depth": 1,
-    "def_use_depth": 2,
+    "def_use_depth": 4,
     "file": "cordic.cpp",
     "fileloc": 17,
-    "instructions": 10,
-    "memory_accesses": 0,
+    "instructions": 32,
+    "loads": {
+      "G": 1
+    },
+    "memory_accesses": 1,
     "name": "cordic",
-    "total_instructions": 10
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 4350
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "7 7 2",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 18,
+    "loads": {
+      "L": 1
+    },
+    "memory_accesses": 0,
+    "name": "generic_copysign<double>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 959
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "6",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "x_hls_utils.h",
+    "fileloc": 509,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "to_ieee",
+    "total_instructions": 303
+  },
+  "3": {
+    "basicblocks": 3,
+    "calls": "7",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "hls_isnan.h",
+    "fileloc": 16,
+    "instructions": 18,
+    "memory_accesses": 0,
+    "name": "generic_isnan<double>",
+    "total_instructions": 390
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "5",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "ldexpdouble.cpp",
+    "fileloc": 9,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "ldexp",
+    "total_instructions": 2159
+  },
+  "5": {
+    "basicblocks": 16,
+    "calls": "7 3 1 2",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "hls_ldexp.h",
+    "fileloc": 13,
+    "instructions": 72,
+    "loads": {
+      "L": 3
+    },
+    "memory_accesses": 0,
+    "name": "generic_ldexp<double>",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 2157
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "8",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "x_hls_utils.h",
+    "fileloc": 494,
+    "instructions": 18,
+    "loads": {
+      "L": 1
+    },
+    "memory_accesses": 0,
+    "name": "to_double",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 301
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "x_hls_utils.h",
+    "fileloc": 456,
+    "instructions": 55,
+    "loads": {
+      "L": 1
+    },
+    "memory_accesses": 0,
+    "name": "fp_struct",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 319
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "x_hls_utils.h",
+    "fileloc": 475,
+    "instructions": 32,
+    "memory_accesses": 0,
+    "name": "data",
+    "total_instructions": 279
   }
 }

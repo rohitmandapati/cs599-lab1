@@ -4,9 +4,9 @@ set isCombinational 0
 set isDatapathOnly 0
 set isPipelined 0
 set isPipelined_legacy 0
-set pipeline_type none
+set pipeline_type loop_auto_rewind
 set FunctionProtocol ap_ctrl_chain
-set isOneStateSeq 1
+set isOneStateSeq 0
 set ProfileFlag 0
 set StallSigGenFlag 0
 set isEnableWaveformDebug 1
@@ -19,17 +19,17 @@ set C_modelName {cordic}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
-	{ theta double 64 unused {axi_slave 0}  }
-	{ s int 64 unused {axi_slave 0}  }
-	{ c int 64 unused {axi_slave 0}  }
+	{ theta double 64 regular {axi_slave 0}  }
+	{ s int 64 regular {axi_slave 1}  }
+	{ c int 64 regular {axi_slave 1}  }
 }
 set hasAXIMCache 0
 set l_AXIML2Cache [list]
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
 	{ "Name" : "theta", "interface" : "axi_slave", "bundle":"control","type":"ap_none","bitwidth" : 64, "direction" : "READONLY", "offset" : {"in":16}, "offset_end" : {"in":27}} , 
- 	{ "Name" : "s", "interface" : "axi_slave", "bundle":"control","type":"ap_none","bitwidth" : 64, "direction" : "READONLY", "offset" : {"in":28}, "offset_end" : {"in":39}} , 
- 	{ "Name" : "c", "interface" : "axi_slave", "bundle":"control","type":"ap_none","bitwidth" : 64, "direction" : "READONLY", "offset" : {"in":40}, "offset_end" : {"in":51}} ]}
+ 	{ "Name" : "s", "interface" : "axi_slave", "bundle":"control","type":"ap_none","bitwidth" : 64, "direction" : "WRITEONLY", "offset" : {"out":28}, "offset_end" : {"out":39}} , 
+ 	{ "Name" : "c", "interface" : "axi_slave", "bundle":"control","type":"ap_none","bitwidth" : 64, "direction" : "WRITEONLY", "offset" : {"out":52}, "offset_end" : {"out":63}} ]}
 # RTL Port declarations: 
 set portNum 20
 set portList { 
@@ -55,14 +55,14 @@ set portList {
 	{ interrupt sc_out sc_logic 1 signal -1 } 
 }
 set NewPortList {[ 
-	{ "name": "s_axi_control_AWADDR", "direction": "in", "datatype": "sc_lv", "bitwidth":6, "type": "signal", "bundle":{"name": "control", "role": "AWADDR" },"address":[{"name":"cordic","role":"start","value":"0","valid_bit":"0"},{"name":"cordic","role":"continue","value":"0","valid_bit":"4"},{"name":"cordic","role":"auto_start","value":"0","valid_bit":"7"},{"name":"theta","role":"data","value":"16"},{"name":"s","role":"data","value":"28"},{"name":"c","role":"data","value":"40"}] },
+	{ "name": "s_axi_control_AWADDR", "direction": "in", "datatype": "sc_lv", "bitwidth":6, "type": "signal", "bundle":{"name": "control", "role": "AWADDR" },"address":[{"name":"cordic","role":"start","value":"0","valid_bit":"0"},{"name":"cordic","role":"continue","value":"0","valid_bit":"4"},{"name":"cordic","role":"auto_start","value":"0","valid_bit":"7"},{"name":"theta","role":"data","value":"16"}] },
 	{ "name": "s_axi_control_AWVALID", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "AWVALID" } },
 	{ "name": "s_axi_control_AWREADY", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "AWREADY" } },
 	{ "name": "s_axi_control_WVALID", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "WVALID" } },
 	{ "name": "s_axi_control_WREADY", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "WREADY" } },
 	{ "name": "s_axi_control_WDATA", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "control", "role": "WDATA" } },
 	{ "name": "s_axi_control_WSTRB", "direction": "in", "datatype": "sc_lv", "bitwidth":4, "type": "signal", "bundle":{"name": "control", "role": "WSTRB" } },
-	{ "name": "s_axi_control_ARADDR", "direction": "in", "datatype": "sc_lv", "bitwidth":6, "type": "signal", "bundle":{"name": "control", "role": "ARADDR" },"address":[{"name":"cordic","role":"start","value":"0","valid_bit":"0"},{"name":"cordic","role":"done","value":"0","valid_bit":"1"},{"name":"cordic","role":"idle","value":"0","valid_bit":"2"},{"name":"cordic","role":"ready","value":"0","valid_bit":"3"},{"name":"cordic","role":"auto_start","value":"0","valid_bit":"7"}] },
+	{ "name": "s_axi_control_ARADDR", "direction": "in", "datatype": "sc_lv", "bitwidth":6, "type": "signal", "bundle":{"name": "control", "role": "ARADDR" },"address":[{"name":"cordic","role":"start","value":"0","valid_bit":"0"},{"name":"cordic","role":"done","value":"0","valid_bit":"1"},{"name":"cordic","role":"idle","value":"0","valid_bit":"2"},{"name":"cordic","role":"ready","value":"0","valid_bit":"3"},{"name":"cordic","role":"auto_start","value":"0","valid_bit":"7"},{"name":"s","role":"data","value":"28"},{"name":"c","role":"data","value":"52"}] },
 	{ "name": "s_axi_control_ARVALID", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "ARVALID" } },
 	{ "name": "s_axi_control_ARREADY", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "ARREADY" } },
 	{ "name": "s_axi_control_RVALID", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "control", "role": "RVALID" } },
@@ -78,15 +78,16 @@ set NewPortList {[
 
 set ArgLastReadFirstWriteLatency {
 	cordic {
-		theta {Type I LastRead -1 FirstWrite -1}
-		s {Type I LastRead -1 FirstWrite -1}
-		c {Type I LastRead -1 FirstWrite -1}}}
+		theta {Type I LastRead 0 FirstWrite -1}
+		s {Type O LastRead -1 FirstWrite 11}
+		c {Type O LastRead -1 FirstWrite 11}
+		cordic_ctab {Type I LastRead -1 FirstWrite -1}}}
 
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "0", "Max" : "0"}
-	, {"Name" : "Interval", "Min" : "1", "Max" : "1"}
+	{"Name" : "Latency", "Min" : "121", "Max" : "121"}
+	, {"Name" : "Interval", "Min" : "122", "Max" : "122"}
 ]}
 
 set PipelineEnableSignalInfo {[

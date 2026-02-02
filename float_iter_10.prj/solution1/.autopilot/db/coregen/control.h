@@ -24,15 +24,15 @@
 //        bit 31~0 - theta[63:32] (Read/Write)
 // 0x18 : reserved
 // 0x1c : Data signal of s
-//        bit 31~0 - s[31:0] (Read/Write)
+//        bit 31~0 - s[31:0] (Read)
 // 0x20 : Data signal of s
-//        bit 31~0 - s[63:32] (Read/Write)
+//        bit 31~0 - s[63:32] (Read)
 // 0x24 : reserved
-// 0x28 : Data signal of c
-//        bit 31~0 - c[31:0] (Read/Write)
-// 0x2c : Data signal of c
-//        bit 31~0 - c[63:32] (Read/Write)
-// 0x30 : reserved
+// 0x34 : Data signal of c
+//        bit 31~0 - c[31:0] (Read)
+// 0x38 : Data signal of c
+//        bit 31~0 - c[63:32] (Read)
+// 0x3c : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 #define CONTROL_ADDR_AP_CTRL    0x00
@@ -43,5 +43,5 @@
 #define CONTROL_BITS_THETA_DATA 64
 #define CONTROL_ADDR_S_DATA     0x1c
 #define CONTROL_BITS_S_DATA     64
-#define CONTROL_ADDR_C_DATA     0x28
+#define CONTROL_ADDR_C_DATA     0x34
 #define CONTROL_BITS_C_DATA     64

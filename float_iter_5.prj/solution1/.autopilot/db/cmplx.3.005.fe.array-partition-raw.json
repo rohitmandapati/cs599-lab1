@@ -1,14 +1,32 @@
 {
   "0": {
-    "basicblocks": 1,
-    "calls": "",
+    "basicblocks": 3,
+    "calls": "1 1",
     "control_depth": 0,
-    "def_use_depth": 0,
+    "def_use_depth": 4,
     "file": "cordic.cpp",
     "fileloc": 17,
-    "instructions": 9,
-    "memory_accesses": 0,
+    "instructions": 33,
+    "loads": {
+      "G": 1
+    },
+    "memory_accesses": 1,
     "name": "cordic",
-    "total_instructions": 9
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 97
+  },
+  "1": {
+    "basicblocks": 5,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 4,
+    "file": "hls_ldexp.h",
+    "fileloc": 13,
+    "instructions": 32,
+    "memory_accesses": 0,
+    "name": "generic_ldexp<double>",
+    "total_instructions": 32
   }
 }

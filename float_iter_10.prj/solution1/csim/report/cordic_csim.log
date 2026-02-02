@@ -6,8 +6,8 @@ make[1]: Entering directory '/home/ugrad/rohitm06/cs599n1/lab1/float_iter_10.prj
    Generating csim.exe
 make[1]: Leaving directory '/home/ugrad/rohitm06/cs599n1/lab1/float_iter_10.prj/solution1/csim/build'
 #------------------------------------------------
-Overall_Error_Sin = 100
-Overall_Error_Cos = 100
+Overall_Error_Sin = 0.711171
+Overall_Error_Cos = 0.71117
 #------------------------------------------------
 INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

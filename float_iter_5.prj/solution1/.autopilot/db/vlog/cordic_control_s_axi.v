@@ -33,8 +33,8 @@ module cordic_control_s_axi
     input  wire                          RREADY,
     output wire                          interrupt,
     output wire [63:0]                   theta,
-    output wire [63:0]                   s,
-    output wire [63:0]                   c,
+    input  wire [63:0]                   s,
+    input  wire [63:0]                   c,
     output wire                          ap_start,
     input  wire                          ap_done,
     input  wire                          ap_ready,
@@ -70,15 +70,15 @@ module cordic_control_s_axi
 //        bit 31~0 - theta[63:32] (Read/Write)
 // 0x18 : reserved
 // 0x1c : Data signal of s
-//        bit 31~0 - s[31:0] (Read/Write)
+//        bit 31~0 - s[31:0] (Read)
 // 0x20 : Data signal of s
-//        bit 31~0 - s[63:32] (Read/Write)
+//        bit 31~0 - s[63:32] (Read)
 // 0x24 : reserved
-// 0x28 : Data signal of c
-//        bit 31~0 - c[31:0] (Read/Write)
-// 0x2c : Data signal of c
-//        bit 31~0 - c[63:32] (Read/Write)
-// 0x30 : reserved
+// 0x34 : Data signal of c
+//        bit 31~0 - c[31:0] (Read)
+// 0x38 : Data signal of c
+//        bit 31~0 - c[63:32] (Read)
+// 0x3c : reserved
 // (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 //------------------------Parameter----------------------
@@ -93,9 +93,9 @@ localparam
     ADDR_S_DATA_0     = 6'h1c,
     ADDR_S_DATA_1     = 6'h20,
     ADDR_S_CTRL       = 6'h24,
-    ADDR_C_DATA_0     = 6'h28,
-    ADDR_C_DATA_1     = 6'h2c,
-    ADDR_C_CTRL       = 6'h30,
+    ADDR_C_DATA_0     = 6'h34,
+    ADDR_C_DATA_1     = 6'h38,
+    ADDR_C_CTRL       = 6'h3c,
     WRIDLE            = 2'd0,
     WRDATA            = 2'd1,
     WRRESP            = 2'd2,
@@ -277,8 +277,6 @@ assign task_ap_done  = (ap_done && !auto_restart_status) || auto_restart_done;
 assign task_ap_ready = ap_ready && !int_auto_restart;
 assign ap_continue   = int_ap_continue || auto_restart_status;
 assign theta         = int_theta;
-assign s             = int_s;
-assign c             = int_c;
 // int_interrupt
 always @(posedge ACLK) begin
     if (ARESET)
@@ -452,43 +450,23 @@ always @(posedge ACLK) begin
     end
 end
 
-// int_s[31:0]
+// int_s
 always @(posedge ACLK) begin
     if (ARESET)
-        int_s[31:0] <= 0;
+        int_s <= 0;
     else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_S_DATA_0)
-            int_s[31:0] <= (WDATA[31:0] & wmask) | (int_s[31:0] & ~wmask);
+        if (ap_done)
+            int_s <= s;
     end
 end
 
-// int_s[63:32]
+// int_c
 always @(posedge ACLK) begin
     if (ARESET)
-        int_s[63:32] <= 0;
+        int_c <= 0;
     else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_S_DATA_1)
-            int_s[63:32] <= (WDATA[31:0] & wmask) | (int_s[63:32] & ~wmask);
-    end
-end
-
-// int_c[31:0]
-always @(posedge ACLK) begin
-    if (ARESET)
-        int_c[31:0] <= 0;
-    else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_C_DATA_0)
-            int_c[31:0] <= (WDATA[31:0] & wmask) | (int_c[31:0] & ~wmask);
-    end
-end
-
-// int_c[63:32]
-always @(posedge ACLK) begin
-    if (ARESET)
-        int_c[63:32] <= 0;
-    else if (ACLK_EN) begin
-        if (w_hs && waddr == ADDR_C_DATA_1)
-            int_c[63:32] <= (WDATA[31:0] & wmask) | (int_c[63:32] & ~wmask);
+        if (ap_done)
+            int_c <= c;
     end
 end
 

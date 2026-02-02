@@ -39,7 +39,7 @@ typedef double cos_sin_type;
 // Set a default number of iterations if it's not
 // defined in the Makefile or Tcl script
 #ifndef NUM_ITER
-#define NUM_ITER 5
+#define NUM_ITER 40
 #endif
 
 // Stops at 90 degree.

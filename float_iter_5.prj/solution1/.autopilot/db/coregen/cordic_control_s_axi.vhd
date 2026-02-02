@@ -36,8 +36,8 @@ port (
     RREADY                :in   STD_LOGIC;
     interrupt             :out  STD_LOGIC;
     theta                 :out  STD_LOGIC_VECTOR(63 downto 0);
-    s                     :out  STD_LOGIC_VECTOR(63 downto 0);
-    c                     :out  STD_LOGIC_VECTOR(63 downto 0);
+    s                     :in   STD_LOGIC_VECTOR(63 downto 0);
+    c                     :in   STD_LOGIC_VECTOR(63 downto 0);
     ap_start              :out  STD_LOGIC;
     ap_done               :in   STD_LOGIC;
     ap_ready              :in   STD_LOGIC;
@@ -75,15 +75,15 @@ end entity cordic_control_s_axi;
 --        bit 31~0 - theta[63:32] (Read/Write)
 -- 0x18 : reserved
 -- 0x1c : Data signal of s
---        bit 31~0 - s[31:0] (Read/Write)
+--        bit 31~0 - s[31:0] (Read)
 -- 0x20 : Data signal of s
---        bit 31~0 - s[63:32] (Read/Write)
+--        bit 31~0 - s[63:32] (Read)
 -- 0x24 : reserved
--- 0x28 : Data signal of c
---        bit 31~0 - c[31:0] (Read/Write)
--- 0x2c : Data signal of c
---        bit 31~0 - c[63:32] (Read/Write)
--- 0x30 : reserved
+-- 0x34 : Data signal of c
+--        bit 31~0 - c[31:0] (Read)
+-- 0x38 : Data signal of c
+--        bit 31~0 - c[63:32] (Read)
+-- 0x3c : reserved
 -- (SC = Self Clear, COR = Clear on Read, TOW = Toggle on Write, COH = Clear on Handshake)
 
 architecture behave of cordic_control_s_axi is
@@ -101,9 +101,9 @@ architecture behave of cordic_control_s_axi is
     constant ADDR_S_DATA_0     : INTEGER := 16#1c#;
     constant ADDR_S_DATA_1     : INTEGER := 16#20#;
     constant ADDR_S_CTRL       : INTEGER := 16#24#;
-    constant ADDR_C_DATA_0     : INTEGER := 16#28#;
-    constant ADDR_C_DATA_1     : INTEGER := 16#2c#;
-    constant ADDR_C_CTRL       : INTEGER := 16#30#;
+    constant ADDR_C_DATA_0     : INTEGER := 16#34#;
+    constant ADDR_C_DATA_1     : INTEGER := 16#38#;
+    constant ADDR_C_CTRL       : INTEGER := 16#3c#;
     constant ADDR_BITS         : INTEGER := 6;
 
     signal AWREADY_t           : STD_LOGIC;
@@ -294,8 +294,6 @@ begin
     task_ap_ready        <= ap_ready and not int_auto_restart;
     ap_continue          <= int_ap_continue or auto_restart_status;
     theta                <= STD_LOGIC_VECTOR(int_theta);
-    s                    <= STD_LOGIC_VECTOR(int_s);
-    c                    <= STD_LOGIC_VECTOR(int_c);
 
     process (ACLK)
     begin
@@ -527,10 +525,10 @@ begin
     begin
         if (ACLK'event and ACLK = '1') then
             if (ARESET = '1') then
-                int_s(31 downto 0) <= (others => '0');
+                int_s <= (others => '0');
             elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_S_DATA_0) then
-                    int_s(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_s(31 downto 0));
+                if (ap_done = '1') then
+                    int_s <= UNSIGNED(s);
                 end if;
             end if;
         end if;
@@ -540,36 +538,10 @@ begin
     begin
         if (ACLK'event and ACLK = '1') then
             if (ARESET = '1') then
-                int_s(63 downto 32) <= (others => '0');
+                int_c <= (others => '0');
             elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_S_DATA_1) then
-                    int_s(63 downto 32) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_s(63 downto 32));
-                end if;
-            end if;
-        end if;
-    end process;
-
-    process (ACLK)
-    begin
-        if (ACLK'event and ACLK = '1') then
-            if (ARESET = '1') then
-                int_c(31 downto 0) <= (others => '0');
-            elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_C_DATA_0) then
-                    int_c(31 downto 0) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_c(31 downto 0));
-                end if;
-            end if;
-        end if;
-    end process;
-
-    process (ACLK)
-    begin
-        if (ACLK'event and ACLK = '1') then
-            if (ARESET = '1') then
-                int_c(63 downto 32) <= (others => '0');
-            elsif (ACLK_EN = '1') then
-                if (w_hs = '1' and waddr = ADDR_C_DATA_1) then
-                    int_c(63 downto 32) <= (UNSIGNED(WDATA(31 downto 0)) and wmask(31 downto 0)) or ((not wmask(31 downto 0)) and int_c(63 downto 32));
+                if (ap_done = '1') then
+                    int_c <= UNSIGNED(c);
                 end if;
             end if;
         end if;

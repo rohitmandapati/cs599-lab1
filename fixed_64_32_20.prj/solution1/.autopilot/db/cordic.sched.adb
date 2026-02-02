@@ -149,7 +149,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>1</count>
@@ -630,7 +630,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>2</count>
@@ -712,7 +712,7 @@
 						<name>x3_load</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -728,7 +728,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -769,7 +769,7 @@
 						<name>y4_load</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -785,7 +785,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -937,10 +937,10 @@
 					<Obj>
 						<type>0</type>
 						<id>37</id>
-						<name>ashr_ln36</name>
+						<name>ashr_ln35</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -956,7 +956,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -995,10 +995,10 @@
 					<Obj>
 						<type>0</type>
 						<id>38</id>
-						<name>sext_ln36</name>
+						<name>sext_ln35</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1014,7 +1014,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1051,10 +1051,10 @@
 					<Obj>
 						<type>0</type>
 						<id>39</id>
-						<name>mul_ln36</name>
+						<name>mul_ln35</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1070,7 +1070,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1108,10 +1108,10 @@
 					<Obj>
 						<type>0</type>
 						<id>40</id>
-						<name>shl_ln36_1</name>
+						<name>shl_ln35_1</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1127,7 +1127,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1166,10 +1166,10 @@
 					<Obj>
 						<type>0</type>
 						<id>41</id>
-						<name>select_ln36</name>
+						<name>select_ln35</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1185,7 +1185,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1227,7 +1227,7 @@
 						<name>shl_ln</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1243,7 +1243,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1282,10 +1282,10 @@
 					<Obj>
 						<type>0</type>
 						<id>43</id>
-						<name>sub_ln36</name>
+						<name>sub_ln35</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1301,7 +1301,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1343,7 +1343,7 @@
 						<name>x</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>36</lineNumber>
+						<lineNumber>35</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1359,7 +1359,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>36</second>
+										<second>35</second>
 									</item>
 								</second>
 							</item>
@@ -1399,10 +1399,10 @@
 					<Obj>
 						<type>0</type>
 						<id>45</id>
-						<name>ashr_ln37</name>
+						<name>ashr_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1418,7 +1418,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1456,10 +1456,10 @@
 					<Obj>
 						<type>0</type>
 						<id>46</id>
-						<name>sext_ln37</name>
+						<name>sext_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1475,7 +1475,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1512,10 +1512,10 @@
 					<Obj>
 						<type>0</type>
 						<id>47</id>
-						<name>mul_ln37</name>
+						<name>mul_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1531,7 +1531,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1573,7 +1573,7 @@
 						<name>shl_ln1</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1589,7 +1589,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1628,10 +1628,10 @@
 					<Obj>
 						<type>0</type>
 						<id>49</id>
-						<name>select_ln37</name>
+						<name>select_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1647,7 +1647,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1686,10 +1686,10 @@
 					<Obj>
 						<type>0</type>
 						<id>50</id>
-						<name>shl_ln37_1</name>
+						<name>shl_ln36_1</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1705,7 +1705,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1744,10 +1744,10 @@
 					<Obj>
 						<type>0</type>
 						<id>51</id>
-						<name>add_ln37</name>
+						<name>add_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1763,7 +1763,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1804,7 +1804,7 @@
 						<name>y</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
+						<lineNumber>36</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1820,7 +1820,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>37</second>
+										<second>36</second>
 									</item>
 								</second>
 							</item>
@@ -1863,7 +1863,7 @@
 						<name>cordic_ctab_addr</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1879,7 +1879,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -1921,7 +1921,7 @@
 						<name>cordic_ctab_load</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1937,7 +1937,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -1974,10 +1974,10 @@
 					<Obj>
 						<type>0</type>
 						<id>55</id>
-						<name>zext_ln38</name>
+						<name>zext_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -1993,7 +1993,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2030,10 +2030,10 @@
 					<Obj>
 						<type>0</type>
 						<id>56</id>
-						<name>mul_ln38</name>
+						<name>mul_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2049,7 +2049,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2087,10 +2087,10 @@
 					<Obj>
 						<type>0</type>
 						<id>57</id>
-						<name>shl_ln38_1</name>
+						<name>shl_ln37_1</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2106,7 +2106,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2145,10 +2145,10 @@
 					<Obj>
 						<type>0</type>
 						<id>58</id>
-						<name>zext_ln38_1</name>
+						<name>zext_ln37_1</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2164,7 +2164,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2201,10 +2201,10 @@
 					<Obj>
 						<type>0</type>
 						<id>59</id>
-						<name>select_ln38</name>
+						<name>select_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2220,7 +2220,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2262,7 +2262,7 @@
 						<name>shl_ln2</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2278,7 +2278,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2317,10 +2317,10 @@
 					<Obj>
 						<type>0</type>
 						<id>61</id>
-						<name>sext_ln38</name>
+						<name>sext_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2336,7 +2336,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2373,10 +2373,10 @@
 					<Obj>
 						<type>0</type>
 						<id>62</id>
-						<name>sub_ln38</name>
+						<name>sub_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2392,7 +2392,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2433,7 +2433,7 @@
 						<name>theta_2</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2449,7 +2449,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2524,7 +2524,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>2</count>
@@ -2537,7 +2537,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.67</m_delay>
+				<m_delay>0.78</m_delay>
 				<m_topoIndex>25</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -2594,7 +2594,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.67</m_delay>
+				<m_delay>0.78</m_delay>
 				<m_topoIndex>26</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -2603,66 +2603,7 @@
 					<Obj>
 						<type>0</type>
 						<id>66</id>
-						<name>y4_write_ln37</name>
-						<fileName>cordic.cpp</fileName>
-						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>37</lineNumber>
-						<contextFuncName>cordic</contextFuncName>
-						<contextNormFuncName>cordic</contextNormFuncName>
-						<inlineStackInfo>
-							<count>1</count>
-							<item_version>0</item_version>
-							<item>
-								<first>/home/ugrad/rohitm06/cs599n1/lab1</first>
-								<second>
-									<count>1</count>
-									<item_version>0</item_version>
-									<item>
-										<first>
-											<first>cordic.cpp</first>
-											<second>cordic</second>
-										</first>
-										<second>37</second>
-									</item>
-								</second>
-							</item>
-						</inlineStackInfo>
-						<originalName></originalName>
-						<rtlName></rtlName>
-						<control></control>
-						<opType></opType>
-						<implIndex></implIndex>
-						<coreName></coreName>
-						<isStorage>0</isStorage>
-						<storageDepth>0</storageDepth>
-						<coreId>4294967295</coreId>
-						<rtlModuleName></rtlModuleName>
-					</Obj>
-					<bitwidth>0</bitwidth>
-				</Value>
-				<oprand_edges>
-					<count>4</count>
-					<item_version>0</item_version>
-					<item>191</item>
-					<item>192</item>
-					<item>403</item>
-					<item>408</item>
-				</oprand_edges>
-				<opcode>store</opcode>
-				<m_Display>0</m_Display>
-				<m_isOnCriticalPath>0</m_isOnCriticalPath>
-				<m_isLCDNode>0</m_isLCDNode>
-				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.42</m_delay>
-				<m_topoIndex>47</m_topoIndex>
-				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
-			</item>
-			<item class_id_reference="9" object_id="_50">
-				<Value>
-					<Obj>
-						<type>0</type>
-						<id>67</id>
-						<name>x3_write_ln36</name>
+						<name>y4_write_ln36</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
 						<lineNumber>36</lineNumber>
@@ -2702,6 +2643,65 @@
 				<oprand_edges>
 					<count>4</count>
 					<item_version>0</item_version>
+					<item>191</item>
+					<item>192</item>
+					<item>403</item>
+					<item>408</item>
+				</oprand_edges>
+				<opcode>store</opcode>
+				<m_Display>0</m_Display>
+				<m_isOnCriticalPath>0</m_isOnCriticalPath>
+				<m_isLCDNode>0</m_isLCDNode>
+				<m_isStartOfPath>0</m_isStartOfPath>
+				<m_delay>0.42</m_delay>
+				<m_topoIndex>47</m_topoIndex>
+				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
+			</item>
+			<item class_id_reference="9" object_id="_50">
+				<Value>
+					<Obj>
+						<type>0</type>
+						<id>67</id>
+						<name>x3_write_ln35</name>
+						<fileName>cordic.cpp</fileName>
+						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
+						<lineNumber>35</lineNumber>
+						<contextFuncName>cordic</contextFuncName>
+						<contextNormFuncName>cordic</contextNormFuncName>
+						<inlineStackInfo>
+							<count>1</count>
+							<item_version>0</item_version>
+							<item>
+								<first>/home/ugrad/rohitm06/cs599n1/lab1</first>
+								<second>
+									<count>1</count>
+									<item_version>0</item_version>
+									<item>
+										<first>
+											<first>cordic.cpp</first>
+											<second>cordic</second>
+										</first>
+										<second>35</second>
+									</item>
+								</second>
+							</item>
+						</inlineStackInfo>
+						<originalName></originalName>
+						<rtlName></rtlName>
+						<control></control>
+						<opType></opType>
+						<implIndex></implIndex>
+						<coreName></coreName>
+						<isStorage>0</isStorage>
+						<storageDepth>0</storageDepth>
+						<coreId>4294967295</coreId>
+						<rtlModuleName></rtlModuleName>
+					</Obj>
+					<bitwidth>0</bitwidth>
+				</Value>
+				<oprand_edges>
+					<count>4</count>
+					<item_version>0</item_version>
 					<item>193</item>
 					<item>194</item>
 					<item>404</item>
@@ -2721,10 +2721,10 @@
 					<Obj>
 						<type>0</type>
 						<id>68</id>
-						<name>theta_12_write_ln38</name>
+						<name>theta_12_write_ln37</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>38</lineNumber>
+						<lineNumber>37</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2740,7 +2740,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>38</second>
+										<second>37</second>
 									</item>
 								</second>
 							</item>
@@ -2897,10 +2897,10 @@
 					<Obj>
 						<type>0</type>
 						<id>72</id>
-						<name>c_write_ln45</name>
+						<name>c_write_ln43</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>45</lineNumber>
+						<lineNumber>43</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2916,7 +2916,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>45</second>
+										<second>43</second>
 									</item>
 								</second>
 							</item>
@@ -2955,10 +2955,10 @@
 					<Obj>
 						<type>0</type>
 						<id>73</id>
-						<name>s_write_ln46</name>
+						<name>s_write_ln44</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>46</lineNumber>
+						<lineNumber>44</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -2974,7 +2974,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>46</second>
+										<second>44</second>
 									</item>
 								</second>
 							</item>
@@ -3013,10 +3013,10 @@
 					<Obj>
 						<type>0</type>
 						<id>74</id>
-						<name>_ln56</name>
+						<name>_ln69</name>
 						<fileName>cordic.cpp</fileName>
 						<fileDirectory>/home/ugrad/rohitm06/cs599n1/lab1</fileDirectory>
-						<lineNumber>56</lineNumber>
+						<lineNumber>69</lineNumber>
 						<contextFuncName>cordic</contextFuncName>
 						<contextNormFuncName>cordic</contextNormFuncName>
 						<inlineStackInfo>
@@ -3032,7 +3032,7 @@
 											<first>cordic.cpp</first>
 											<second>cordic</second>
 										</first>
-										<second>56</second>
+										<second>69</second>
 									</item>
 								</second>
 							</item>
@@ -3186,7 +3186,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<const_type>0</const_type>
 				<content>0</content>
@@ -3403,7 +3403,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<const_type>0</const_type>
 				<content>1</content>
@@ -3434,10 +3434,10 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>3</bitwidth>
+					<bitwidth>6</bitwidth>
 				</Value>
 				<const_type>0</const_type>
-				<content>4</content>
+				<content>39</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">
@@ -4406,8 +4406,8 @@
 			<mDepth>-1</mDepth>
 			<mMinTripCount>-1</mMinTripCount>
 			<mMaxTripCount>-1</mMaxTripCount>
-			<mMinLatency>11</mMinLatency>
-			<mMaxLatency>11</mMaxLatency>
+			<mMinLatency>81</mMinLatency>
+			<mMaxLatency>81</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -4436,8 +4436,8 @@
 		</item>
 		<item class_id_reference="22" object_id="_187">
 			<mId>3</mId>
-			<mTag>FIXED_STEP_LOOP</mTag>
-			<mNormTag>FIXED_STEP_LOOP</mNormTag>
+			<mTag>VITIS_LOOP_31_1</mTag>
+			<mNormTag>VITIS_LOOP_31_1</mNormTag>
 			<mType>1</mType>
 			<sub_regions>
 				<count>0</count>
@@ -4450,10 +4450,10 @@
 			</basic_blocks>
 			<mII>2</mII>
 			<mDepth>2</mDepth>
-			<mMinTripCount>5</mMinTripCount>
-			<mMaxTripCount>5</mMaxTripCount>
-			<mMinLatency>9</mMinLatency>
-			<mMaxLatency>9</mMaxLatency>
+			<mMinTripCount>40</mMinTripCount>
+			<mMaxTripCount>40</mMaxTripCount>
+			<mMinLatency>79</mMinLatency>
+			<mMaxLatency>79</mMaxLatency>
 			<mIsDfPipe>0</mIsDfPipe>
 			<mDfPipe class_id="-1"></mDfPipe>
 		</item>
@@ -4887,7 +4887,7 @@
 		<count>1</count>
 		<item_version>0</item_version>
 		<item class_id="33" tracking_level="1" version="0" object_id="_189">
-			<region_name>FIXED_STEP_LOOP</region_name>
+			<region_name>VITIS_LOOP_31_1</region_name>
 			<basic_blocks>
 				<count>1</count>
 				<item_version>0</item_version>

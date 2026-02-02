@@ -19,53 +19,5 @@
       <key>WarningOption</key>
       <string>dump-hls-pragmas</string>
     </dict>
-    <dict>
-      <key>level</key>
-      <string>warning</string>
-      <key>filename</key>
-      <string>cordic.cpp</string>
-      <key>line</key>
-      <integer>17</integer>
-      <key>column</key>
-      <integer>65</integer>
-      <key>message</key>
-      <string>unused parameter &apos;theta&apos;</string>
-      <key>ID</key>
-      <integer>5292</integer>
-      <key>WarningOption</key>
-      <string>unused-parameter</string>
-    </dict>
-    <dict>
-      <key>level</key>
-      <string>warning</string>
-      <key>filename</key>
-      <string>cordic.cpp</string>
-      <key>line</key>
-      <integer>17</integer>
-      <key>column</key>
-      <integer>86</integer>
-      <key>message</key>
-      <string>unused parameter &apos;s&apos;</string>
-      <key>ID</key>
-      <integer>5292</integer>
-      <key>WarningOption</key>
-      <string>unused-parameter</string>
-    </dict>
-    <dict>
-      <key>level</key>
-      <string>warning</string>
-      <key>filename</key>
-      <string>cordic.cpp</string>
-      <key>line</key>
-      <integer>17</integer>
-      <key>column</key>
-      <integer>103</integer>
-      <key>message</key>
-      <string>unused parameter &apos;c&apos;</string>
-      <key>ID</key>
-      <integer>5292</integer>
-      <key>WarningOption</key>
-      <string>unused-parameter</string>
-    </dict>
   </array>
 </dict>

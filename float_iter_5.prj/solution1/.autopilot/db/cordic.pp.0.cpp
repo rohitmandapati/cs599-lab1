@@ -32804,11 +32804,26 @@ __attribute__((sdx_kernel("cordic", 0))) void cordic(theta_type theta, cos_sin_t
 #pragma HLSDIRECTIVE TOP name=cordic
 # 17 "cordic.cpp"
 
-# 49 "cordic.cpp"
+# 47 "cordic.cpp"
 FLOAT_STEP_LOOP:
-  for (int step = 0; step < 5; step++) {
 
+  const double K = (double)0.6072529350088812561694;
+
+  double x = K;
+  double y = 0;
+
+  VITIS_LOOP_54_1: for (int i = 0; i < 5; i++) {
+    double sign = (theta >= 0) ? (double)1 : (double)-1;
+
+    double x_new = x - sign * (std::ldexp(y, -i));
+    double y_new = y + sign * (std::ldexp(x, -i));
+    double t_new = theta - sign * cordic_ctab[i];
+    x = x_new;
+    y = y_new;
+    theta = t_new;
   }
+  c = x;
+  s = y;
 
 
 

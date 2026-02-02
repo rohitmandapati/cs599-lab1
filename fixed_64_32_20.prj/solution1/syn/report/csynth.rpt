@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'cordic'
 ================================================================
 + General Information: 
-    * Date:           Sun Feb  1 17:28:02 2026
+    * Date:           Sun Feb  1 22:06:04 2026
     * Version:        2025.1 (Build 6135595 on May 21 2025)
     * Project:        fixed_64_32_20.prj
     * Solution:       solution1 (Vitis Kernel Flow Target)
@@ -19,8 +19,8 @@
     |       Modules      | Issue|      |      Latency      | Iteration|         | Trip |          |         |         |            |           |     |
     |       & Loops      | Type | Slack| (cycles)|   (ns)  |  Latency | Interval| Count| Pipelined|  BRAM   |   DSP   |     FF     |    LUT    | URAM|
     +--------------------+------+------+---------+---------+----------+---------+------+----------+---------+---------+------------+-----------+-----+
-    |+ cordic            |     -|  0.81|       11|  110.000|         -|       10|     -|    rewind|  1 (~0%)|  20 (1%)|  1089 (~0%)|  1587 (1%)|    -|
-    | o FIXED_STEP_LOOP  |    II|  7.30|        9|   90.000|         2|        2|     5|       yes|        -|        -|           -|          -|    -|
+    |+ cordic            |     -|  0.81|       81|  810.000|         -|       80|     -|    rewind|  1 (~0%)|  20 (1%)|  1092 (~0%)|  1591 (1%)|    -|
+    | o VITIS_LOOP_31_1  |    II|  7.30|       79|  790.000|         2|        2|    40|       yes|        -|        -|           -|          -|    -|
     +--------------------+------+------+---------+---------+----------+---------+------+----------+---------+---------+------------+-----------+-----+
 
 
@@ -93,17 +93,17 @@
 | Name                     | DSP | Pragma | Variable    | Op     | Impl      | Latency |
 +--------------------------+-----+--------+-------------+--------+-----------+---------+
 | + cordic                 | 20  |        |             |        |           |         |
-|   ashr_ln36_fu_189_p2    |     |        | ashr_ln36   | ashr   | auto_pipe | 0       |
-|   mul_64s_33s_96_1_1_U2  | 8   |        | mul_ln36    | mul    | auto      | 0       |
-|   select_ln36_fu_235_p3  |     |        | select_ln36 | select | auto_sel  | 0       |
-|   sub_ln36_fu_248_p2     |     |        | sub_ln36    | sub    | fabric    | 0       |
-|   ashr_ln37_fu_200_p2    |     |        | ashr_ln37   | ashr   | auto_pipe | 0       |
-|   mul_64s_33s_96_1_1_U3  | 8   |        | mul_ln37    | mul    | auto      | 0       |
-|   select_ln37_fu_272_p3  |     |        | select_ln37 | select | auto_sel  | 0       |
-|   add_ln37_fu_285_p2     |     |        | add_ln37    | add    | fabric    | 0       |
-|   mul_32ns_33s_65_1_1_U1 | 4   |        | mul_ln38    | mul    | auto      | 0       |
-|   select_ln38_fu_319_p3  |     |        | select_ln38 | select | auto_sel  | 0       |
-|   sub_ln38_fu_337_p2     |     |        | sub_ln38    | sub    | fabric    | 0       |
+|   ashr_ln35_fu_189_p2    |     |        | ashr_ln35   | ashr   | auto_pipe | 0       |
+|   mul_64s_33s_96_1_1_U2  | 8   |        | mul_ln35    | mul    | auto      | 0       |
+|   select_ln35_fu_235_p3  |     |        | select_ln35 | select | auto_sel  | 0       |
+|   sub_ln35_fu_248_p2     |     |        | sub_ln35    | sub    | fabric    | 0       |
+|   ashr_ln36_fu_200_p2    |     |        | ashr_ln36   | ashr   | auto_pipe | 0       |
+|   mul_64s_33s_96_1_1_U3  | 8   |        | mul_ln36    | mul    | auto      | 0       |
+|   select_ln36_fu_272_p3  |     |        | select_ln36 | select | auto_sel  | 0       |
+|   add_ln36_fu_285_p2     |     |        | add_ln36    | add    | fabric    | 0       |
+|   mul_32ns_33s_65_1_1_U1 | 4   |        | mul_ln37    | mul    | auto      | 0       |
+|   select_ln37_fu_319_p3  |     |        | select_ln37 | select | auto_sel  | 0       |
+|   sub_ln37_fu_337_p2     |     |        | sub_ln37    | sub    | fabric    | 0       |
 |   i_fu_211_p2            |     |        | i           | add    | fabric    | 0       |
 |   icmp_ln31_fu_217_p2    |     |        | icmp_ln31   | seteq  | auto      | 0       |
 +--------------------------+-----+--------+-------------+--------+-----------+---------+

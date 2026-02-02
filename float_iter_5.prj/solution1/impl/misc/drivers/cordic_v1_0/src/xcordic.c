@@ -105,14 +105,6 @@ u64 XCordic_Get_theta(XCordic *InstancePtr) {
     return Data;
 }
 
-void XCordic_Set_s(XCordic *InstancePtr, u64 Data) {
-    Xil_AssertVoid(InstancePtr != NULL);
-    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
-
-    XCordic_WriteReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_S_DATA, (u32)(Data));
-    XCordic_WriteReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_S_DATA + 4, (u32)(Data >> 32));
-}
-
 u64 XCordic_Get_s(XCordic *InstancePtr) {
     u64 Data;
 
@@ -122,14 +114,6 @@ u64 XCordic_Get_s(XCordic *InstancePtr) {
     Data = XCordic_ReadReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_S_DATA);
     Data += (u64)XCordic_ReadReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_S_DATA + 4) << 32;
     return Data;
-}
-
-void XCordic_Set_c(XCordic *InstancePtr, u64 Data) {
-    Xil_AssertVoid(InstancePtr != NULL);
-    Xil_AssertVoid(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);
-
-    XCordic_WriteReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_C_DATA, (u32)(Data));
-    XCordic_WriteReg(InstancePtr->Control_BaseAddress, XCORDIC_CONTROL_ADDR_C_DATA + 4, (u32)(Data >> 32));
 }
 
 u64 XCordic_Get_c(XCordic *InstancePtr) {

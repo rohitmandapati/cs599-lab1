@@ -6,8 +6,8 @@ make[1]: Entering directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.pr
    Generating csim.exe
 make[1]: Leaving directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/csim/build'
 #------------------------------------------------
-Overall_Error_Sin = 16.2002
-Overall_Error_Cos = 16.2007
+Overall_Error_Sin = 1.19283e-06
+Overall_Error_Cos = 1.16974e-06
 #------------------------------------------------
 INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

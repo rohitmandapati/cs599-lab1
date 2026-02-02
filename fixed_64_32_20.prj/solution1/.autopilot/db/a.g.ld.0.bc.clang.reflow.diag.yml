@@ -29,8 +29,8 @@ Pass:            auto-loop-pipeline
 Name:            AutoLoopPipeline
 Args:            
   - String:          'automatically set the pipeline for Loop< '
-  - LoopName:        FIXED_STEP_LOOP
+  - LoopName:        VITIS_LOOP_31_1
   - String:          '> at '
-  - LoopLoc:         'cordic.cpp:31:3'
+  - LoopLoc:         'cordic.cpp:31:20'
   - String:          ' '
 ...

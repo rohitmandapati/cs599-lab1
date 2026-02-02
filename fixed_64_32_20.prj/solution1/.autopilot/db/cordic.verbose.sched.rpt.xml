@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'cordic'" level="0">
-<item name = "Date">Sun Feb  1 17:28:01 2026
+<item name = "Date">Sun Feb  1 22:06:04 2026
 </item>
 <item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
 <item name = "Project">fixed_64_32_20.prj</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">11, 11, 0.110 us, 0.110 us, 10, 10, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="">81, 81, 0.810 us, 0.810 us, 80, 80, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- FIXED_STEP_LOOP">9, 9, 2, 2, 1, 5, yes</column>
+<column name="- VITIS_LOOP_31_1">79, 79, 2, 2, 1, 40, yes</column>
 </table>
 </item>
 </section>
