@@ -1,6 +1,0 @@
-mul_32ns_33s_65_1_1
-mul_64s_33s_96_1_1
-cordic_ctab_ROM_AUTO_1R
-control_s_axi
-flow_control_loop_pipe
-cordic

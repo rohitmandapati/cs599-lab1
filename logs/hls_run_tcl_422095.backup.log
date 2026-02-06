@@ -1,0 +1,220 @@
+  **** HLS Build v2025.1 6135595
+Sourcing Tcl script '/home/ugrad/rohitm06/cs599n1/lab1/run_fixed.tcl'
+INFO: [HLS 200-1510] Running: open_project fixed_32_16_20.prj -reset 
+WARNING: [HLS 200-2182] The 'fixed_32_16_20.prj' project will not automatically appear within Vitis IDE workspaces and is meant only for TCL batch use.  Please use open_component instead of open_project/open_solution to generate Vitis IDE compatible component files and directory structure.
+Resolution: For help on HLS 200-2182 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-2182.html
+INFO: [HLS 200-10] Creating and opening solution '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj'.
+INFO: [HLS 200-1510] Running: set_top cordic 
+INFO: [HLS 200-1510] Running: add_files cordic.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=32 -DI_WIDTH=16 
+INFO: [HLS 200-10] Adding design file 'cordic.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb cordic_test.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=32 -DI_WIDTH=16 
+INFO: [HLS 200-10] Adding test bench file 'cordic_test.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 -flow_target vitis 
+INFO: [HLS 200-10] Creating and opening solution '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1'.
+INFO: [HLS 200-1505] Using flow_target 'vitis'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_latency=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_alignment_byte_size=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_max_widen_bitwidth=512
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_rtl -register_reset_num=3
+INFO: [HLS 200-1510] Running: set_part xck26-sfvc784-2LV-c 
+INFO: [HLS 200-1611] Setting target device to 'xck26-sfvc784-2LV-c'
+INFO: [HLS 200-1510] Running: create_clock -period 10 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+make[1]: Entering directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/csim/build'
+   Compiling ../../../../cordic_test.cpp in debug mode
+   Compiling ../../../../cordic.cpp in debug mode
+   Generating csim.exe
+make[1]: Leaving directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/csim/build'
+#------------------------------------------------
+Overall_Error_Sin = 0.0282116
+Overall_Error_Cos = 0.0405337
+#------------------------------------------------
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:00:05; Allocated memory: 0.031 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.83 seconds. CPU system time: 0.07 seconds. Elapsed time: 0.94 seconds; current allocated memory: 217.277 MB.
+INFO: [HLS 200-10] Analyzing design file 'cordic.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 5.05 seconds. CPU system time: 0.5 seconds. Elapsed time: 5.75 seconds; current allocated memory: 219.316 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vitis' flow target.
+INFO: [HLS 200-1995] There were 2,143 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 141 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 44 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 58 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 58 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 52 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 54 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 63 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_32_16_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_31_1> at cordic.cpp:31:20 
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2.55 seconds. CPU system time: 0.35 seconds. Elapsed time: 7.72 seconds; current allocated memory: 228.965 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 228.965 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 229.297 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 230.254 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 252.848 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 244.844 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'cordic' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cordic' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_31_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_31_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.1 seconds; current allocated memory: 245.375 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 245.375 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cordic' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/theta' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/s' to 's_axilite & ap_none'.
+WARNING: [RTGEN 206-101] Port 's' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/c' to 's_axilite & ap_none'.
+WARNING: [RTGEN 206-101] Port 'c' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on function 'cordic' to 's_axilite & ap_ctrl_chain'.
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'cordic' pipeline 'VITIS_LOOP_31_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Bundling port 'theta', 's', 'c' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cordic'.
+INFO: [RTMG 210-279] Implementing memory 'cordic_cordic_ctab_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 245.375 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.23 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.54 seconds; current allocated memory: 246.789 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0.5 seconds. CPU system time: 0.09 seconds. Elapsed time: 0.83 seconds; current allocated memory: 250.020 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for cordic.
+INFO: [VLOG 209-307] Generating Verilog RTL for cordic.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 250.33 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:16; Allocated memory: 33.301 MB.
+INFO: [HLS 200-1510] Running: source ./script/collect_result.tcl
+INFO: [HLS 200-1510] Running: open_project fixed_64_32_20.prj -reset 
+WARNING: [HLS 200-2182] The 'fixed_64_32_20.prj' project will not automatically appear within Vitis IDE workspaces and is meant only for TCL batch use.  Please use open_component instead of open_project/open_solution to generate Vitis IDE compatible component files and directory structure.
+Resolution: For help on HLS 200-2182 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-2182.html
+INFO: [HLS 200-10] Creating and opening solution '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj'.
+INFO: [HLS 200-1510] Running: set_top cordic 
+INFO: [HLS 200-1510] Running: add_files cordic.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=64 -DI_WIDTH=32 
+INFO: [HLS 200-10] Adding design file 'cordic.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb cordic_test.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=64 -DI_WIDTH=32 
+INFO: [HLS 200-10] Adding test bench file 'cordic_test.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 -flow_target vitis 
+INFO: [HLS 200-10] Creating and opening solution '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1'.
+INFO: [HLS 200-1505] Using flow_target 'vitis'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_latency=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_alignment_byte_size=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_max_widen_bitwidth=512
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_rtl -register_reset_num=3
+INFO: [HLS 200-1510] Running: set_part xck26-sfvc784-2LV-c 
+INFO: [HLS 200-1510] Running: create_clock -period 10 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+make[1]: Entering directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/csim/build'
+   Compiling ../../../../cordic_test.cpp in debug mode
+   Compiling ../../../../cordic.cpp in debug mode
+   Generating csim.exe
+make[1]: Leaving directory '/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/csim/build'
+#------------------------------------------------
+Overall_Error_Sin = 1.19283e-06
+Overall_Error_Cos = 1.16974e-06
+#------------------------------------------------
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:00:06; Allocated memory: 0.000 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.92 seconds. CPU system time: 0.07 seconds. Elapsed time: 1.03 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-10] Analyzing design file 'cordic.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 5.23 seconds. CPU system time: 0.62 seconds. Elapsed time: 6.14 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vitis' flow target.
+INFO: [HLS 200-1995] There were 2,193 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 143 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 57 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 57 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 51 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 53 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 62 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (/home/ugrad/rohitm06/cs599n1/lab1/fixed_64_32_20.prj/solution1/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_31_1> at cordic.cpp:31:20 
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2.65 seconds. CPU system time: 0.45 seconds. Elapsed time: 7.97 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 299.973 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 321.672 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 321.672 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'cordic' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'cordic' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_31_1'.
+WARNING: [HLS 200-880] The II Violation in module 'cordic' (loop 'VITIS_LOOP_31_1'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between 'mul' operation 96 bit ('mul_ln36', cordic.cpp:36) and 'ashr' operation 64 bit ('ashr_ln35', cordic.cpp:35).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 2, Depth = 2, loop 'VITIS_LOOP_31_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 321.672 MB.
+INFO: [#UNDEF] Rewind delay = 1 for the pipelined loop 'VITIS_LOOP_31_1' due to a read-after-write dependence on variable 'theta_12'.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 321.672 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'cordic' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/theta' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/s' to 's_axilite & ap_none'.
+WARNING: [RTGEN 206-101] Port 's' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'cordic/c' to 's_axilite & ap_none'.
+WARNING: [RTGEN 206-101] Port 'c' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on function 'cordic' to 's_axilite & ap_ctrl_chain'.
+INFO: [RTGEN 206-100] Bundling port 'theta', 's', 'c' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'mul_32ns_33s_65_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_64s_33s_96_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'cordic'.
+INFO: [RTMG 210-279] Implementing memory 'cordic_cordic_ctab_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.08 seconds; current allocated memory: 321.672 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.23 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.58 seconds; current allocated memory: 321.672 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0.5 seconds. CPU system time: 0.11 seconds. Elapsed time: 0.84 seconds; current allocated memory: 321.672 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for cordic.
+INFO: [VLOG 209-307] Generating Verilog RTL for cordic.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were NOT satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 154.01 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:16; Allocated memory: 21.699 MB.
+INFO: [HLS 200-1510] Running: source ./script/collect_result.tcl
+INFO: [HLS 200-112] Total CPU user time: 32.42 seconds. Total CPU system time: 3.59 seconds. Total elapsed time: 48.57 seconds; peak allocated memory: 321.672 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 50s
+INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

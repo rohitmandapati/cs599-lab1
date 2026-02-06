@@ -1,3 +1,0 @@
-Design Overall_Error_Sin Overall_Error_Cos Latency Interval-min Interval-max BRAM DSP FF LUT
-fixed_32_16_20 0.0282116 0.0405337 42 40 40 1 330 974 	
-fixed_64_32_20 1.19283e-06 1.16974e-06 81 80 80 1 1092 1591 	

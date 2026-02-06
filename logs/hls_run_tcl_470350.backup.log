@@ -1,0 +1,43 @@
+  **** HLS Build v2025.1 6135595
+Sourcing Tcl script '/home/ugrad/rohitm06/cs599n1/lab1/run_opt.tcl'
+INFO: [HLS 200-1510] Running: open_project opt_32_8_20.prj -reset 
+WARNING: [HLS 200-2182] The 'opt_32_8_20.prj' project will not automatically appear within Vitis IDE workspaces and is meant only for TCL batch use.  Please use open_component instead of open_project/open_solution to generate Vitis IDE compatible component files and directory structure.
+Resolution: For help on HLS 200-2182 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-2182.html
+INFO: [HLS 200-10] Opening and resetting solution '/home/ugrad/rohitm06/cs599n1/lab1/opt_32_8_20.prj'.
+INFO: [HLS 200-1510] Running: set_top cordic 
+INFO: [HLS 200-1510] Running: add_files cordic.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=32 -DI_WIDTH=8 
+INFO: [HLS 200-10] Adding design file 'cordic.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb cordic_test.cpp -cflags -DFIXED_TYPE -DFULL_WIDTH=32 -DI_WIDTH=8 
+INFO: [HLS 200-10] Adding test bench file 'cordic_test.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 -flow_target vitis 
+INFO: [HLS 200-10] Creating and opening solution '/home/ugrad/rohitm06/cs599n1/lab1/opt_32_8_20.prj/solution1'.
+INFO: [HLS 200-1505] Using flow_target 'vitis'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_latency=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_alignment_byte_size=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_max_widen_bitwidth=512
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_rtl -register_reset_num=3
+INFO: [HLS 200-1510] Running: set_part xck26-sfvc784-2LV-c 
+INFO: [HLS 200-1611] Setting target device to 'xck26-sfvc784-2LV-c'
+INFO: [HLS 200-1510] Running: create_clock -period 10 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: set_directive_pipeline cordic 
+invalid command name "sir_directive_unroll"
+    while executing
+"sir_directive_unroll "cordic/FIXED_STEP_LOOP""
+    ("foreach" body line 27)
+    invoked from within
+"foreach { TOT_W INT_W } $bitwidth_pair {
+
+# Define the bitwidth macros from CFLAGs
+set CFLAGS "-DFIXED_TYPE -DFULL_WIDTH=${TOT_W} -DI_WIDTH=${INT_W}"
+..."
+    (file "/home/ugrad/rohitm06/cs599n1/lab1/run_opt.tcl" line 37)
+    invoked from within
+"source /home/ugrad/rohitm06/cs599n1/lab1/run_opt.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel \#0 [list source $tclfile] "
+
+INFO: [HLS 200-112] Total CPU user time: 1.86 seconds. Total CPU system time: 0.25 seconds. Total elapsed time: 2.17 seconds; peak allocated memory: 216.773 MB.
+INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

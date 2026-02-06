@@ -20,7 +20,8 @@ file delete -force "./result/${filename}"
 #------------------------------------------------------
 # You can specify a set of iteration counts to explore.
 #------------------------------------------------------
-set num_iterations { 5 10 }
+set num_iterations { 2 5 8 10 12 14 16 18 20 22 24 25 30 35 40 45 64 }
+#set num_iterations { 10 20 }
 
 #------------------------------------------------------
 # run batch experiments

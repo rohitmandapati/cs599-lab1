@@ -28,17 +28,44 @@ FIXED_STEP_LOOP:
 
   cos_sin_type x = K;
   cos_sin_type y = 0;
+  
+UNROLL_LOOP:
   for (int i = 0; i < NUM_ITER; i++) {
     // sign = sign(theta)
-    cos_sin_type sign = (theta >= 0) ? (cos_sin_type)1 : (cos_sin_type)-1;
+    // bool sign = (theta >= 0) ? 1 : 0;
 
-    cos_sin_type x_new = x - sign * (y >> i);
-    cos_sin_type y_new = y + sign * (x >> i);
-    theta_type t_new = theta - sign * cordic_ctab[i];
-    x = x_new;
-    y = y_new;
-    theta = t_new;
+    if (theta >= 0) {
+      cos_sin_type x_new = x - (y >> i);
+      cos_sin_type y_new = y + (x >> i);
+      theta_type t_new = theta - cordic_ctab[i];
+      x = x_new;
+      y = y_new;
+      theta = t_new;
+    } else {
+      cos_sin_type x_new = x + (y >> i);
+      cos_sin_type y_new = y - (x >> i);
+      theta_type t_new = theta + cordic_ctab[i];
+      x = x_new;
+      y = y_new;
+      theta = t_new;    
+    }
+
   }
+
+
+  // for (int i = 0; i < NUM_ITER; i++) {
+  //   // sign = sign(theta)
+  //   int sign = (theta >= 0) ? 1 : -1;
+
+  //     cos_sin_type x_new = x - sign * (y >> i);
+  //     cos_sin_type y_new = y + sign * (x >> i);
+  //     theta_type t_new = theta - sign * cordic_ctab[i];
+  //     x = x_new;
+  //     y = y_new;
+  //     theta = t_new;
+
+
+  // }
 
   c = x;
   s = y;

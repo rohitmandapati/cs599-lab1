@@ -24,9 +24,8 @@ file delete -force "./result/${filename}"
 # total bitwidth and integer bitwidth
 # Examples are shown below. 
 #-----------------------------------------------------
-set bitwidth_pair { \
-    32    16   \
-    64    32   \
+set bitwidth_pair { 
+    32    8   \
 }
 
 #-----------------------------------

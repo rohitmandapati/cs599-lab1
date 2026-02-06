@@ -31,6 +31,11 @@ fixed-sw: result/fixed_sw.txt
 fixed-hw: result/fixed_result.csv
 fixed: fixed-sw fixed-hw
 
+# opt
+opt-sw: result/fixed_sw.txt
+opt-hw: result/opt_result.csv
+opt: opt-sw opt-hw
+
 # compile floating-point implementation
 cordic_float: cordic.h cordic.cpp cordic_test.cpp
 	@echo "Compiling & executing SW floating-point implementation ..."
@@ -47,6 +52,12 @@ result/%_sw.txt: cordic_%
 
 # Make hw. Compile sw version to catch syntax errors quicker
 result/%_result.csv: run_%.tcl cordic_%
+	mkdir -p result
+	$(XIL_HLS) $<
+	[ -e $@ ] && echo “Output produced”
+
+# opt make
+result/opt_result.csv: run_opt.tcl cordic_fixed
 	mkdir -p result
 	$(XIL_HLS) $<
 	[ -e $@ ] && echo “Output produced”
