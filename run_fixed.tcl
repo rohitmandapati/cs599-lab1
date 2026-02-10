@@ -26,7 +26,31 @@ file delete -force "./result/${filename}"
 #-----------------------------------------------------
 set bitwidth_pair { 
     32    8   \
+    24    2   \
 }
+
+#set bitwidth_pair { 
+#    32    8   \
+#
+#    20    2   \
+#    22    2   \
+#    24    2   \
+#    26    2   \
+#    28    2   \
+#    30    2   \
+#    32    2   \
+#
+#    20    3   \
+#    22    3   \
+#    24    3   \
+#    26    3   \
+#    28    3   \
+#    30    3   \
+#    32    3   \
+#}
+
+# Use the above set to recreate all data for fixed
+
 
 #-----------------------------------
 # run batch experiments
